@@ -12,3 +12,6 @@ If you run into trouble, try these steps:
 
 1. Google it. Chances are someone already had your problem and found a solution.
 2. Ask on the IRC and Yahoo Group page. Be patient as it may take a while before you get a response.
+
+Yahoo Group: <https://groups.yahoo.com/neo/groups/Cosmos-Dev/info>
+Be sure to introduce yourself by your GitHub username. Be patient when waiting for a response.
