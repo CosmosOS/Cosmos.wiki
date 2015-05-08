@@ -9,5 +9,6 @@ Want to help contribute to the Cosmos project? Here's what you need to do:
 7. Delete the branch on your account. If you would like to upload more code, create a new branch when you begin to avoid merge conflicts.
 
 If you run into trouble, try these steps:
+
 1. Google it. Chances are someone already had your problem and found a solution.
 2. Ask on the IRC and Yahoo Group page. Be patient as it may take a while before you get a response.
