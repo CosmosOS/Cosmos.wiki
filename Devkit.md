@@ -20,4 +20,7 @@ Once you have all the prerequisites, you may download download the source using 
 | .tar.gz | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.tar.gz) | [Latest-tar]() |
 | git clone | N/A | [Open in GitHub tool](https://github.com/CosmosOS/Cosmos.git) |
 
-src: (https://cosmos.codeplex.com/wikipage?title=Building%20Dev%20Kit&version=38)[https://cosmos.codeplex.com/wikipage?title=Building%20Dev%20Kit&version=38]
+# Building
+1. Make sure Visual Studio is **NOT running**.
+2. In the root directory of the DevKit files you downloaded earlier, run *install.bat*.
+3. Re-run Visual Studio and rebuild your project.
