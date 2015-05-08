@@ -24,6 +24,7 @@ Once you have all the prerequisites, you may download download the source using 
 | git clone | N/A | [Open in GitHub tool](https://github.com/CosmosOS/Cosmos.git) |
 
 # Building
-1. Make sure Visual Studio is **NOT running**.
-2. In the root directory of the DevKit files you downloaded earlier, run *install.bat*.
-3. Re-run Visual Studio and rebuild your project.
+1. If you edited the Cosmos DevKit source using *Cosmos.sln*, be sure to set solution config to **Debug x86**.
+2. Make sure Visual Studio is **NOT running**.
+3. In the root directory of the DevKit files you downloaded earlier, run *install.bat*.
+4. Re-run Visual Studio and rebuild your project.
