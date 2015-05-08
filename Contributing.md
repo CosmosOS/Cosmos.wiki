@@ -1,4 +1,5 @@
 Want to help contribute to the Cosmos project? Here's what you need to do:
+
 1. [Install the DevKit](), very important for making code contributions to the project.
 2. Get to know the team. Join the Yahoo Group or the IRC room and introduce yourself.
 3. Once the developers give you the go-ahead to begin your changes, fork the repository to your own GitHub account.
