@@ -7,9 +7,12 @@
 Each of these must be installed first before you can build the COSMOS DevKit from source. These steps only need to be performed once, not on each build.
 - Visual 2013 (Any version except Beta, Express, Team, and Shell).
 - .NET Framework 4.5.
-- SQL Server Express 2012 LocalDB (PH/PH).
-- [Inno Quick Start Pack](http://www.jrsoftware.org/download.php/ispack.exe).
-- VMWare [Player Free](http://vmware.com/download/player/) or Workstation.
+- SQL Server Express 2012 LocalDB ([32-bit](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x86/SqlLocaLDB.MSI)/[64-bit](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x64/SqlLocalDB.MSI)).
+- Inno Quick Start Pack [32/64-bit](http://www.jrsoftware.org/download.php/ispack.exe).
+- VMWare Player (Free) [32/64-bit](http://vmware.com/download/player/) or Workstation.
+
+## Optional
+- VMware VIX API 1.11 [32/64-bit](http://www.vmware.com/download/download.do?downloadGroup=VIX-API-1110)
 
 # Getting the source
 Once you have all the prerequisites, you may download download the source using one of the following methods:
