@@ -81,7 +81,7 @@ Yes. Many of the developers on the team are using 64 bit Windows.
 
 ## What version of Visual Studio can I use to develop Cosmos?
 
-Currently we only support Visual Studio 2013 Pro/Ultimate. However, older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2013 Express is free and support is being developed/tested so there is not need to support Visual Studio 2010 further.
+Currently we only support Visual Studio 2013 Pro/Ultimate. Cosmos in Visual Studio 2015 is possible, but it has not been fully tested. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2013 Express is free and support is being developed/tested so there is not need to support Visual Studio 2010 further.
 
 ## Your website sucks! Can I help?
 
@@ -93,7 +93,7 @@ Console apps mostly for now. When we have more of the foundational pieces we wil
 
 ## What is the Dev Kit?
 
-The dev kit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [Building Dev Kit] for information on how to install it
+The dev kit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [Building Dev Kit] for information on how to install it. Keep in mind the latest Dev Kit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Dev Kits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
 
 ## What is X#?
 
