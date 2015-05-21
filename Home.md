@@ -2,7 +2,7 @@
 _Please note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported._
 
 #### Getting Started
-* [FAQ]
+* [FAQ](FAQ)
 * [Quick look under the hood](http://www.codeproject.com/KB/cs/CosmosUnderHood.aspx)
 * [Intro to plugs](http://www.codeproject.com/KB/cs/CosmosPlugs.aspx)
 * [What is the "devkit?"](Devkit)
