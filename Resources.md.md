@@ -30,7 +30,7 @@ These projects may be those of Cosmos users and may or may not be officially rel
 
 ## OS Development
 
-     [Bona Fide OS Development](http://www.osdever.net/)
-     [OSDev.org](http://wiki.osdev.org/Main_Page)
-     [Broken Thorne Operating System Development Series](http://www.brokenthorn.com/Resources/OSDevIndex.html)
+* [Bona Fide OS Development](http://www.osdever.net/)
+* [OSDev.org](http://wiki.osdev.org/Main_Page)
+* [Broken Thorne Operating System Development Series](http://www.brokenthorn.com/Resources/OSDevIndex.html)
 
