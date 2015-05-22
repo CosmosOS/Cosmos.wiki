@@ -1,13 +1,7 @@
-
-
-    Follow (898)
-    Subscribe
-
-Documentation Go Cosmos Projects
-Projects that use Cosmos
+## Projects that use Cosmos
 Here, you may find a list of active projects that are either involved in Cosmos or use it or IL2CPU in their own projects. If your project is not listed here, and you would like it to be, please post in the discussion boards saying so.
 
-Operating Systems
+### Operating Systems
 
 NoobOS - [http://noobos.codeplex.com](http://noobos.codeplex.com)
 Quicksilver - [http://quicksilveros.codeplex.com/](http://quicksilveros.codeplex.com/)
