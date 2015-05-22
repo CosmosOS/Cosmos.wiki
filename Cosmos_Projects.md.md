@@ -3,9 +3,9 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Operating Systems
 
-NoobOS - [http://noobos.codeplex.com](http://noobos.codeplex.com)
-Quicksilver - [http://quicksilveros.codeplex.com/](http://quicksilveros.codeplex.com/)
-EnvyOS - [http://envyos.codeplex.com](http://envyos.codeplex.com)
+* NoobOS - [http://noobos.codeplex.com](http://noobos.codeplex.com)
+* Quicksilver - [http://quicksilveros.codeplex.com/](http://quicksilveros.codeplex.com/)
+* EnvyOS - [http://envyos.codeplex.com](http://envyos.codeplex.com)
 * GruntyOS: Infinity - [http://youtube.com/gruntlover2](http://youtube.com/gruntlover2)
 * Mirus - [http://joshbeitler.github.com/mirus](http://joshbeitler.github.com/mirus)
 * WitchcraftOS - [http://witchcraftos.codeplex.com/](http://witchcraftos.codeplex.com/)
