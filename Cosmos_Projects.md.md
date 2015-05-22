@@ -1,0 +1,35 @@
+
+
+    Follow (898)
+    Subscribe
+
+Documentation Go Cosmos Projects
+Projects that use Cosmos
+Here, you may find a list of active projects that are either involved in Cosmos or use it or IL2CPU in their own projects. If your project is not listed here, and you would like it to be, please post in the discussion boards saying so.
+
+Operating Systems
+
+NoobOS - [http://noobos.codeplex.com](http://noobos.codeplex.com)
+Quicksilver - [http://quicksilveros.codeplex.com/](http://quicksilveros.codeplex.com/)
+EnvyOS - [http://envyos.codeplex.com](http://envyos.codeplex.com)
+GruntyOS: Infinity - [http://youtube.com/gruntlover2](http://youtube.com/gruntlover2)
+Mirus - [http://joshbeitler.github.com/mirus](http://joshbeitler.github.com/mirus)
+WitchcraftOS - [http://witchcraftos.codeplex.com/](http://witchcraftos.codeplex.com/)
+AzaDOS - [http://azados.codeplex.com/](http://azados.codeplex.com/)
+StringOS - [http://gruntxproductions.net/OCA/upload/Site/index.php/members1/stringos/](http://gruntxproductions.net/OCA/upload/Site/index.php/members1/stringos/)
+Plasmid - [http://plasmid.codeplex.com/](http://plasmid.codeplex.com/)
+ChronOS - [http://gruntxproductions.net/OCA/upload/Site/index.php/members1/chronos/](http://gruntxproductions.net/OCA/upload/Site/index.php/members1/chronos/)
+Shard - [http://gruntxproductions.net/OCA/upload/Site/index.php/members1/shard/](http://gruntxproductions.net/OCA/upload/Site/index.php/members1/shard/)
+Intrexity - [http://gruntxproductions.net/OCA/upload/Site/index.php/members1/intrexity/](http://gruntxproductions.net/OCA/upload/Site/index.php/members1/intrexity/)
+FlowDOS - [http://flowdos.codeplex.com](http://flowdos.codeplex.com)
+TransonOS - [http://trasonos.codeplex.com](http://trasonos.codeplex.com)
+UniqOS - [http://thecodeverse.org/](http://thecodeverse.org/)
+SACOS - [http://sacos.codeplex.com](http://sacos.codeplex.com)
+StringOS - [http://string.codeplex.com](http://string.codeplex.com)
+GLo, [http://glo.codeplex.com](http://glo.codeplex.com)
+
+
+Miscellaneous
+
+Open Cosmos Alliance - [http://cosmosalliance.tk](http://cosmosalliance.tk)
+
