@@ -14,7 +14,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 
 #### Contributing
-* [See this page if you want to start contributing|How to fix an issue with Cosmos or start developing for us]
+* [See this page if you want to start contributing/How to fix an issue with Cosmos or start developing for us](https://github.com/CosmosOS/Cosmos/wiki/Contributing)
 * Use the mailing list to ask for help or advice.
 * Use the issue tracker to report missing plugs/problems with Cosmos etc (not your OS code)
 * If the answer to your question is "It's not yet implemented", try and implement it#
