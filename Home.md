@@ -64,7 +64,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 * [Discussion boards](http://cosmos.codeplex.com/discussions)
 
 #### Helpful resources
-* [Resources]
+* [Resources](https://github.com/CosmosOS/Cosmos/wiki/Resources)
 * [Cosmos on Wikipedia](http://en.wikipedia.org/wiki/Cosmos_(operating_system))
 * [HxD Hex Editor](http://mh-nexus.de/en/hxd/)
 * [Wireshard Network Monitor](http://http//www.wireshark.org/)
