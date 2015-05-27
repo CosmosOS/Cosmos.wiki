@@ -16,10 +16,9 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 #### Contributing
 * [See this page if you want to start contributing/How to fix an issue with Cosmos or start developing for us](https://github.com/CosmosOS/Cosmos/wiki/Contributing)
 * Use the mailing list to ask for help or advice.
-* Use the issue tracker to report missing plugs/problems with Cosmos etc (not your OS code)
-* If the answer to your question is "It's not yet implemented", try and implement it#
+* [Use the issue tracker to report missing plugs/problems with Cosmos etc (not your OS code)](https://github.com/CosmosOS/Cosmos/issues)
+* If the answer to your question is "It's not yet implemented", try and implement it
 * See if your question is covered by any of the "How tos" below
-* [Easy to tackle issues](http://cosmos.codeplex.com/workitem/list/advanced?Status=Active&page=0)
 
 
 #### Joining
@@ -30,8 +29,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 
 #### Guides
-* [How to... Install COSMOS (for VS 2013 Pro/Ultimate/Express)]
-* *Deprecated* [How to... Install Cosmos (for VS Pro 2010 & above)|How to... Install COSMOS (for VS Pro 2010 & above)]
+* [How to... Install COSMOS (for VS 2013 Pro/Ultimate/Express)](https://github.com/CosmosOS/Cosmos/wiki/How-to...-Install-COSMOS-(for-VS-2013-Pro-Ultimate-Express))
 * [Using Visual Studio Express](http://cosmos.codeplex.com/wikipage?title=Using%20Visual%20Studio%20Express&referringTitle=Home)
 * [Cosmos on int0x10.com](https://int0x10.com/forums/forum-22.html)
 
