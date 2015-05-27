@@ -2,7 +2,7 @@
 
 ## What does Cosmos stand for?
 
-Officially is it the *C# Open Source Managed Operating System*, but we just go by Cosmos.
+Officially is it the **C# Open Source Managed Operating System**, but we just go by Cosmos.
 
 In fact, the name Cosmos was chosen before any meaning was attributed to it. Later we decided by chance what the letters stood for. Thus it is also Cosmos, and not COSMOS or CosmOS.
 
@@ -16,11 +16,11 @@ The C# refers to what we use to build Cosmos itself and is simply our personal p
 
 ## Can I use Visual Studio Express?
 
-The user kit supports Visual Studio Express. To build the Dev Kit, Visual Studio Professional or higher must be used. See [Using Visual Studio Express].
+The user kit supports Visual Studio Express. To build the Dev Kit, Visual Studio Professional or higher must be used. See [How to... Install COSMOS (for VS 2013 Pro Ultimate Express)](https://github.com/CosmosOS/Cosmos/wiki/How-to...-Install-COSMOS-(for-VS-2013-Pro-Ultimate-Express)).
 
 ## Can I run on something besides VMWare?
 
-Yes. Cosmos runs on real hardware (and you can debug wtih a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [Deployment].
+Yes. Cosmos runs on real hardware (and you can debug wtih a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [Deployment](https://github.com/CosmosOS/Cosmos/wiki/Deployment).
 
 ## Does Cosmos support Mono?
 
@@ -36,7 +36,7 @@ Users have produced demos that use basic networking and graphics, but the core t
 
 ## I'm getting an error about a plug. What can I do?
 
-Please see [Plugs].
+Please see [Plugs](https://github.com/CosmosOS/Cosmos/wiki/Plugs).
 
 ## How is Cosmos licensed?
 
@@ -61,13 +61,13 @@ We are also developing a TCP/IP stack. Imagine instead of deploying half a dozen
 World domination of course, but until we achieve that our goals are:
 
 * A reliable OS which never hangs (of course until hardware fails). Whichever program crashes, the OS should never hang or go unresponsive.
-* Very safe (Safe in the sense which is free from buffer overflows,heap overflows,exploits etc.)
+* Very safe (safe in the sense which is free from buffer overflows, heap overflows, exploits etc.)
 * Drivers and programs being able to be verifiable/tested. Even the Kernel should be verifiable at a later stage (maybe using TALx86)
 * The LINUX of tomorrow.
 
 ## How does Cosmos compare to Singularity?
 
-Cosmos and Singularity have a lot in common. Singularity however is only a research project to determine usefulness of pieces that might later be used in .NET and or future versions of Windows. Singularity itself is not intended to ship as a Microsoft supported operating system. In March 2008 Singularity was released to the public on CodePlex. However the license is for academic use only and thus differs greatly from the goals of Cosmos. *Developers of Cosmos should not look at Singularity source* to avoid contaminating Cosmos and violating the Singularity license.
+Cosmos and Singularity have a lot in common. Singularity however is only a research project to determine usefulness of pieces that might later be used in .NET and or future versions of Windows. Singularity itself is not intended to ship as a Microsoft supported operating system. In March 2008 Singularity was released to the public on CodePlex. However the license is for academic use only and thus differs greatly from the goals of Cosmos. **Developers of Cosmos should not look at Singularity source** to avoid contaminating Cosmos and violating the Singularity license.
 
 If you have looked at Singularity the past, you are welcome to develop on Cosmos however you must be careful not to use your knowledge of Singularity. Unless you were involved deeply into Singularity code this will likely not be a problem. If you are concerned about this, choose purposefully to develop in a different area of functionality in Cosmos.
 
@@ -82,10 +82,6 @@ Yes. Many of the developers on the team are using 64 bit Windows.
 ## What version of Visual Studio can I use to develop Cosmos?
 
 Currently we only support Visual Studio 2013 Pro/Ultimate. Cosmos in Visual Studio 2015 is possible, but it has not been fully tested. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2013 Express is free and support is being developed/tested so there is not need to support Visual Studio 2010 further.
-
-## Your website sucks! Can I help?
-
-Yes of course. But you must use OUR CMS. Every few weeks someone offers to webmaster and convert it to their favourite CMS or web language. Then they often disappear leaving it with us again... So because we always end up with the bag, and wish to do at least minor updates as well, we decide the web system to us. Otherwise yes, webmaster away!
 
 ## What works?
 
