@@ -3,7 +3,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 #### Getting Started
 * [FAQ](FAQ)
-* [Quick look under the hood](http://www.codeproject.com/KB/cs/CosmosUnderHood.aspx)
+* [Quick look under the hood](Quick look under the hood)
 * [Intro to plugs](Intro to Plugs)
 * [What is the "devkit?"](Devkit)
 * [Note to users of older releases](Older Releases)
