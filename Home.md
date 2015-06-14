@@ -30,7 +30,6 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 #### Guides
 * [How to... Install COSMOS (for VS 2013 Pro/Ultimate/Express)](https://github.com/CosmosOS/Cosmos/wiki/How-to...-Install-COSMOS-(for-VS-2013-Pro-Ultimate-Express))
-* [Using Visual Studio Express](http://cosmos.codeplex.com/wikipage?title=Using%20Visual%20Studio%20Express&referringTitle=Home)
 * [Cosmos on int0x10.com](https://int0x10.com/forums/forum-22.html)
 
 
