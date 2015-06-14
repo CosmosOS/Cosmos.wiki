@@ -43,12 +43,12 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 
 #### See It In Action
-* [Projects that use Cosmos|Cosmos Projects]
+* [Projects that use Cosmos](Cosmos Projects)
 * [Cosmos videos on YouTube](http://www.youtube.com/results?search_query=cosmos+c%23)
 
 
 #### Articles
-* [Develop your own operating system in C# or VB.NET](http://www.codeproject.com/KB/cs/CosmosMS5.aspx)
+* [Develop your own operating system in C# or VB.NET](https://github.com/zdimension/Cosmos/blob/master/Docs/index.md)
 * [Advance Cursor and GUI in cosmos tutorial](http://www.codeproject.com/Articles/842576/Cosmos-Large-Cursor-GUI-tutorial)
 * [Quick look under the hood](http://www.codeproject.com/KB/cs/CosmosUnderHood.aspx)
 * [Intro to plugs](http://www.codeproject.com/KB/cs/CosmosPlugs.aspx)
