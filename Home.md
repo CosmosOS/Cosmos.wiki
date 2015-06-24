@@ -50,8 +50,8 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 #### Articles
 * [Develop your own operating system in C# or VB.NET](https://github.com/zdimension/Cosmos/blob/master/Docs/index.md)
 * [Advance Cursor and GUI in cosmos tutorial](http://www.codeproject.com/Articles/842576/Cosmos-Large-Cursor-GUI-tutorial)
-* [Quick look under the hood](http://www.codeproject.com/KB/cs/CosmosUnderHood.aspx)
-* [Intro to plugs](http://www.codeproject.com/KB/cs/CosmosPlugs.aspx)
+* [Quick look under the hood](Quick look under the hood)
+* [Intro to plugs](Intro to plugs)
 
 
 #### Links
