@@ -1,3 +1,5 @@
+[Original article written by Kudzu](http://www.codeproject.com/Articles/220071/Csharp-Open-Source-Managed-Operating-System-Quick)
+
 ## Introduction
 Last year, I wrote my second Cosmos article which [introduced readers to Cosmos](http://www.codeproject.com/KB/cs/CosmosMS5.aspx) (C# Open Source Managed Operating System). The article however was a high level article which only introduced Cosmos and how to build a custom kernel. This article will demonstrate a brief description of how Cosmos does its magic, how it works under the hood.
 
