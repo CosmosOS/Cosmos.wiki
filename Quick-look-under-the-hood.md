@@ -9,11 +9,11 @@ Cosmos is not an operating system in the traditional sense, but instead it is an
 ## Introduction
 While Cosmos can boot on real hardware via USB, Ethernet, DVD, or even a real hard disk, most users use VMWare because it's faster during development. Given the following source code:
 
-![](http://www.codeproject.com/KB/cs/CosmosUnderHood/SNAG-0005_small.png)
+![](https://camo.githubusercontent.com/1f249b0fa3def3276426873ff122c2cab3f191e9/687474703a2f2f692e696d6775722e636f6d2f4866344c5a33632e706e67)
 
 When you press F5, your code will be turned into a full operating system and boot in VMWare:
 
-![](http://www.codeproject.com/KB/cs/CosmosUnderHood/SNAG-0003_small.png)
+![](https://camo.githubusercontent.com/256f5087a15fbc081a873583adb2a173b600a878/687474703a2f2f692e696d6775722e636f6d2f443346396334742e706e67)
 
 That might seem like magic to many. There certainly is a lot of code that had to be written to make this work as seamlessly as seen here. Here are the basic steps of what occurred.
 
