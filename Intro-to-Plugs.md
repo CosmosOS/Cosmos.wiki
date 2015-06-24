@@ -1,3 +1,5 @@
+[Original article written by Kudzu](http://www.codeproject.com/Articles/220076/Csharp-Open-Source-Managed-Operating-System-Intro)
+
 ## Introduction
 This article will demonstrate how to implement .NET code that relies on Windows APIs or internal calls in Cosmos. In addition, it will cover how to interface directly to the hardware using Cosmos and assembly or X#.
 
