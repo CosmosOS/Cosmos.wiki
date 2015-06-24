@@ -93,48 +93,45 @@ This is a small excerpt from the PATA (hard disk access) class. It is able to co
 ## X\# 
 Cosmos is written in C#. Cosmos developers including kernel developers stay in C#. However our IL2CPU libraries have to deal with assembly, and the few of us who deal with the compiler code of course muck about with X86. Previously we had our own class based "inline compiler". It worked reasonably well, but we always wanted something more. We affectionately call our solution X# (from X86). The idea is to keep all of our source in one place, and keep things very type safe. Our previous class based inline compiler did that. Typical code looked something like this:
 
-```csharp
-new Move(Registers.DX, (xComAddr + 1).ToString());
-new Move(Registers.AL, 0.ToString());
-new Out("dx", "al");// disable all interrupts
-new Move(Registers.DX, (xComAddr + 3).ToString());
-new Move(Registers.AL, 0x80.ToString());
-new Out("dx", "al");//  Enable DLAB (set baud rate divisor)
-new Move(Registers.DX, (xComAddr + 0).ToString());
-new Move(Registers.AL, 0x1.ToString());
-new Out("dx", "al");//      Set diviso (low byte)
-new Move(Registers.DX, (xComAddr + 1).ToString());
-new Move(Registers.AL, 0x00.ToString());
-new Out("dx", "al");// // set divisor (high byte)  
+```asm
+DebugStub_Const_VidBase equ 0xB8000
+
+DebugStub_Cls:
+Mov ESI, DebugStub_Const_VidBase
+
+DebugStub_Cls_Block1_Begin:
+Cmp ESI, 0xB8FA0
+JAE DebugStub_Cls_Block1_End
+Mov dword [ESI + 0], 0x00
+Inc ESI
+
+Mov dword [ESI + 0], 0x0A
+Inc ESI
+jmp DebugStub_Cls_Block1_Begin
+DebugStub_Cls_Block1_End:
+DebugStub_Cls_Exit:
+mov dword [static_field__Cosmos_Core_INTs_mLastKnownAddress], DebugStub_Cls_Exit
+Ret 
 ```
 It's type safe, and not too bad to read. However compare that now with X#:
 
 ```csharp
-UInt16 xComStatusAddr = (UInt16)(aComAddr + 5);
-Label = "WriteByteToComPort";
-Label = "WriteByteToComPort_Wait";
-DX = xComStatusAddr;
-AL = Port[DX];
-AL.Test(0x20);
-JumpIfEqual("WriteByteToComPort_Wait");
-DX = aComAddr;
-AL = Memory[ESP + 4];
-Port[DX] = AL;
-Return(4);
+const VidBase = $B8000
 
-Label = "DebugWriteEIP";
-AL = Memory[EBP + 3];
-EAX.Push();
-Call<WriteByteToComPort>();
-AL = Memory[EBP + 2];
-EAX.Push();
-Call<WriteByteToComPort>();
-AL = Memory[EBP + 1];
-EAX.Push();
-Call<WriteByteToComPort>();
-AL = Memory[EBP];
-EAX.Push();
-Call<WriteByteToComPort>();
-Return(); 
+function Cls {
+    ESI = #VidBase
+    
+	// End of Video Area
+	// VidBase + 25 * 80 * 2 = B8FA0
+	while ESI < $B8FA0 {
+		// Text
+		ESI[0] = $00
+		ESI++
+
+		// Colour
+		ESI[0] = $0A
+		ESI++
+	}
+}
 ```
 It's actually all C# and compilable. When it executes, the execution of these statements causes it to output X86 code which can then be built using an assembler. How is it done? Well, very similarly to how I did SQL in C# before LINQ came along.
