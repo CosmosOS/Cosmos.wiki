@@ -16,11 +16,12 @@ The C# refers to what we use to build Cosmos itself and is simply our personal p
 
 ## Can I use Visual Studio Express?
 
-The user kit supports Visual Studio Express. To build the Dev Kit, Visual Studio Professional or higher must be used. See [How to... Install COSMOS (for VS 2013 Pro Ultimate Express)](https://github.com/CosmosOS/Cosmos/wiki/How-to...-Install-COSMOS-(for-VS-2013-Pro-Ultimate-Express)).
+The user kit supports Visual Studio Express. To build the Dev Kit, Visual Studio Professional or higher must be used. This includes the free Visual Studio Community edition! See [How to... Install COSMOS (for VS 2013 Pro Ultimate Express)](https://github.com/CosmosOS/Cosmos/wiki/How-to...-Install-COSMOS-(for-VS-2013-Pro-Ultimate-Express)).
 
 ## Can I run on something besides VMWare?
 
 Yes. Cosmos runs on real hardware (and you can debug wtih a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [Deployment](https://github.com/CosmosOS/Cosmos/wiki/Deployment).
+We have Visual Studio integration for running using VMware and bochs.
 
 ## Does Cosmos support Mono?
 
