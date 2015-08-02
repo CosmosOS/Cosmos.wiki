@@ -1,4 +1,4 @@
-
+[Original article written by Kudzu](http://www.codeproject.com/Articles/99928/Develop-Your-Own-Operating-System-in-C-or-VB-NET)
 
 ###  Introducing Cosmos
 
