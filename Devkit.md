@@ -1,5 +1,5 @@
 # Important Notes
-- [Older releases] If you have previously installed a user kit, please uninstall it first.
+- If you have previously installed a user kit, please uninstall it first. See [Older releases](https://github.com/CosmosOS/Cosmos/wiki/Older releases/)
 - Because of the system requirements of Visual Studio 2015, Vista and older are not supported.
 
 # Prerequisites
