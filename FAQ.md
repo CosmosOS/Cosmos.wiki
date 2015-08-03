@@ -92,3 +92,7 @@ The dev kit is the source code for Cosmos. You can download it from the Source C
 ## What is X#?
 
 The goal is that Cosmos developers will never need to write assembly language. However a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed a HLA (High level assembler) which uses a language called X#.
+
+## why u mak an os cuz ther s alredy windosw and mac lol
+
+See [this page](https://2ndanomalyfromtheleft.files.wordpress.com/2014/08/cup-of-shut-up.jpg).
