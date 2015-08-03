@@ -10,8 +10,7 @@ And besides, VBOSMOS sounds stupid.
 
 ## Can I code in something besides C#?
 
-Yes. Despite C# being in the Cosmos name, any .NET language can be used including Visual Basic.NET, F#, Delphi Chrome and more.
-
+Yes. Despite C# being in the Cosmos name, any .NET language can be used including Visual Basic.NET, F#, Delphi Chrome and more. In fact, Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
 The C# refers to what we use to build Cosmos itself and is simply our personal preference of language.
 
 ## Can I use Visual Studio Express?
@@ -20,7 +19,7 @@ The user kit supports Visual Studio Express. To build the Dev Kit, Visual Studio
 
 ## Can I run on something besides VMWare?
 
-Yes. Cosmos runs on real hardware (and you can debug wtih a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [Deployment](https://github.com/CosmosOS/Cosmos/wiki/Deployment).
+Yes. Cosmos runs on real hardware (and you can debug with a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [Deployment](https://github.com/CosmosOS/Cosmos/wiki/Deployment).
 We have Visual Studio integration for running using VMware and bochs.
 
 ## Does Cosmos support Mono?
@@ -31,9 +30,11 @@ We supported Mono in the past and will again in the future. Currently Mono suppo
 
 Cosmos currently only runs on x86 and x64 processors. It has the capability to run on ARM and other processors as well but currently only Intel is supported.
 
-## Does Cosmos support graphics? Networking? etc?
+## Does Cosmos support graphics? Networking? Filesystem? etc?
 
 Users have produced demos that use basic networking and graphics, but the core team is still focused on kernel and debugger. When we have the foundation built to a sufficient level the core team will integrate the work of users into Cosmos itself.
+To answer your question, Cosmos currently has a working VMware SVGA driver (up to 1920x1200, but only works on VMware) and a non-working-at-the-moment VGA driver (up to 320x200, wow!).
+Basic networking is being worked on, and our FAT driver is almost ready.
 
 ## I'm getting an error about a plug. What can I do?
 
@@ -46,10 +47,6 @@ Cosmos is licensed under the New BSD license. Please see [License](https://githu
 ## Who develops Cosmos?
 
 Some crazy eccentric developers.
-
-## Can I use Visual Basic.NET? Ruby? Other
-
-Cosmos is actually not tied to C#, despite C# being part of the name. Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
 
 ## Why develop Cosmos?
 
@@ -76,13 +73,13 @@ If you have looked at Singularity the past, you are welcome to develop on Cosmos
 
 The .NET Micro Framework targets tiny devices and is interpreted. Cosmos targets both large and low resource machines and is compiled.
 
-## Can Cosmos be developed using 64 bit Windows?
+## Can Cosmos be developed using 64-bit Windows?
 
-Yes. Many of the developers on the team are using 64 bit Windows.
+Yes. Many of the developers on the team are using 64-bit Windows.
 
 ## What version of Visual Studio can I use to develop Cosmos?
 
-Currently we only support Visual Studio 2013 Pro/Ultimate. Cosmos in Visual Studio 2015 is possible, but it has not been fully tested. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2013 Express is free and support is being developed/tested so there is not need to support Visual Studio 2010 further.
+Currently we only support Visual Studio 2015 Pro/Ultimate/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
 
 ## What works?
 
@@ -90,7 +87,7 @@ Console apps mostly for now. When we have more of the foundational pieces we wil
 
 ## What is the Dev Kit?
 
-The dev kit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [Building Dev Kit] for information on how to install it. Keep in mind the latest Dev Kit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Dev Kits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
+The dev kit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [Devkit] for information on how to install it. Keep in mind the latest Dev Kit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Dev Kits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
 
 ## What is X#?
 
