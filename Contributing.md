@@ -1,7 +1,7 @@
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
-1. [Install the DevKit](), very important for making code contributions to the project.
-2. Get to know the team. Join the Yahoo Group or the IRC room and introduce yourself.
+1. [Install the DevKit](Devkit), very important for making code contributions to the project.
+2. Get to know the team. Join the [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev) or the [chat room](https://gitter.im/CosmosOS/Cosmos) and introduce yourself.
 3. Once the developers give you the go-ahead to begin your changes, fork the repository to your own GitHub account.
 4. Complete your code changes in a *well-documented manner*. Make sure that your code changes follow with the rest of the code in terms of semantics and commenting styles.
 5. ***TEST YOUR CODE***
@@ -13,7 +13,7 @@ If you run into trouble, try these steps:
 1. Google it. Chances are someone already had your problem and found a solution.
 2. Ask on the IRC and Yahoo Group page. Be patient as it may take a while before you get a response.
 
-Yahoo Group: <https://groups.yahoo.com/neo/groups/Cosmos-Dev/info>
+Yahoo Group: <https://tech.groups.yahoo.com/group/Cosmos-Dev>
 Be sure to introduce yourself by your GitHub username. Be patient when waiting for a response.
 
 For those fixing BountySource issues the project coordinators will discuss whether the fix is carried out to a satisfactory standard before marking the issue as closed and giving you your "bounty".
