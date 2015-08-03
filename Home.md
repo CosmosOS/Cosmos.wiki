@@ -9,10 +9,6 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 * [Note to users of older releases](Older Releases)
 
 
-#### Get Social
-* [Cosmos Facebook page](https://www.facebook.com/pages/Cosmos-Operating-System/10235842745)
-
-
 #### Contributing
 * [See this page if you want to start contributing/How to fix an issue with Cosmos or start developing for us](https://github.com/CosmosOS/Cosmos/wiki/Contributing)
 * Use the mailing list to ask for help or advice.
@@ -22,10 +18,11 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 
 #### Joining
-* [Yahoo# Group/Mailing list](https://groups.yahoo.com/neo/groups/Cosmos-Dev/info)
-* [Facebook fan page](http://www.facebook.com/pages/Cosmos-Operating-System/10235842745)
+* [Live chat on Gitter.im](https://gitter.im/CosmosOS/Cosmos)
+* [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev)
+* [Facebook](http://www.facebook.com/pages/Cosmos-Operating-System/10235842745)
 * [YouTube Channel](https://www.youtube.com/channel/UCsSKtqjfpSR0B3Ov4cBIarQ/)
-* [Cosmos IRC](Cosmos Chat Room)
+* [Resources](https://github.com/CosmosOS/Cosmos/wiki/Resources)
 
 
 #### Guides
@@ -48,10 +45,14 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 
 #### Articles
-* [Develop your own operating system in C# or VB.NET](https://github.com/zdimension/Cosmos/blob/master/Docs/index.md)
 * [Advance Cursor and GUI in cosmos tutorial](http://www.codeproject.com/Articles/842576/Cosmos-Large-Cursor-GUI-tutorial)
 * [Quick look under the hood](Quick look under the hood)
 * [Intro to plugs](Intro to plugs)
+* [Develop Your Own Operating System in C# or VB.NET](https://github.com/CosmosOS/Cosmos/wiki/Develop-Your-Own-Operating-System-in-C%23-or-VB.NET)
+* [X86 Assembly Debugger Preview](https://github.com/CosmosOS/Cosmos/wiki/Visual-Studio-X86-Assembly-Debugger)
+* [Making a Remote PC Slave for Debugging or Fun](http://www.codeproject.com/Articles/413942/Making-a-Remote-PC-Slave-for-Debugging-or-Fun) (old article, code deprecated)
+* [Cosmos Tutorials](https://int0x10.com/forums/forum-22.html)
+* [Cosmos Projects](https://github.com/CosmosOS/Cosmos/wiki/Cosmos-Projects)
 
 
 #### Links
