@@ -95,4 +95,4 @@ The goal is that Cosmos developers will never need to write assembly language. H
 
 ## why u mak an os cuz ther s alredy windosw and mac lol
 
-See [this page](https://2ndanomalyfromtheleft.files.wordpress.com/2014/08/cup-of-shut-up.jpg).
+See [this page](http://goo.gl/UZ2Ln3).
