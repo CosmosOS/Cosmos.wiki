@@ -20,11 +20,11 @@ Once you have all the prerequisites, you may download the source using one of th
 |---|---|---|
 | .zip | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.zip) | [Latest-zip](https://github.com/CosmosOS/Cosmos/archive/master.zip) |
 | .tar.gz | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.tar.gz) | [Latest-tar](https://github.com/CosmosOS/Cosmos/archive/master.tar.gz) |
-| git clone | ```git clone https://github.com/CosmosOS/Cosmos.git``` and then<br>```git reset --hard 90169ed``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
+| git clone | Clone (see for Dev) and then<br>```git reset --hard 90169ed``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
 | Github for Windows | N/A | [Open in app](github-windows://openRepo/https://github.com/CosmosOS/Cosmos) |
 
 # Building
 1. If you edited the Cosmos DevKit source using *Cosmos.sln*, be sure to set solution config to **Debug x86**.
 2. Make sure Visual Studio is **NOT running**.
-3. In the root directory of the DevKit files you downloaded earlier, run *install-VS2015.bat*.
+3. In the root directory of the DevKit files you downloaded earlier, run ```install-VS2015.bat```.
 4. Re-run Visual Studio and rebuild your project.
