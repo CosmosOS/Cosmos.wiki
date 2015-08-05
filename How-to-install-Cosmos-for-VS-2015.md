@@ -1,0 +1,57 @@
+## Important Notes
+- If you have previously installed a user kit, please uninstall it first. See [Older releases](https://github.com/CosmosOS/Cosmos/wiki/Older releases/)
+- Because of the system requirements of Visual Studio 2015, Vista and older are not supported.
+
+# How to install Cosmos for VS 2015
+
+#### Difficulty: Easy
+
+## Pre-requisite Software
+
+**Userkit and Devkit**
+- Visual Studio 2015 (Community edition is supported) [Download](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+- .NET Framework 4.5 [Download](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
+- VMWare Player (Free) [Download](https://www.vmware.com/go/downloadplayer) or Workstation [Download](https://www.vmware.com/go/downloadworkstation).
+
+**Devkit only**
+- VS 2015 SDK **Not a separate download, when you install VS 2015, check "Common Tools -> Visual Studio Extensibility Tools"**
+- SQL Server Express 2012 LocalDB [32-bit](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x86/SqlLocalDB.MSI) / [64-bit](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x64/SqlLocalDB.MSI).
+- Inno Quick Start Pack [Download](http://www.jrsoftware.org/download.php/ispack.exe)
+- VMware VIX API 1.11 [Download](http://www.vmware.com/download/download.do?downloadGroup=VIX-API-1110)
+
+## Installing Cosmos
+
+### Userkit
+
+1. Download [the latest release of Cosmos](https://github.com/CosmosOS/Cosmos/releases) (download the **exe** file)
+2. Wait for the download to complete then run the installer. Allow it to run as admin.
+    * Make sure **VS2015 is NOT running** when you do this.
+    * Make sure VMWare isn't running.
+    * Make sure you aren't about to do a Windows Update restart or something similarly stupid...
+3. Click "Next" then "Install"
+    * (if you fail this step you should give up now...)
+4. Wait for the install to progress. (**Tip:** At the end the installer may look like it is stalling, it is still doing something, just in the background)
+5. When finished it will very obviously say it has finished and have a "Finish" button - click the "Finish" button.
+6. Cosmos should now be installed. Follow other tutorials to find out how to create your first OS.
+
+## Devkit
+
+### 1. Getting the source
+[![Downloads](https://img.shields.io/github/downloads/CosmosOS/Cosmos/v0.20150130/total.svg)](https://github.com/CosmosOS/Cosmos/releases/tag/v0.20150130)
+
+Once you have all the prerequisites, you may download the source using one of the following methods:
+
+| File Type | Stable | Dev |
+|---|---|---|
+| .zip | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.zip) | [Latest-zip](https://github.com/CosmosOS/Cosmos/archive/master.zip) |
+| .tar.gz | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.tar.gz) | [Latest-tar](https://github.com/CosmosOS/Cosmos/archive/master.tar.gz) |
+| git clone | Clone (see for Dev) and then<br>```git reset --hard 90169ed``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
+| Github for Windows | N/A | [Open in app](github-windows://openRepo/https://github.com/CosmosOS/Cosmos) |
+
+### 2. Building and installing
+(if you have already installed) If you edited the Cosmos DevKit source using *Cosmos.sln*, be sure to set solution config to **Debug x86**.
+
+1. Make sure Visual Studio is **NOT running**.
+2. In the root directory of the DevKit files you downloaded earlier, run ```install-VS2015.bat```.
+3. Wait for the install to progress. (**Tip:** At the end the installer may look like it is stalling, it is still doing something, just in the background)
+4. VS will open with Cosmos loaded. You can now make changes to core assemblies of Cosmos. If you don't want to, you can close this VS window and create a new Cosmos project as with the user kit.
