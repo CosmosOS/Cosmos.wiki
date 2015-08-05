@@ -4,14 +4,15 @@
 
 [![Issue Stats](http://issuestats.com/github/CosmosOS/Cosmos/badge/pr?style=flat)](https://github.com/CosmosOS/Cosmos/pulls)
 [![Issue Stats](http://issuestats.com/github/CosmosOS/Cosmos/badge/issue?style=flat)](https://github.com/CosmosOS/Cosmos/issues)
+[![GitHub forks](https://img.shields.io/github/forks/CosmosOS/Cosmos.svg?style=flat)](https://github.com/CosmosOS/Cosmos/network)
 
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
-1. [Install the DevKit](Devkit), very important for making code contributions to the project.
+1. [Install the DevKit](Devkit), so you can make code changes to Cosmos core.
 2. Get to know the team. Join the [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev) or the [Gitter chat room](https://gitter.im/CosmosOS/Cosmos) and introduce yourself.
 3. Once the developers give you the go-ahead to begin your changes, fork the repository to your own GitHub account.
 4. Complete your code changes in a *well-documented manner*. Make sure that your code changes follow with the rest of the code in terms of semantics and commenting styles.
-5. ***TEST YOUR CODE***
+5. ***TEST*** _(and re-test)_ ***YOUR CODE***
 6. Submit a pull request through GitHub and tag one of the developers. Give the developers some time to review your changes. If you want your changes to be accepted, please be prompt in answering questions. If your changes are approved, your code will be merged into the main branch.
 7. Delete the branch on your account. If you would like to upload more code, create a new branch when you begin to avoid merge conflicts.
 
