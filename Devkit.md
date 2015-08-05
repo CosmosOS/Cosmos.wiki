@@ -14,6 +14,8 @@ Each of these must be installed first before you can build the COSMOS DevKit fro
 - VMware VIX API 1.11 [32/64-bit](http://www.vmware.com/download/download.do?downloadGroup=VIX-API-1110)
 
 # Getting the source
+[![Downloads](https://img.shields.io/github/downloads/CosmosOS/Cosmos/v0.20150130/total.svg)](https://github.com/CosmosOS/Cosmos/releases/tag/v0.20150130)
+
 Once you have all the prerequisites, you may download the source using one of the following methods:
 
 | File Type | Stable | Dev |
