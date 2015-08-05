@@ -13,13 +13,13 @@ And besides, VBOSMOS sounds stupid.
 Yes. Despite C# being in the Cosmos name, any .NET language can be used including Visual Basic.NET, F#, Delphi Chrome and more. In fact, Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
 The C# refers to what we use to build Cosmos itself and is simply our personal preference of language.
 
-## Can I use Visual Studio Express?
+## Can I use Visual Studio Community?
 
-The user kit supports Visual Studio Express. To build the Dev Kit, Visual Studio Professional or higher must be used. This includes the free Visual Studio Community edition! See [How to... Install COSMOS (for VS 2013 Pro Ultimate Express)](https://github.com/CosmosOS/Cosmos/wiki/How-to...-Install-COSMOS-(for-VS-2013-Pro-Ultimate-Express)).
+Visual Studio Community Edition is fully supported by Cosmos. See [[How to install Cosmos for VS 2015]].
 
 ## Can I run on something besides VMWare?
 
-Yes. Cosmos runs on real hardware (and you can debug with a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [Deployment](https://github.com/CosmosOS/Cosmos/wiki/Deployment).
+Yes. Cosmos runs on real hardware (and you can debug with a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [[Deployment]].
 We have Visual Studio integration for running using VMware and bochs.
 
 ## Does Cosmos support Mono?
@@ -38,7 +38,7 @@ Basic networking is being worked on, and our FAT driver is almost ready.
 
 ## I'm getting an error about a plug. What can I do?
 
-Please see [Plugs](https://github.com/CosmosOS/Cosmos/wiki/Plugs).
+Please see [[Plugs]].
 
 ## How is Cosmos licensed?
 
@@ -79,15 +79,15 @@ Yes. Many of the developers on the team are using 64-bit Windows.
 
 ## What version of Visual Studio can I use to develop Cosmos?
 
-Currently we only support Visual Studio 2015 Pro/Ultimate/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
+Currently we only support Visual Studio 2015 Pro/Enterprise/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
 
 ## What works?
 
 Console apps mostly for now. When we have more of the foundational pieces we will move to graphics.
 
-## What is the Dev Kit?
+## What is the Devkit?
 
-The dev kit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [Devkit] for information on how to install it. Keep in mind the latest Dev Kit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Dev Kits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
+The Devkit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [[Devkit]] for information on how to install it. Keep in mind the latest Devkit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Devkits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
 
 ## What is X#?
 
