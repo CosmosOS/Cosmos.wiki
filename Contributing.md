@@ -1,10 +1,11 @@
 [![Issues](https://img.shields.io/github/issues/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/issues)
 [![License](https://img.shields.io/github/license/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/blob/master/LICENSE.txt)
+[![Join the chat at https://gitter.im/CosmosOS/Cosmos](https://img.shields.io/badge/gitter-Join%20Chat-brightgreen.svg)](https://gitter.im/CosmosOS/Cosmos?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
 1. [Install the DevKit](Devkit), very important for making code contributions to the project.
-2. Get to know the team. Join the [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev) or the [chat room](https://gitter.im/CosmosOS/Cosmos) and introduce yourself.
+2. Get to know the team. Join the [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev) or the [Gitter chat room](https://gitter.im/CosmosOS/Cosmos) and introduce yourself.
 3. Once the developers give you the go-ahead to begin your changes, fork the repository to your own GitHub account.
 4. Complete your code changes in a *well-documented manner*. Make sure that your code changes follow with the rest of the code in terms of semantics and commenting styles.
 5. ***TEST YOUR CODE***
