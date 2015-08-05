@@ -2,6 +2,9 @@
 [![License](https://img.shields.io/github/license/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/blob/master/LICENSE.txt)
 [![Join the chat at https://gitter.im/CosmosOS/Cosmos](https://img.shields.io/badge/gitter-Join%20Chat-brightgreen.svg)](https://gitter.im/CosmosOS/Cosmos?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
+[![Issue Stats](http://issuestats.com/github/CosmosOS/Cosmos/badge/pr?style=flat)](https://github.com/CosmosOS/Cosmos/pulls)
+[![Issue Stats](http://issuestats.com/github/CosmosOS/Cosmos/badge/issue?style=flat)](https://github.com/CosmosOS/Cosmos/issues)
+
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
 1. [Install the DevKit](Devkit), very important for making code contributions to the project.
@@ -15,9 +18,10 @@ Want to help contribute to the Cosmos project? Here's what you need to do:
 If you run into trouble, try these steps:
 
 1. Google it. Chances are someone already had your problem and found a solution.
-2. Ask on the IRC and Yahoo Group page. Be patient as it may take a while before you get a response.
+2. Ask on the Gitter chat room and Yahoo Group page. Be patient as it may take a while before you get a response.
 
 Yahoo Group: <https://tech.groups.yahoo.com/group/Cosmos-Dev>
+
 Be sure to introduce yourself by your GitHub username. Be patient when waiting for a response.
 
 For those fixing BountySource issues the project coordinators will discuss whether the fix is carried out to a satisfactory standard before marking the issue as closed and giving you your "bounty".
