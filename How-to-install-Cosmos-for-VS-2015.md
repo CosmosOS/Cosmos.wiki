@@ -1,5 +1,6 @@
 ## Important Notes
 - If you have previously installed a user kit, please uninstall it first. See [Older releases](https://github.com/CosmosOS/Cosmos/wiki/Older releases/)
+- Visual Studio 2013 and older are no longer supported.
 - Because of the system requirements of Visual Studio 2015, Vista and older are not supported.
 
 # How to install Cosmos for VS 2015
