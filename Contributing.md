@@ -1,3 +1,6 @@
+[![Issues](https://img.shields.io/github/issues/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/issues)
+[![License](https://img.shields.io/github/license/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/blob/master/LICENSE.txt)
+
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
 1. [Install the DevKit](Devkit), very important for making code contributions to the project.
