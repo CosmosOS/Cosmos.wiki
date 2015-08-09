@@ -64,7 +64,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 * [[Resources]]
 * [Cosmos on Wikipedia](http://en.wikipedia.org/wiki/Cosmos_(operating_system))
 * [HxD Hex Editor](http://mh-nexus.de/en/hxd/)
-* [Wireshard Network Monitor](http://www.wireshark.org/)
+* [Wireshark Network Monitor](http://www.wireshark.org/)
 * [CIL Standard](http://www.ecma-international.org/publications/standards/Ecma-335.htm)
 * [A good intro to x86 Assembly](http://en.wikibooks.org/wiki/X86_Assembly)
 * [OSDev.org](http://osdev.org/)
