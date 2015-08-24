@@ -11,7 +11,7 @@
 
 #### What is the Userkit?
 
-The Userkit is what you want to download if you begin with Cosmos and don't want to male changes to Cosmos core. It contains all the required project files for creating an OS and is regularly updated. Latest version is [20150130](https://github.com/CosmosOS/Cosmos/releases). It's in fact the installer version of one devkit version.
+The Userkit is what you want to download if you begin with Cosmos and don't want to make changes to Cosmos core. It contains all the required project files for creating an OS and is regularly updated. Latest version is [20150130](https://github.com/CosmosOS/Cosmos/releases). It's in fact the installer version of one devkit version.
 
 #### What is the Devkit?
 
