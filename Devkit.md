@@ -1,1 +1,1 @@
- 
+[How to Build Cosmos dev kit](https://github.com/CosmosOS/Cosmos) is redirect to this page, which is blank, please fix it, thanks. 
