@@ -81,6 +81,12 @@ Yes. Many of the developers on the team are using 64-bit Windows.
 
 Currently we only support Visual Studio 2015 Pro/Enterprise/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
 
+## What is this .editorconfig file and how do I use it?
+
+The EditorConfig project defines a simple file format for configuring common text-editor options such as indentation sizes. These configuration files are designed to sit alongside a project's source code, allowing text editors to use the right options on a file-by-file basis. The EditorConfig project provides plugins for many common text editors, making the format fully cross-platform.
+
+You can download and install EditorConfig support for Visual Studio [here](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328).
+
 ## What works?
 
 Console apps mostly for now. When we have more of the foundational pieces we will move to graphics.
