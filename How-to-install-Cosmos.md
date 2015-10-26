@@ -3,7 +3,7 @@
 - Visual Studio 2013 and older are no longer supported.
 - Because of the system requirements of Visual Studio 2015, Vista and older are not supported.
 
-# How to install Cosmos for VS 2015
+# How to install Cosmos
 
 #### Difficulty: Easy
 
