@@ -5,7 +5,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 * [[FAQ]]
 * [[Quick look under the hood]]
 * [[Intro to plugs]]
-* [What is the "devkit?"](https://github.com/CosmosOS/Cosmos/wiki/How-to-install-Cosmos-for-VS-2015#what-is-the-devkit)
+* [What is the "devkit?"](https://github.com/CosmosOS/Cosmos/wiki/How-to-install-Cosmos#what-is-the-devkit)
 * [[Note to users of older releases|Older Releases]]
 
 
