@@ -23,7 +23,6 @@ The Devkit (for Development kit) is the thing to use if you want/need to make ch
 - Visual Studio 2015 (Community edition is supported) [Download](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 - .NET Framework 4.5 [Download](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
 - VMWare Player (Free) [Download](https://www.vmware.com/go/downloadplayer) or Workstation [Download](https://www.vmware.com/go/downloadworkstation).
-
 - Note if you have win 10 to might need .NET Framework 4.5 [Download](https://www.microsoft.com/en-au/download/details.aspx?id=21)
 
 **Devkit only**
