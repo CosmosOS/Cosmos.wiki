@@ -8,7 +8,7 @@
 
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
-1. [[Install the DevKit|How to install Cosmos for VS 2015]], so you can make code changes to Cosmos core.
+1. [[Install the DevKit|How to install Cosmos]], so you can make code changes to Cosmos core.
 2. Get to know the team. Join the [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev) or the [Gitter chat room](https://gitter.im/CosmosOS/Cosmos) and introduce yourself.
 3. Once the developers give you the go-ahead to begin your changes, fork the repository to your own GitHub account.
 4. Complete your code changes in a *well-documented manner*. Make sure that your code changes follow with the rest of the code in terms of semantics and commenting styles.
