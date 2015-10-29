@@ -2,7 +2,7 @@
 
 ## HELP im getting Error while invoking l2cpu
 
-We are working on this try to install .NET 3.5 
+We are working on this. Try to install .NET 3.5 
 
 ## What does Cosmos stand for?
 
