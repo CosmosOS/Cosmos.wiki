@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+## HELP im getting Error while invoking l2cpu
+
+We are working on this try to install .NET 3.5 
+
 ## What does Cosmos stand for?
 
 Officially is it the **C# Open Source Managed Operating System**, but we just go by Cosmos.
