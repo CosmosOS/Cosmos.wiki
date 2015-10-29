@@ -22,7 +22,7 @@ You should know that OS development is not only about having a fancy GUI. Why wo
 
 **But I don't have anything better than Express**
 
-Cosmos worked fine with VS 2010 Express in older versions - read [[How to install Cosmos for VS 2015]].
+Cosmos worked fine with VS 2010 Express in older versions - read [[How to install Cosmos]].
 
 **Why should I upgrade?**
 
