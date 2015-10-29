@@ -24,7 +24,7 @@ The Devkit (for Development kit) is the thing to use if you want/need to make ch
 - .NET Framework 4.5 [Download](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
 - VMWare Player (Free) [Download](https://www.vmware.com/go/downloadplayer) or Workstation [Download](https://www.vmware.com/go/downloadworkstation).
 
-Note if you have win 10 to might need .NET Framework 4.5 [Download](https://www.microsoft.com/en-au/download/details.aspx?id=21)
+- Note if you have win 10 to might need .NET Framework 4.5 [Download](https://www.microsoft.com/en-au/download/details.aspx?id=21)
 
 **Devkit only**
 - VS 2015 SDK **Not a separate download, when you install VS 2015, check "Common Tools -> Visual Studio Extensibility Tools"**
