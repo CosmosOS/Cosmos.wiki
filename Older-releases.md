@@ -26,6 +26,6 @@ Cosmos worked fine with VS 2010 Express in older versions - read [[How to instal
 
 **Why should I upgrade?**
 
-The latest releases have many, many more features, a better kernel, and a better compiler. We are more able to give you help if you use them.
+The latest releases have many, many more features, a better kernel, a better compiler, and bug fix's. We are more able to give you help if you use them.
 
 Hopefully this was able to answer some of your questions, users of ye olde time releases.
