@@ -1,0 +1,109 @@
+# Creating a GUI - The basics
+Creating a GUI in Cosmos is hard. The code itself is easy to understand, but most of the tutorials out there are quite outdated and no longer work. Once you have a screen object the rest is quite simple but most COSMOSers get stuck at the first hurdle, rings.
+
+## Rings
+Rings are a safety feature that COSMOS uses that means the kernel (which runs in RING 3 - USER) can only talk to its own ring an the ones adjacent to it (2 - SYSTEM). This means that it is not possible to create or use a screen in the Kernel or your main COSMOS project, you need to make a new project. This will run in RING 2 - SYSTEM and will thus be able to talk to both the kernel in ring 3 and the hardware ring, where the screen lies, in ring 1 - HAL.
+
+To do this right click on your solution on the right hand side and click Add->New Project. Then add a new COSMOS C# OS, call it Hardware. Now you need to both delete the NEW Cosmos boot project (called HardwareBoot) and the Kernel.cs file found within the main Hardware project.
+
+The next job is to allow this project to talk to the screen. To do this right click on the references section of the Hardware project->add references. Now search for cosmos and add all the references (by selecting them with shift-click then pressing ENTER)
+
+Now go into the AssemblyInfo.cs of the Hardware project file and add the lines bellow:
+
+```
+using Cosmos.Common;
+[assembly: Ring(Ring.System)]
+```
+
+Well done, you now have a project running in Ring 2.
+
+## A display Driver
+The next step is to actually make a display driver. This is quite self-explanatory. All you need to do is right-click on the hardware project and add a new C# class. Call it DisplayDriver. Now paste this code into the file:
+
+```c#
+using Cosmos.HAL;
+using Sys = Cosmos.System;
+namespace Display
+{
+    public class DisplayDriver
+    {
+
+        protected VGAScreen screen;
+        private int width, height;
+
+        public DisplayDriver()
+        {
+            screen = new VGAScreen();
+        }
+
+        public void init ()
+        {
+            screen.SetGraphicsMode(VGAScreen.ScreenSize.Size320x200, VGAScreen.ColorDepth.BitDepth8);
+            screen.Clear(0);
+            width = screen.PixelWidth;
+            height = screen.PixelHeight;
+        }
+
+        public virtual void setPixel (int x, int y, int c)
+        {
+            if (screen.GetPixel320x200x8((uint)x, (uint)y) != (uint)c)
+                setPixelRaw(x, y, c);
+        }
+
+        public virtual byte getPixel (int x, int y)
+        {
+            return (byte)screen.GetPixel320x200x8((uint)x, (uint)y);
+        }
+
+        public virtual void clear ()
+        {
+            clear(0);
+        }
+
+        public virtual void clear (int c)
+        {
+            screen.Clear(c);
+        }
+
+        public virtual void step() { }
+
+        public int getWidth()
+        {
+            return width;
+        }
+
+        public int getHeight()
+        {
+            return height;
+        }
+
+        public void setPixelRaw (int x, int y, int c)
+        {
+
+            screen.SetPixel320x200x8((uint)x, (uint)y, (uint)c);
+
+        }
+    }
+}
+```
+This has all the code you need for making basic screen transactions, but is quite slow and is not buffered.
+
+## Using the driver
+To use the driver all you need to do is:
+
+1. Add the hardware project as a reference in your main project
+
+2. Import the class by adding `using Display;` to the top of your kernel
+
+3. Create a member, `display`,  of your kernel class of class `DisplayDriver`
+
+4. Add this code to your before run function:
+
+   ```c#
+   display = new BufferedDisplayDriver();
+   display.init();
+   ```
+
+And you're done, you can now make your own GUI using the `DisplayDriver`
+
+--vogon101
