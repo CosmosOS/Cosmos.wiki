@@ -3,6 +3,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Operating Systems
 
+* BasicOS - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
 * NoobOS - [http://noobos.codeplex.com](http://noobos.codeplex.com)
 * Quicksilver - [http://quicksilveros.codeplex.com/](http://quicksilveros.codeplex.com/)
 * EnvyOS - [http://envyos.codeplex.com](http://envyos.codeplex.com)
