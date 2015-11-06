@@ -111,6 +111,7 @@ Calling method:
     push ebp  // Save original EBP
     mov ebp, esp // Set new method base pointer
 
+    push dword 0  // make room on the stack for the return value
     call GetValue() // call the actual method
 
     test dword ECX, 0x2 // if second bit of the ECX register is set, an exception occurred in the method (directly or indirectly)
@@ -150,4 +151,3 @@ GetValue():
 
     ret // return to caller. Don't cleanup here.
 ```
-
