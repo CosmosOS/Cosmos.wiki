@@ -1,4 +1,4 @@
-                                                   Under construction
+Under construction
 DevKit is userkit where you can edit and change the code of Cosmos Interal Drivers, etc. And where is much more updates than on userkit, becuase they are changing everyday.
 <br>
 ## How to install DevKit
