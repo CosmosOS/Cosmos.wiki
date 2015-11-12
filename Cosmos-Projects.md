@@ -26,6 +26,11 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Tools
 
+
+### Framework
+
+* dewitcher - [http://dewitcher.codeplex.com](http://dewitcher.codeplex.com)
+
 ### Miscellaneous
 
 Open Cosmos Alliance - [http://cosmosalliance.tk](http://cosmosalliance.tk)
