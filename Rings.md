@@ -18,7 +18,7 @@ To do this right click on your solution on the right hand side and click Add->Ne
 The next job is to allow this project to talk to the screen. To do this right click on the references section of the Hardware project->add references. Now search for cosmos and add all the references (by selecting them with shift-click then pressing ENTER)
 
 Now go into the AssemblyInfo.cs of the Hardware project file and add the lines bellow:
+`using Cosmos.Common;
+[assembly: Ring(Ring.System)]`
 
-using Cosmos.Common;
-[assembly: Ring(Ring.System)]
 Well done, you now have a project running in Ring 2.
