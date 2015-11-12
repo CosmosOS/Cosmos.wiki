@@ -19,6 +19,7 @@ The next job is to allow this project to talk to the screen. To do this right cl
 
 Now go into the AssemblyInfo.cs of the Hardware project file and add the lines bellow:
 `using Cosmos.Common;
+
 [assembly: Ring(Ring.System)]`
 
 Well done, you now have a project running in Ring 2.
