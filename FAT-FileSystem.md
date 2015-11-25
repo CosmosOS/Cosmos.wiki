@@ -12,7 +12,39 @@ FAT types are:
 
 Cosmos is currently working on FAT. Almost done.
 ## Using FAT
-(Under construction.)
+Under construction.
+### Reading to file
+```C#
+public string[] ReadText(string FileAdr) //Returns the lines of text in string[].
+{
+     string[] FileRead;
+     FileRead = File.ReadAllLines(FileAdr);
+     return FileRead;
+}
+public byte[] Read(string FileAdr) //Returns the readed file in bytes.
+{
+     byte[] FileRead;
+     FileRead = File.ReadAllBytes(FileAdr);
+     return FileRead;
+}
+```
+### Getting all files and folders from address
+```C#
+public string[] GetFsFadr(string Adr) // Get Files From Address
+{
+    string[] Files = new string[256];
+    if (Directory.GetFiles(Adr).Length > 0)
+        Files = Directory.GetFiles(Adr);
+    else
+        Files[0] = "No files found.";
+    return Files;
+ }
+public string[] GetDirFadr(string Adr) // Get Directories From Address
+{
+    var Dirs = Directory.GetDirectories(Adr);
+    return Dirs;
+}
+```
 ## Warning/Achtung!
 **DON'T USE THIS ON REAL HARDWARE. IT COULD DAMAGE ALL YOUR DATA, FILES AND OTHER. BETTER USE VMWARE, MOST EFFICENT AND SAFEST WAY TO DEBUG AND ENJOY YOUR OS.**
 ## FAT doesn't work!
