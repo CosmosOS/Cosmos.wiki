@@ -99,6 +99,10 @@ Console apps mostly for now. When we have more of the foundational pieces we wil
 
 The Devkit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [[Devkit]] for information on how to install it. Keep in mind the latest Devkit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Devkits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
 
+## Why can't I install the devkit ( it reports errors while compiling it )
+
+Make sure you have Inno setup, vmware and that you have updated Visual Studio 2015 to U1. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects  and give you a link which you will click. Then update Vs2015 and make sure you check ALL the extensibility tools. If vmware does not work, but it should, repair it from the setup.
+
 ## What is X#?
 
 The goal is that Cosmos developers will never need to write assembly language. However a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed a HLA (High level assembler) which uses a language called X#.
