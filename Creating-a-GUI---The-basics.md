@@ -10,16 +10,21 @@ The next job is to allow this project to talk to the screen. To do this right cl
 
 Now go into the AssemblyInfo.cs of the Hardware project file and add the lines bellow:
 
+C#
 ```
 using Cosmos.Common;
 [assembly: Ring(Ring.System)]
 ```
-
+vb.net
+```
+Imports Cosmos.Common
+<Assembly: Ring(Ring.System)>
+```
 Well done, you now have a project running in Ring 2.
 
 ## A display Driver
 The next step is to actually make a display driver. This is quite self-explanatory. All you need to do is right-click on the hardware project and add a new C# class. Call it DisplayDriver. Now paste this code into the file:
-
+C#
 ```c#
 using Cosmos.HAL;
 using Sys = Cosmos.System;
@@ -86,6 +91,65 @@ namespace Display
     }
 }
 ```
+vb.net
+```vb.net
+Imports Cosmos.HAL
+Imports Sys = Cosmos.System
+Namespace Display
+	Public Class DisplayDriver
+
+		Protected screen As VGAScreen
+		Private width As Integer, height As Integer
+
+		Public Sub New()
+			screen = New VGAScreen()
+		End Sub
+
+		Public Sub init()
+			screen.SetGraphicsMode(VGAScreen.ScreenSize.Size320x200, VGAScreen.ColorDepth.BitDepth8)
+			screen.Clear(0)
+			width = screen.PixelWidth
+			height = screen.PixelHeight
+		End Sub
+
+		Public Overridable Sub setPixel(x As Integer, y As Integer, c As Integer)
+			If screen.GetPixel320x200x8(CUInt(x), CUInt(y)) <> CUInt(c) Then
+				setPixelRaw(x, y, c)
+			End If
+		End Sub
+
+		Public Overridable Function getPixel(x As Integer, y As Integer) As Byte
+			Return CByte(screen.GetPixel320x200x8(CUInt(x), CUInt(y)))
+		End Function
+
+		Public Overridable Sub clear()
+			clear(0)
+		End Sub
+
+		Public Overridable Sub clear(c As Integer)
+			screen.Clear(c)
+		End Sub
+
+		Public Overridable Sub [step]()
+		End Sub
+
+		Public Function getWidth() As Integer
+			Return width
+		End Function
+
+		Public Function getHeight() As Integer
+			Return height
+		End Function
+
+		Public Sub setPixelRaw(x As Integer, y As Integer, c As Integer)
+
+			screen.SetPixel320x200x8(CUInt(x), CUInt(y), CUInt(c))
+
+		End Sub
+	End Class
+End Namespace
+
+```
 This has all the code you need for making basic screen transactions, but is quite slow and is not buffered.
 
 ## Using the driver
@@ -98,12 +162,16 @@ To use the driver all you need to do is:
 3. Create a member, `display`,  of your kernel class of class `DisplayDriver`
 
 4. Add this code to your before run function:
-
+C#
    ```c#
    display = new BufferedDisplayDriver();
    display.init();
    ```
-
+vb.net
+   ```vb.net
+display = New BufferedDisplayDriver()
+display.init()
+   ```
 And you're done, you can now make your own GUI using the `DisplayDriver`
 
 --vogon101
