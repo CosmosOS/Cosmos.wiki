@@ -164,12 +164,12 @@ To use the driver all you need to do is:
 4. Add this code to your before run function:
 C#
    ```c#
-   display = new BufferedDisplayDriver();
+   display = new DisplayDriver();
    display.init();
    ```
 vb.net
    ```vb.net
-display = New BufferedDisplayDriver()
+display = New DisplayDriver()
 display.init()
    ```
 And you're done, you can now make your own GUI using the `DisplayDriver`
