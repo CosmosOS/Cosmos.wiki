@@ -106,7 +106,3 @@ Make sure you have Inno setup, vmware and that you have updated Visual Studio 20
 ## What is X#?
 
 The goal is that Cosmos developers will never need to write assembly language. However a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed a HLA (High level assembler) which uses a language called X#.
-
-## why u mak an os cuz ther s alredy windosw and mac lol
-
-See [this page](http://goo.gl/UZ2Ln3).
