@@ -14,3 +14,13 @@ To add a kernel to the TestRunner, open the config file and add  line below `eng
 like this line:
 
 `engine.AddKernel(typeof(Cosmos.Kernel.Tests.Fat.Kernel).Assembly.Location);`
+
+#Running
+
+After freshly installing the devkit, visual studio should open.
+Install the Bochs x86 emulator, google it :)
+in the solution, go to tests > testrunner > cosmos.testrunner > program.cs
+make sure cosmos.testrunner.console.program is the projects startup object
+to the left of the start button, make sure cosmos.testrunner is selected, also make sure you are using the x86 config
+and you can run! :) several windows will open, because it is testing multiple kernels.
+at the end it will ask if you want to save the results, you dont need to unless you really want to trace stuff.
