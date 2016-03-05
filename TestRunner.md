@@ -15,7 +15,7 @@ like this line:
 
 `engine.AddKernel(typeof(Cosmos.Kernel.Tests.Fat.Kernel).Assembly.Location);`
 
-#Running
+###Running
 
 After freshly installing the devkit, Visual Studio should open.
 
