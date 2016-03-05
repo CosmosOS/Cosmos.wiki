@@ -27,7 +27,6 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 #### Guides
 * [[How to install Cosmos]]
-* [Cosmos on int0x10.com](https://int0x10.com/forums/forum-22.html)
 
 
 #### Videos
