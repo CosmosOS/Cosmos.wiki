@@ -17,16 +17,14 @@ like this line:
 
 #Running
 
-After freshly installing the devkit, visual studio should open.
+After freshly installing the devkit, Visual Studio should open.
 
-Install the Bochs x86 emulator, google it :)
+Install the Bochs x86 emulator from sourceforge, google it.
 
-in the solution, go to tests > testrunner > cosmos.testrunner > program.cs
+In the solution, go to Tests > TestRunner > Cosmos.TestRunner > Program.cs
 
-make sure cosmos.testrunner.console.program is the projects startup object
+To the left of the start button, make sure Cosmos.TestRunner is selected, also make sure you are using the x86 config.
 
-to the left of the start button, make sure cosmos.testrunner is selected, also make sure you are using the x86 config
+Then you can run! :) Several windows will open, because it is testing multiple kernels.
 
-and you can run! :) several windows will open, because it is testing multiple kernels.
-
-at the end it will ask if you want to save the results, you dont need to unless you really want to trace stuff.
+At the end it will ask if you want to save the results, you don't need to unless you really want to trace stuff.
