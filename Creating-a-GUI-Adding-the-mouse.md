@@ -1,15 +1,15 @@
 **Please read [This](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI---The-basics) before you read this.**
 
-Amusing you have a display driver and the rings system under the belt, adding a mouse is quit easy.
+Amusing you have a display driver and the rings system under the belt, adding a mouse is quite easy.
 
-its recommend that you use a _**double Buffer**_ for this or the screen will flicker a lot.
+It is recommended that you use a _**double Buffer**_ for this or the screen will flicker a lot.
 
 
-Fist we create a mouse
+First we create a mouse
 ```csharp
 public static Mouse m = new Mouse();
 ```
-Next you want to init the mouse with you screen size
+Next you want to initialize the mouse with your screen size
 All that remains is to draw it, (note you want to redraw every frame)
 ```csharp
 Screen.SetPixel(m.X,m.Y,40);
