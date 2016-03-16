@@ -3,7 +3,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 #### Getting Started
 * [[FAQ]]
-*[[Cosmos Projects]]
+* [[Cosmos Projects]]
 * [[Quick look under the hood]]
 * [[Intro to plugs]]
 * [What is the "devkit?"](https://github.com/CosmosOS/Cosmos/wiki/How-to-install-Cosmos#what-is-the-devkit)
