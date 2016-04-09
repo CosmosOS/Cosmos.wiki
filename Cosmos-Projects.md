@@ -11,7 +11,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * GruntyOS: Infinity - [http://youtube.com/gruntlover2](http://youtube.com/gruntlover2)
 * Mirus - [http://joshbeitler.github.com/mirus](http://joshbeitler.github.com/mirus)
 * WitchcraftOS - [http://witchcraftos.codeplex.com/](http://witchcraftos.codeplex.com/)
-* AzaDOS - [http://azados.codeplex.com/](http://azados.codeplex.com/)
+* Ari OS - [http://arios.codeplex.com/](http://arios.codeplex.com/)
 * StringOS - [http://gruntxproductions.net/OCA/upload/Site/index.php/members1/stringos/](http://gruntxproductions.net/OCA/upload/Site/index.php/members1/stringos/)
 * Plasmid - [http://plasmid.codeplex.com/](http://plasmid.codeplex.com/)
 * ChronOS - [http://gruntxproductions.net/OCA/upload/Site/index.php/members1/chronos/](http://gruntxproductions.net/OCA/upload/Site/index.php/members1/chronos/)
@@ -34,5 +34,5 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Miscellaneous
 
-Open Cosmos Alliance - [http://cosmosalliance.tk](http://cosmosalliance.tk)
+
 
