@@ -27,12 +27,11 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Tools
 
-
+* Jacob's (from JacOS)Cosmos C# Introduction - [https://docs.google.com/document/d/1S2neqs6GLWM1oOl1IbFiLRQMVvIzgsLgsd7_5PnBPFE/mobilebasic?pli=1] (https://docs.google.com/document/d/1S2neqs6GLWM1oOl1IbFiLRQMVvIzgsLgsd7_5PnBPFE/mobilebasic?pli=1)
 ### Framework
 
 * dewitcher - [http://dewitcher.codeplex.com](http://dewitcher.codeplex.com)
 
 ### Miscellaneous
-
 
 
