@@ -14,7 +14,6 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * ExcLavOS (previously TrasonOS) - [http://exclavos.codeplex.com/](http://exclavos.codeplex.com/)
 * StringOS - [http://string.codeplex.com](http://string.codeplex.com)
 * GLo, [http://glo.codeplex.com](http://glo.codeplex.com)
-* DuNodes - [https://github.com/Maldus0/DuNodes](https://github.com/Maldus0/DuNodes)
 
 ### Tools
 
