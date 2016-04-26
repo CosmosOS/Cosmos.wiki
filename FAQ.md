@@ -3,7 +3,7 @@
 ## HELP im getting Error while invoking IL2CPU 
 
 We are working on this. Try to install .NET 3.5
-if you use the devkit(as of 14/03 (30/14 if your in the US)) you need to update from .net 4.5 to 4.5.2 
+if you use the devkit(as of 14/03 (03/14 if your in the US)) you need to update from .net 4.5 to 4.5.2 
 
 ## What does Cosmos stand for?
 
