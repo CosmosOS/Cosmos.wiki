@@ -5,6 +5,9 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 * PunkOS - [https://github.com/zarlo/PunkOS](https://github.com/zarlo/PunkOS)
 * BasicOS(Is A Good OS Base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
+* PashOS - [https://github.com/Myvar/PashOS](https://github.com/Myvar/PashOS)
+* SharpOS - [https://github.com/MichaelTheShifter/sharpos](https://github.com/MichaelTheShifter/sharpos)
+Old will not work on cosmos as of rings been added
 * Quicksilver - [https://github.com/jpal12/quicksilver-os](https://github.com/jpal12/quicksilver-os)
 * GruntyOS: Infinity - [http://youtube.com/gruntlover2](http://youtube.com/gruntlover2)
 * WitchcraftOS - [http://witchcraftos.codeplex.com/](http://witchcraftos.codeplex.com/)
@@ -22,3 +25,5 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 ### Framework
 
 * dewitcher - [http://dewitcher.codeplex.com](http://dewitcher.codeplex.com)
+* CosmosGuiFramework [https://github.com/Myvar/CosmosGuiFramework](https://github.com/Myvar/CosmosGuiFramework)
+* il2asm [https://github.com/Myvar/il2asm](https://github.com/Myvar/il2asm)
