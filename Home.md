@@ -5,6 +5,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 * [[FAQ]]
 * [[Cosmos Projects]]
 * [[GUI]]
+* [[Features]]
 * [[Quick look under the hood]]
 * [[Intro to plugs]]
 * [What is the "devkit?"](https://github.com/CosmosOS/Cosmos/wiki/How-to-install-Cosmos#what-is-the-devkit)
