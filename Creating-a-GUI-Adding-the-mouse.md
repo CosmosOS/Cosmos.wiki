@@ -1,6 +1,6 @@
-**Please read [This](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI---The-basics) before you read this.**
+**Please read [This](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI---The-basics), before you read this.**
 
-Amusing you have a display driver and the rings system under the belt, adding a mouse is quite easy.
+Assuming you have a display driver and the rings system under the belt, adding a mouse is quite easy.
 
 It is recommended that you use a _**double Buffer**_ for this or the screen will flicker a lot.
 
