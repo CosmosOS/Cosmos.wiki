@@ -157,7 +157,7 @@ To use the driver all you need to do is:
 
 1. Add the hardware project as a reference in your main project
 
-2. Import the class by adding `using Display;` to the top of your kernel
+2. Import the class by adding `using Hardware;` to the top of your kernel
 
 3. Create a member, `display`,  of your kernel class of class `DisplayDriver`
 
