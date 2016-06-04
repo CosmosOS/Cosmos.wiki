@@ -6,7 +6,7 @@ You need to get whole copy of Cosmos from GitHub, and then run the install-VS201
 <br>
 * Visual Studio 2015
 * Visual Studio 2015 SDK
-* InnoSetup
+* InnoSetup with the free Preprocessor Add-on
 * VMWare VIX (Optional, recommended)
 * .NET Framework 3.5 (you NEED .net 3.5 or you will get errors)
 * Windows Vista SP2, 7 , 8 or 10.
