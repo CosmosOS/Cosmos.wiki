@@ -26,7 +26,7 @@ The Devkit (for Development kit) is the thing to use if you want/need to make ch
 - Note: If you have Windows 10 you might need the .NET Framework, version 4.5! [Download](https://www.microsoft.com/en-au/download/details.aspx?id=21)
 
 **Devkit only**
-- VS 2015 SDK **Not a separate download, when you install VS 2015, check "Common Tools -> Visual Studio Extensibility Tools"**
+- VS 2015 SDK **Not a separate download, when you install VS 2015, check "Common Tools -> Visual Studio Extensibility Tools" - May be downloaded additionally using the Visual Studio setup program, if one were to be migrating from the UserKit to the DevKit, for example.**
 
 - Inno Quick Start Pack (with preprocessor) [Download](http://www.jrsoftware.org/download.php/ispack.exe)
 - VMware VIX API 1.11 [Download](http://www.vmware.com/download/download.do?downloadGroup=VIX-API-1110)
