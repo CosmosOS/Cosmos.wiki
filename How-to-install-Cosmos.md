@@ -27,7 +27,7 @@ The Devkit (for Development kit) is the thing to use if you want/need to make ch
 
 **Devkit only**
 - VS 2015 SDK **Not a separate download, when you install VS 2015, check "Common Tools -> Visual Studio Extensibility Tools"**
-- SQL Server Express 2012 LocalDB [32-bit](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x86/SqlLocalDB.MSI) / [64-bit](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x64/SqlLocalDB.MSI).
+
 - Inno Quick Start Pack (with preprocessor) [Download](http://www.jrsoftware.org/download.php/ispack.exe)
 - VMware VIX API 1.11 [Download](http://www.vmware.com/download/download.do?downloadGroup=VIX-API-1110)
 
