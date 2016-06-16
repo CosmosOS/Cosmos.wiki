@@ -1,5 +1,4 @@
-Under construction
-DevKit is the source code of the UserKit where you can edit and change the code of Cosmos internal Drivers, etc. and where there is more recent updates than in the UserKit, because they are changing everyday.
+The DevKit is the source code of the UserKit where you can edit and change the code of Cosmos internal Drivers, etc. and where there is more recent updates than in the UserKit, because they are changing everyday.
 <br>
 ## How to install DevKit
 You need to get whole source of Cosmos from GitHub, and then run the install-VS2015.bat. In order to build it you need to have the following prerequisites installed:
