@@ -9,4 +9,5 @@ You need to get whole source of Cosmos from GitHub, and then run the install-VS2
 * VMWare VIX (Optional, recommended)
 * .NET Framework 3.5 (you NEED .net 3.5 or you will get errors)
 * Windows 7 ,8, 8.1 or 10.
+<br>
 After the installation you will have a project full with Cosmos folders. You will need to create Cosmos boot project and also a kernel project (Or use the existing ones).
