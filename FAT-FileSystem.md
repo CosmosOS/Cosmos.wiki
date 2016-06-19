@@ -10,10 +10,10 @@ FAT types are:
 * ExFAT (Not supported by Cosmos)
 
 
+FAT is under construction, and there are definitely issues right now, but here's how to set it up:
+
 Cosmos is currently working on FAT. Almost done.
 ## Using FAT
-
-FAT is under construction, and there are definitely issues right now, but here's how to set it up:
 
 ### Initiating the FAT driver
 
@@ -77,7 +77,7 @@ You can use most System.IO methods (File.WriteAllText(), Directory.CreateDirecto
 
  - *Path styles*: Cosmos uses a DOS-like path style, where each filesystem has it's own drive letter. However, in Cosmos, drive letters are numeric and zero-based, i.e, the first filesystem will be 0:\.
  - *No GPT or USB support*: Cosmos' FAT driver doesn't support GPT partition schemes, so, if you have a FAT partition set up on your PC's hard drive, and Cosmos doesn't automatically pick it up, your drive has a GPT partition scheme, and there is nothing you can do about it unless you want to reinstall your main OS, and say goodbye to everything on the drive. Cosmos also does not support USB, so you can't just plug in a flash-drive and have it recognized. This is because there are multiple interfaces and different versions of each to interact with USB and it's a bit complicated.
- - **DON'T USE THIS ON REAL HARDWARE. IT COULD DAMAGE ALL YOUR DATA, FILES AND OTHER. BETTER USE VMWARE, MOST EFFICENT AND SAFEST WAY TO DEBUG AND ENJOY YOUR OS.**
+ - **DON'T USE THIS ON REAL HARDWARE. IT COULD DAMAGE ALL YOUR DATA, FILES AND OTHER. BETTER USE VMWARE OR BOCHS, MOST EFFICENT AND SAFEST WAYS TO DEBUG AND ENJOY YOUR OS.**
 
 ## FAT doesn't work!
 
