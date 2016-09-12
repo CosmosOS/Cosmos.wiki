@@ -2,8 +2,9 @@
 
 ## HELP im getting Error while invoking IL2CPU 
 
-We are working on this. Try to install .NET 3.5
-if you use the devkit(as of 14/03 (03/14 if your in the US)) you need to update from .net 4.5 to 4.5.2 
+We are working on this. Try to install .NET 3.5.
+
+If you use the devkit (as of 14/03 (03/14 if you're in the US)) you need to update from .NET 4.5 to 4.5.2.
 
 ## What does Cosmos stand for?
 
@@ -15,7 +16,7 @@ And besides, VBOSMOS sounds stupid.
 
 ## Can I code in something besides C#?
 
-Yes. Despite C# being in the Cosmos name, any .NET language can be used including Visual Basic.NET, F#, Delphi Chrome and more. In fact, Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
+Yes. Despite C# being in the Cosmos name, any .NET language can be used including Visual Basic.NET, F#, Delphi, Chrome and more. In fact, Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
 The C# refers to what we use to build Cosmos itself and is simply our personal preference of language.
 
 ## Can I use Visual Studio Community?
@@ -25,7 +26,8 @@ Visual Studio Community Edition is fully supported by Cosmos. See [[How to insta
 ## Can I run on something besides VMWare?
 
 Yes. Cosmos runs on real hardware (and you can debug with a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [[Deployment]].
-We have Visual Studio integration for running using VMware and bochs.
+
+We have Visual Studio integration for running using VMware and Bochs.
 
 ## Does Cosmos support Mono?
 
@@ -35,10 +37,12 @@ We supported Mono in the past and will again in the future. Currently Mono suppo
 
 Cosmos currently only runs on x86 and x64 processors. It has the capability to run on ARM and other processors as well but currently only Intel is supported.
 
-## Does Cosmos support graphics? Networking? Filesystem? etc?
+## Does Cosmos support graphics, networking, filesystem, etc.?
 
 Users have produced demos that use basic networking and graphics, but the core team is still focused on kernel and debugger. When we have the foundation built to a sufficient level the core team will integrate the work of users into Cosmos itself.
+
 To answer your question, Cosmos currently has a working VMware SVGA driver (up to 1920x1200, but only works on VMware) and a non-working-at-the-moment VGA driver (up to 320x200, wow!).
+
 Basic networking is being worked on, and our FAT driver is almost ready.
 
 ## I'm getting an error about a plug. What can I do?
@@ -100,9 +104,9 @@ Console apps mostly for now. When we have more of the foundational pieces we wil
 
 The Devkit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See [[Devkit]] for information on how to install it. Keep in mind the latest Devkit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Devkits listed on the [Releases](https://github.com/CosmosOS/Cosmos/releases) page.
 
-## Why can't I install the devkit ( it reports errors while compiling it )
+## Why can't I install the devkit (it reports errors while compiling it)?
 
-Make sure you have Inno setup, vmware and that you have updated Visual Studio 2015 to U1. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects  and give you a link which you will click. Then update Vs2015 and make sure you check ALL the extensibility tools. If vmware does not work, but it should, repair it from the setup.
+Make sure you have Inno setup, VMware and that you have updated Visual Studio 2015 to Update 1 or later. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects and give you a link which you will click. Then update VS2015 and make sure you check ALL the extensibility tools. If vmware does not work, but it should, repair it from the setup.
 
 ## What is X#?
 
