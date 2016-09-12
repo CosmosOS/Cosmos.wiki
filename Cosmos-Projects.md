@@ -3,7 +3,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Operating Systems
 
-* PunkOS - [https://github.com/zarlo/PunkOS](https://github.com/zarlo/PunkOS)
+* Kozit - [https://github.com/zarlo/kozit](https://github.com/zarlo/kozit)
 * BasicOS(Is A Good OS Base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
 * PashOS - [https://github.com/Myvar/PashOS](https://github.com/Myvar/PashOS)
 * Memphis (formerly SharpOS) - [https://github.com/MichaelTheShifter/memphis](https://github.com/MichaelTheShifter/memphis)
