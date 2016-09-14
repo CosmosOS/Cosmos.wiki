@@ -82,3 +82,5 @@ You can use most System.IO methods (File.WriteAllText(), Directory.CreateDirecto
 ## FAT doesn't work!
 
 Remember, FAT in Cosmos still has rough edges so it won't work all the time, but if something happens, it's best to look in Issues to see if it's already reported, and if not, go ahead and report it (or, if you're smart, download the source code and try to fix it! And I mean, REALLY smart, like you know how FAT and Cosmos actually works. Who knows, you might even need X# knowledge, probably not though.)
+
+If you cannot compile because it cannot find FAT, install the DevKit.
