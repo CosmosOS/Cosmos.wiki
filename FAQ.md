@@ -113,3 +113,6 @@ Make sure you have Inno setup, VMware and that you have updated Visual Studio 20
 ## What is X#?
 
 The goal is that Cosmos developers will never need to write assembly language. However a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed a HLA (High level assembler) which uses a language called X#.
+
+## I get an error about HAL and rings and stuff.
+This is usually caused by using HAL code (ring 1) in Ring 3, your kernel. You must make a passover layer from Ring 3 to Ring 2 to Ring 1 to access HAL functions
