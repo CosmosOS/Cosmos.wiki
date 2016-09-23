@@ -1,24 +1,17 @@
 # Features
 
-### Programming languages(to make an os)
-If it compiles in to il code it should work
-- C#(known to work)
-- vb.net(known to work)
+### Supported Languages
+If it compiles in to IL code, it should work.
+- C# (Tested)
+- VB.Net (Tested)
 - ironPython
-- managed C/C++
+- Managed C/C++
 - F# 
 
-### graphics
+### Graphics
 
 - VGA
-- VESA (VBE)
 
-### File System
+### Filesystem
 
 - FAT (Works Just Fixing Up Bugs)
-
-### Threading
-Needs some pulgs
-
-### Networking
-unknow
