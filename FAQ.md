@@ -2,10 +2,10 @@
 
 ## HELP im getting Error while invoking IL2CPU 
 
-We are working on this. Try to install .NET 3.5.
-
-If you use the devkit (as of 14/03 (03/14 if you're in the US)) you need to update from .NET 4.5 to 4.5.2.
 This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2015 recognizes Int16 as found, but the assembler cannot due to a missing plug
+
+If you use the devkit (as of 14/03/16 (dd/mm/yy)) you need to update from .NET 4.5 to 4.5.2.
+
 
 ## What does Cosmos stand for?
 
