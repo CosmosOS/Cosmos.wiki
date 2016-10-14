@@ -41,7 +41,7 @@ Cosmos currently only runs on x86 and x64 processors. It has the capability to r
 ## Does Cosmos support graphics, networking, filesystem, etc.?
 
 
-have a look at [Features]
+have a look at [[Features]]
 Users have produced demos that use basic networking and graphics, but the core team is still focused on kernel and debugger. When we have the foundation built to a sufficient level the core team will integrate the work of users into Cosmos itself.
 
 To answer your question, Cosmos currently has a working VMware SVGA driver (up to 1920x1200, but only works on VMware) and a non-working-at-the-moment VGA driver (up to 320x200, wow!).
