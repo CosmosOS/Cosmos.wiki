@@ -1,6 +1,8 @@
 # Cosmos Documentation
 _Please note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported._
 
+if you need help look at [[FAQ]]
+
 #### Getting Started
 * [[FAQ]]
 * [[Cosmos Projects]]
