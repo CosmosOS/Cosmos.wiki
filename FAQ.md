@@ -26,7 +26,7 @@ Visual Studio Community Edition is fully supported by Cosmos. See [[How to insta
 
 ## Can I run on something besides VMWare?
 
-Yes. Cosmos runs on real hardware (and you can debug with a serial cable) as well as Vitual PC, HyperV, Virual Box and others. See [[Deployment]].
+Yes. Cosmos runs on real hardware (and you can debug with a serial cable) as well as Virtual PC, HyperV, Virtual Box and others. See [[Deployment]].
 
 We have Visual Studio integration for running using VMware and Bochs.
 
