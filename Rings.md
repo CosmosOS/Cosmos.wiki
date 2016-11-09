@@ -9,6 +9,8 @@ Rings are COSMOS's basic "security" feature. They restrict the actions of code s
 
 3. User
 
+![](https://s22.postimg.org/89u0htkxt/Untitled.png)
+
 ## Using rings
 It is not possible to run Hardware code in the kernel because it is in ring USER. This means that you cant access the display code in your kernel. To get around this one must create some code in ring 2 (SYSTEM) which allows you to interface between the two. To do this follow this guide:
 
