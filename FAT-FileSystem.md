@@ -79,7 +79,7 @@ You can use most System.IO methods (File.WriteAllText(), Directory.CreateDirecto
  - *No GPT or USB support*: Cosmos' FAT driver doesn't support GPT partition schemes, so, if you have a FAT partition set up on your PC's hard drive, and Cosmos doesn't automatically pick it up, your drive has a GPT partition scheme, and there is nothing you can do about it unless you want to reinstall your main OS, and say goodbye to everything on the drive. Cosmos also does not support USB, so you can't just plug in a flash-drive and have it recognized. This is because there are multiple interfaces and different versions of each to interact with USB and it's a bit complicated.
  - **DON'T USE THIS ON REAL HARDWARE. IT COULD DAMAGE ALL YOUR DATA, FILES AND OTHER. BETTER USE VMWARE OR BOCHS, MOST EFFICENT AND SAFEST WAYS TO DEBUG AND ENJOY YOUR OS.**
 
-## FAT doesn't work!
+## Most of FAT doesn't work!
 
 Remember, FAT in Cosmos still has rough edges so it won't work all the time, but if something happens, it's best to look in Issues to see if it's already reported, and if not, go ahead and report it (or, if you're smart, download the source code and try to fix it! And I mean, REALLY smart, like you know how FAT and Cosmos actually works. Who knows, you might even need X# knowledge, probably not though.)
 
