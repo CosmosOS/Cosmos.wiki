@@ -19,6 +19,8 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Demos
 
+* Snake - [https://github.com/bartashevich/Snake](https://github.com/bartashevich/Snake)
+
 You can look in the Demos folder for some kernels that show off some of Cosmos' capabilities, such as the Frotz.NET Cosmos port being worked on by MichaelTheShifter, which will be able to emulate the Infocom Z-Machine inside Cosmos and allow you to play certain Z-Machine games, like ZORK, in your favorite virtual machine, or on any Cosmos-compatible PC that can store games on a FAT file system.
 
 ### Tools
