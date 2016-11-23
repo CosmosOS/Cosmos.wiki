@@ -35,6 +35,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 
 
 #### Videos
+* [2016 Nov 23 - Cosmos interview for Channel 9](https://www.youtube.com/watch?v=wgEBo-u19Wc&feature=youtu.be)
 * [Building your first operating system in less than 60 seconds](http://www.youtube.com/watch?v=k5UPuPCY-5U)
 * [Cosmos debugging](http://www.youtube.com/watch?v=oInLSZia4pQ)
 * [Cosmos PXE network boot with VMWare](http://www.youtube.com/watch?v=kXwlg-NN8NI)
