@@ -2,7 +2,7 @@ Our Intel x86 output uses a calling convention that's similar to the old [pascal
 
 Arguments are passed on the stack only. Result values are put on the stack as well. Exception state is returned in the `ECX` register.
 
-If the total argument size (including the `$this` for instance methods) is less than the result size, we push extra `dword` values on to the stack.
+If the total argument size (including the `$this` for instance methods) is less than the result size, we push extra `dword` values onto the stack.
 
 ## Arguments and local variables inside methods
 
@@ -30,7 +30,7 @@ Calling method:
     test dword ECX, 0x2 // if second bit of the ECX register is set, an exception occurred in the method (directly or indirectly)
 
     je NextInstructionLabel
-    jne MethodFooter_Exception // if bit was set, jump to method footer, or catch/finally block
+    jne MethodFooter_Exception // if the bit was set, jump to method footer, or catch/finally block
 
   NextInstructionLabel:
     // Continue method
@@ -60,7 +60,7 @@ PrintValue(int):
     ret 4 // return to caller, cleaning up 4 bytes from the stack.
 ```
 
-## Calling a simple method with 1 `Int32` argument, which returns a `Int32` value
+## Calling a simple method with 1 `Int32` argument, which returns an `Int32` value
 ```Assembly
 Calling method:
     push ebp  // Save original EBP
@@ -73,7 +73,7 @@ Calling method:
     test dword ECX, 0x2 // if second bit of the ECX register is set, an exception occurred in the method (directly or indirectly)
 
     je NextInstructionLabel
-    add esp, 4 // cleanup the return value from the stack.
+    add esp, 4 // clean up the return value from the stack.
     jne MethodFooter_Exception // if bit was set, jump to method footer, or catch/finally block
 
   NextInstructionLabel:
@@ -105,7 +105,7 @@ CalculateValue(int):
     ret // return to caller. Don't cleanup here.
 ```
 
-## Calling a simple method with no arguments, which returns a `Int32` value
+## Calling a simple method with no arguments, which returns an `Int32` value
 ```Assembly
 Calling method:
     push ebp  // Save original EBP
@@ -117,7 +117,7 @@ Calling method:
     test dword ECX, 0x2 // if second bit of the ECX register is set, an exception occurred in the method (directly or indirectly)
 
     je NextInstructionLabel
-    add esp, 4 // cleanup the return value from the stack.
+    add esp, 4 // clean up the return value from the stack.
     jne MethodFooter_Exception // if bit was set, jump to method footer, or catch/finally block
 
   NextInstructionLabel:
@@ -149,5 +149,5 @@ GetValue():
     // cleanup our locals
     pop EBP
 
-    ret // return to caller. Don't cleanup here.
+    ret // return to caller. Don't clean up here.
 ```
