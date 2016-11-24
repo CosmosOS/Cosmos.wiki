@@ -22,7 +22,7 @@ The C# refers to what we use to build Cosmos itself and is simply our personal p
 
 ## Can I use Visual Studio Community?
 
-Visual Studio Community Edition is fully supported by Cosmos. See [[How to install Cosmos for VS 2015]].
+Visual Studio Community Edition is fully supported by Cosmos.
 
 ## Can I run on something besides VMWare?
 
@@ -41,7 +41,7 @@ Cosmos currently only runs on x86 and x64 processors. It has the capability to r
 ## Does Cosmos support graphics, networking, filesystem, etc.?
 
 
-have a look at [[Features]]
+Have a look at [[Features]]
 Users have produced demos that use basic networking and graphics, but the core team is still focused on kernel and debugger. When we have the foundation built to a sufficient level the core team will integrate the work of users into Cosmos itself.
 
 To answer your question, Cosmos currently has a working VMware SVGA driver (up to 1920x1200, but only works on VMware) and a non-working-at-the-moment VGA driver (up to 320x200, wow!).
@@ -57,8 +57,8 @@ Please see [[Plugs]].
 Creating our kernel written in C# and our run time we will accomplish a lot of advantages respect to use the Linux kernel:
 
 * There will be only a version of Cosmos that will run on any CPU (code once run everywhere)
-* The OS will be more safe using the Linux kernel we will expose us to all the security bug that C code has
-* Cosmos and the applications will condivide the same memory space using the .NET run time to isolate processes memory. At the same time when needed a process could give the "ownership" of an object to another process directly without the need to serialization; a reference to the very same object will be used
+* The OS will be safer using the Linux kernel we will expose us to all the security bug that C code has
+* Cosmos and the applications will condivide the same memory space using the .NET runtime to isolate processes memory. At the same time when needed a process could give the "ownership" of an object to another process directly without the need to serialization; a reference to the very same object will be used
 * Cosmos will permit to implement Zero Copy I/O very easily (faster web server ever?)
 * Using C# will permit us to code and debug using Visual Studio to debug the kernel itself
 * Not using the Linux kernel we do not take the dependency from others and are more free to do our choices
@@ -81,14 +81,14 @@ We are also developing a TCP/IP stack. Imagine instead of deploying half a dozen
 
 World domination of course, but until we achieve that our goals are:
 
-* A reliable OS which never hangs (of course until hardware fails). Whichever program crashes, the OS should never hang or go unresponsive.
+* A reliable OS which never hangs (of course until the hardware fails). Whichever program crashes, the OS should never hang or go unresponsive.
 * Very safe (safe in the sense which is free from buffer overflows, heap overflows, exploits etc.)
 * Drivers and programs being able to be verifiable/tested. Even the Kernel should be verifiable at a later stage (maybe using TALx86)
 * The LINUX of tomorrow.
 
 ## How does Cosmos compare to Singularity?
 
-Cosmos and Singularity have a lot in common. Singularity however is only a research project to determine usefulness of pieces that might later be used in .NET and or future versions of Windows. Singularity itself is not intended to ship as a Microsoft supported operating system. In March 2008 Singularity was released to the public on CodePlex. However the license is for academic use only and thus differs greatly from the goals of Cosmos. **Developers of Cosmos should not look at Singularity source** to avoid contaminating Cosmos and violating the Singularity license.
+Cosmos and Singularity have a lot in common. Singularity however is only a research project to determine the usefulness of pieces that might later be used in .NET and or future versions of Windows. Singularity itself is not intended to ship as a Microsoft supported the operating system. In March 2008 Singularity was released to the public on CodePlex. However the license is for academic use only and thus differs greatly from the goals of Cosmos. **Developers of Cosmos should not look at Singularity source** to avoid contaminating Cosmos and violating the Singularity license.
 
 If you have looked at Singularity the past, you are welcome to develop on Cosmos however you must be careful not to use your knowledge of Singularity. Unless you were involved deeply into Singularity code this will likely not be a problem. If you are concerned about this, choose purposefully to develop in a different area of functionality in Cosmos.
 
@@ -120,11 +120,11 @@ The Devkit is the source code for Cosmos. You can download it from the Source Co
 
 ## Why can't I install the devkit (it reports errors while compiling it)?
 
-Make sure you have Inno setup, VMware and that you have updated Visual Studio 2015 to Update 1 or later. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects and give you a link which you will click. Then update VS2015 and make sure you check ALL the extensibility tools. If vmware does not work, but it should, repair it from the setup.
+Make sure you have Inno setup, VMware and that you have updated Visual Studio 2015 to Update 1 or later. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects and give you a link which you will click. Then update VS2015 and make sure you check ALL the extensibility tools. If VMware does not work, but it should, repair it from the setup.
 
 ## What is X#?
 
-The goal is that Cosmos developers will never need to write assembly language. However a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed a HLA (High level assembler) which uses a language called X#.
+The goal is that Cosmos developers will never need to write assembly language. However a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed an HLA (High-level assembler) which uses a language called X#.
 
 ## I get an error about HAL and rings and stuff.
-This is usually caused by using HAL code (ring 1) in Ring 3, your kernel. You must make a passover layer from Ring 3 to Ring 2 to Ring 1 to access HAL functions
+This is usually caused by using HAL code (ring 1) in Ring 3, your kernel. You must make a pass over layer from Ring 3 to Ring 2 to Ring 1 to access HAL functions
