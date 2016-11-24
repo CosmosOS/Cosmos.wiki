@@ -65,6 +65,6 @@ Once you have all the prerequisites, you may download the source using one of th
 (if you have already installed) If you edited the Cosmos DevKit source using *Cosmos.sln*, be sure to set solution config to **Debug x86**.
 
 1. Make sure Visual Studio is **NOT running**.
-2. In the root directory of the DevKit files you downloaded earlier, run ```install-VS2015.bat```.
+2. In the root directory of the DevKit files, you downloaded earlier, run ```install-VS2015.bat```.
 3. Wait for the install to progress. (**Tip:** At the end the installer may look like it is stalling, it is still doing something, just in the background)
 4. VS will open with Cosmos loaded. You can now make changes to core assemblies of Cosmos. If you don't want to, you can close this VS window and create a new Cosmos project as with the user kit.
