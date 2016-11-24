@@ -25,4 +25,4 @@ Yahoo Group: <https://tech.groups.yahoo.com/group/Cosmos-Dev>
 
 Be sure to introduce yourself by your GitHub username. Be patient when waiting for a response.
 
-For those fixing BountySource issues the project coordinators will discuss whether the fix is carried out to a satisfactory standard before marking the issue as closed and giving you your "bounty".
+For those fixing BountySource issues, the project coordinators will discuss whether the fix is carried out to a satisfactory standard before marking the issue as closed and giving you your "bounty".
