@@ -1,5 +1,5 @@
 # Cosmos Documentation
-_Please note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported._
+_Please, note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported._
 
 # if you need help look at [[FAQ]] or  join the [chat on Gitter.im](https://gitter.im/CosmosOS/Cosmos)
 
@@ -19,7 +19,7 @@ _Please note that Cosmos is a fraction of a modern operating system.  As such, m
 * [Use the mailing list to ask for help or advice](https://tech.groups.yahoo.com/group/Cosmos-Dev)
 * [Use the issue tracker to report missing plugs/problems with Cosmos etc (not your OS code)](https://github.com/CosmosOS/Cosmos/issues)
 * If the answer to your question is "It's not yet implemented", try and implement it
-* See if your question is covered by any of the "How tos" below
+* See if your question is covered by any of the "How to's" below
 
 
 #### Joining
