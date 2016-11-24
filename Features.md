@@ -1,10 +1,10 @@
 # Features
 
 ### Supported Languages
-If it compiles in to IL code, it should work.
+If it compiles into IL code, it should work.
 - C# (Tested)
 - VB.Net (Tested)
-- ironPython
+- IronPython
 - Managed C/C++
 - F# 
 
