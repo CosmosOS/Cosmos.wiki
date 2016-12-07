@@ -10,12 +10,12 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * Quicksilver - [https://github.com/jpal12/quicksilver-os](https://github.com/jpal12/quicksilver-os)
 * GruntyOS: Infinity - [http://youtube.com/gruntlover2](http://youtube.com/gruntlover2)
 * WitchcraftOS - [http://witchcraftos.codeplex.com/](http://witchcraftos.codeplex.com/)
-* Ari OS - [http://arios.codeplex.com/](http://arios.codeplex.com/)
 * Plasmid - [http://plasmid.codeplex.com/](http://plasmid.codeplex.com/)
 * FlowDOS - [http://flowdos.codeplex.com](http://flowdos.codeplex.com)
 * ExcLavOS (previously TrasonOS) - [http://exclavos.codeplex.com/](http://exclavos.codeplex.com/)
 * StringOS - [http://string.codeplex.com](http://string.codeplex.com)
 * GLo, [http://glo.codeplex.com](http://glo.codeplex.com)
+* Medli - [http://github.com/CaveSponge/Medli](http://github.com/CaveSponge/Medli)
 
 ### Demos
 
