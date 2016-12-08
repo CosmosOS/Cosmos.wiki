@@ -24,10 +24,6 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 You can look in the Demos folder for some kernels that show off some of Cosmos' capabilities, such as the Frotz.NET Cosmos port being worked on by MichaelTheShifter, which will be able to emulate the Infocom Z-Machine inside Cosmos and allow you to play certain Z-Machine games, like ZORK, in your favorite virtual machine, or on any Cosmos-compatible PC that can store games on a FAT file system.
 
-### Tools
-
-* Jacob's (from JacOS)Cosmos C# Introduction - [https://docs.google.com/document/d/1S2neqs6GLWM1oOl1IbFiLRQMVvIzgsLgsd7_5PnBPFE/mobilebasic?pli=1] (https://docs.google.com/document/d/1S2neqs6GLWM1oOl1IbFiLRQMVvIzgsLgsd7_5PnBPFE/mobilebasic?pli=1)
-
 ### Framework
 
 * Cosmos.ToolKit [https://github.com/zarlo/Cosmos.ToolKit](https://github.com/zarlo/Cosmos.ToolKit)
