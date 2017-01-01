@@ -11,6 +11,7 @@ If it compiles into IL code, it should work.
 ### Graphics
 
 - VGA
+- BGA VBE
 
 ### Filesystem
 
