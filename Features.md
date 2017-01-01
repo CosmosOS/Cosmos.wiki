@@ -15,4 +15,4 @@ If it compiles into IL code, it should work.
 
 ### Filesystem
 
-- FAT (Works Just Fixing Up Bugs)
+- FAT32 (Works Just Fixing Up Bugs)
