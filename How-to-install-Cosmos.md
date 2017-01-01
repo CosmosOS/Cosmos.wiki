@@ -50,15 +50,15 @@ The Devkit (for Development kit) is the thing to use if you want/need to make ch
 ## Devkit
 
 ### 1. Getting the source
-[![Downloads](https://img.shields.io/github/downloads/CosmosOS/Cosmos/v0.20150130/total.svg)](https://github.com/CosmosOS/Cosmos/releases/tag/v0.20150130)
+[![Downloads](https://img.shields.io/github/downloads/CosmosOS/Cosmos/Userkit_20150918/total.svg)](https://github.com/CosmosOS/Cosmos/releases/tag/Userkit_20150918)
 
 Once you have all the prerequisites, you may download the source using one of the following methods:
 
 | File Type | Stable | Dev |
 |---|---|---|
-| .zip | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.zip) | [Latest-zip](https://github.com/CosmosOS/Cosmos/archive/master.zip) |
-| .tar.gz | [v2015-01-30](https://github.com/CosmosOS/Cosmos/archive/v0.20150130.tar.gz) | [Latest-tar](https://github.com/CosmosOS/Cosmos/archive/master.tar.gz) |
-| git clone | Clone (see for Dev) and then<br>```git reset --hard 90169ed``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
+| .zip | [v2015-09-18](https://github.com/CosmosOS/Cosmos/archive/Userkit_20150918.zip) | [Latest-zip](https://github.com/CosmosOS/Cosmos/archive/master.zip) |
+| .tar.gz | [v2015-09-18](https://github.com/CosmosOS/Cosmos/archive/Userkit_20150918.tar.gz) | [Latest-tar](https://github.com/CosmosOS/Cosmos/archive/master.tar.gz) |
+| git clone | Clone (see for Dev) and then<br>```git reset --hard 76602bf``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
 | Github for Windows | N/A | [Open in app](github-windows://openRepo/https://github.com/CosmosOS/Cosmos) |
 
 ### 2. Building and installing
