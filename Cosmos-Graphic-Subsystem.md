@@ -32,7 +32,7 @@ Really simple right?
 
 # A working example
 
-```
+```C#
 using System;
 using Sys = Cosmos.System;
 using Cosmos.System.Graphics;
