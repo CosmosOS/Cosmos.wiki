@@ -1,6 +1,6 @@
 **Graphical User Interface Parent Page.**<br>
 
-Note: Graphical User Interface Will Slow your OS down A lot
+Note: Graphical User Interface Will Slow your OS down A lot<br>
 1. Babysteps<br>
 **_1.1_** [Basics of the GUI - First steps](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI---The-basics)
 2. Creating a simple GUI<br>
