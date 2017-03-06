@@ -6,6 +6,7 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 #### Getting Started
 * [[FAQ]]
 * [[Cosmos Projects]]
+* [[Cosmos Graphic Subsystem]]
 * [[GUI]]
 * [[Features]]
 * [[Quick look under the hood]]
