@@ -2,7 +2,7 @@
 Plugs are pieces of code that replace functionality provided Windows or a native code DLL to a .NET library. Not all "holes" have been filled, and we plug them as needed. So if you see a *Missing plug* error, it means you are trying to access something that has not yet been "plugged".
 
 # What can I do about missing plugs?
-1. You can write your own plug. See here: [[Intro to Plugs]]. And read how to contribute: [[Contributing]]
+1. You can write your own plug. See here: [[Intro to Plugs]]. And read how to contribute: [[Contributing]]. If you need help you can ask on [Gitter](https://gitter.im/CosmosOS/Cosmos).
 2. Try an alternate method that already has a plug or doesn't need one.
 3. Help someone else write the plug.
 
