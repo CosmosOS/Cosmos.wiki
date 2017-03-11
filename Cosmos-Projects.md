@@ -17,6 +17,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * StringOS - [http://string.codeplex.com](http://string.codeplex.com)
 * GLo, [http://glo.codeplex.com](http://glo.codeplex.com)
 * Medli - [http://github.com/CaveSponge/Medli](http://github.com/CaveSponge/Medli)
+* CAOS - [https://github.com/CasteSoftworks/CAOS](https://github.com/CasteSoftworks/CAOS)
 
 ### Demos
 
