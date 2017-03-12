@@ -1,3 +1,6 @@
+ATTENTION ALL OF THIS HAS BEEN MADE OBSOLETE BY CGS!
+PLEASE REWRITE / MODIFY IT USING CGS.
+
 **Graphical User Interface Parent Page.**<br>
 
 Note: Graphical User Interface Will Slow your OS down A lot<br>
