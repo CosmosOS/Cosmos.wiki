@@ -16,16 +16,12 @@ Simply put - they are old and use an outdated compiler/kernel. Why would we supp
 
 Instead of just complaining about it, why not post the error and get some help? We can more than likely help you get it fixed.
 
-**<devkit release here> does not support a GUI. Why would I use it?**
-
-You should know that OS development is not only about having a fancy GUI. Why would you even consider a GUI when you don't even have working threads or IPC? Besides, the MS4 VGA driver is not the best and only supports low resolutions.
-
 **But I don't have anything better than Express**
 
 Cosmos worked fine with VS 2010 Express in older versions - read [[How to install Cosmos]].
 
 **Why should I upgrade?**
 
-The latest releases have many, many more features, a better kernel, a better compiler, and bug fix's (and more bug's). We are more able to give you help if you use them.
+The latest releases have many, many more features, a better kernel, a better compiler, and bug fixes (and more bugs). We are more able to give you help if you use them.
 
 Hopefully, this was able to answer some of your questions, users of ye olde time releases.
