@@ -46,7 +46,7 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 
 
 #### See It In Action
-* [Projects that use Cosmos](Cosmos Projects)
+* [[Projects that use Cosmos|Cosmos Projects]]
 * [Cosmos videos on YouTube](http://www.youtube.com/results?search_query=cosmos+c%23)
 
 
