@@ -44,7 +44,7 @@ public string ReadText(string FileAddr) //Returns the file in a single string.
     return f_contents;
 }
 
-public byte[] ReadByte(string FileAdr) //Returns the readed file in bytes.
+public byte[] ReadByte(string FileAdr) //Returns the read file in bytes.
 {
      byte[] FileRead;
      FileRead = File.ReadAllBytes(FileAdr);
