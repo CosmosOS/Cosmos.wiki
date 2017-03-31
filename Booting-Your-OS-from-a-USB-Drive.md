@@ -1,4 +1,4 @@
-####To boot your COSMOS OS on real hardware with a USB drive, follow the steps below:
+#### To boot your COSMOS OS on real hardware with a USB drive, follow the steps below:
 
 Step 1. In Visual Studios with your project open, on the top bar of the IDE go to "Build -> Configuration Manager..."
 
