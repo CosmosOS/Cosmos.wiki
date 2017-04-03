@@ -8,6 +8,7 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 * [[Cosmos Projects]]
 * [[Cosmos Graphic Subsystem]]
 * [[GUI]]
+* [[Rings]]
 * [[Features]]
 * [[Quick look under the hood]]
 * [[Intro to plugs]]
