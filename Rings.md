@@ -9,6 +9,8 @@ Rings are Cosmos's basic "security" feature. They restrict the actions of code s
 
 3. User
 
+User <-> System <-> Hardware <-> Core
+
 ![](https://s22.postimg.org/89u0htkxt/Untitled.png)
 
 ## Using rings
