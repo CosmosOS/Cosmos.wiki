@@ -1,30 +1,29 @@
 # Test Runner
-The test runner is used for testing kernels in Cosmos, it is used primarily as an "Auto-Tester". The TestRunner can test multiple kernels and will report all failures after testing is done. The configuration for the TestRunner is found inside `Cosmos.TestRunner.Core.DefaultEngineConfiguration`
+The test runner is used for testing kernels in Cosmos, it is used primarily as an "Auto-Tester". The TestRunner can test multiple kernels and will report all failures after testing is done. The configuration for the TestRunner can be found in `Cosmos.TestRunner.Core.DefaultEngineConfiguration` and the list of kernels to test can be found in `Cosmos.TestRunner.Core.TestKernelSets`.
 
 ## Configuration Options
-To configure the TestRunner, open `Cosmos.TestRunner.Core.DefaultEngineConfiguration.cs`, found inside the `Tests/TestRunner` folder in the Cosmos solution.
+To configure the TestRunner, open `Cosmos.TestRunner.Core.DefaultEngineConfiguration.cs`.
+
 ### Time Out
 To set the period before the TestRunner registers an error, change the line: `engine.AllowedSecondsInKernel = 1800;` This means that, in this case, if the Kernel runs for more that 30 minutes then it will register a failure.
-### 
-### Adding a Kernel
-To add a kernel to the TestRunner, open the config file and add  line below `engine.EnableStackCorruptionChecks = false;`
 
-`engine.AddKernel(typeof(MyKernelHere).Assembly.Location);`
+### Adding a Kernel
+To add a kernel to the TestRunner, open the `TestKernelSets` file and add this line in `GetStableKernelTypes()`:
+
+`yield return typeof(TestKernel).Assembly.Location;`
 
 like this line:
 
-`engine.AddKernel(typeof(Cosmos.Kernel.Tests.Fat.Kernel).Assembly.Location);`
+`yield return typeof(Cosmos.Kernel.Tests.Fat.Kernel).Assembly.Location;`
 
-###Running
+### Running
 
-After freshly installing the devkit, Visual Studio should open.
+1. With the Cosmos solution opened, set one of the test runner project as startup project, either Cosmos.TestRunner(console) or Cosmos.TestRunner.UI(WPF UI).
 
-Install the Bochs x86 emulator from sourceforge, google it.
+2. The Bochs x86 emulator is recommended, but you can use other run target, like VMWare.
 
-In the solution, go to Tests > TestRunner > Cosmos.TestRunner > Program.cs
+3. Comment the tests that you don't want to test in `Cosmos.TestRunner.Core.TestKernelSets`.
 
-To the left of the start button, make sure Cosmos.TestRunner is selected, also make sure you are using the x86 config.
+4. Start the project, the test runner will open and the tests will be run.
 
-Then you can run! :) Several windows will open, because it is testing multiple kernels.
-
-At the end it will ask if you want to save the results, you don't need to unless you really want to trace stuff.
+5. In the end, you can save the tests results.
