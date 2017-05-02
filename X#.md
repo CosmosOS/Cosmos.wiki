@@ -6,7 +6,7 @@ X# is a low-level programming developed for the [rocessor architecture as a part
 The syntax of X# is simple. Despite being similar to [(programming language)|C]([C)], X# syntax differs and is stricter.
 
 ## Comments 
-X# supports only one kind of comment, the C-style single line comment, started with a double forward slash - ```cs//```.
+X# supports only one kind of comment, the C-style single line comment, started with a double forward slash - ``//``.
 
 ## Constants 
 <ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L73|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>X# supports the definition of named constants which are declared outside of functions. Defining a numeric constant is similar to [- for instance, <source lang=cpp>const i = 0</source>. Referencing the constant elsewhere requires a <code>#</code> before the name - <code>"#i"</code>, for instance.
