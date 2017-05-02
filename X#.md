@@ -9,7 +9,12 @@ The syntax of X# is simple. Despite being similar to [(programming language)|C](
 X# supports only one kind of comment, the C-style single line comment, started with a double forward slash - ``//``.
 
 ## Constants 
-<ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L73|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>X# supports the definition of named constants which are declared outside of functions. Defining a numeric constant is similar to [- for instance, <source lang=cpp>const i = 0</source>. Referencing the constant elsewhere requires a <code>#</code> before the name - <code>"#i"</code>, for instance.
+X# supports the definition of named constants which are declared outside of functions. Defining a numeric constant is similar to C++ for instance,
+```c++
+const i = 0
+``` 
+
+Referencing the constant elsewhere requires a <code>#</code> before the name - <code>"#i"</code>, for instance.
 
 *To define a [[String (computer science)|string]([C++]])] constant, single quotes (<code><nowiki>''</nowiki></code>) are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are [string|null terminated]([Null-terminated)].
 * Hexadecimal constants are prefixed with a dollar sign (<code>$</code>), followed by the constant. (<code>$B8000</code>).
