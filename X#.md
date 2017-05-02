@@ -15,8 +15,6 @@ const i = 0
 ``` 
 
 Referencing the constant elsewhere requires a ```#``` before the name - ```#i```, for instance.
-
-
  
 * To define a String constant, single quotes ```''``` are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are null terminated.
 * Hexadecimal constants are prefixed with a dollar sign (<code>$</code>), followed by the constant. (<code>$B8000</code>).
@@ -24,7 +22,7 @@ Referencing the constant elsewhere requires a ```#``` before the name - ```#i```
 * Binary and octal constants aren't supported yet.
 
 ## Labels 
-<ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L109|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>Labels in X# are mostly equivalent to labels in other assembly languages. The instruction to jump to a label uses the <code>goto</code> mnemonic, as opposed to the conventional <code>jump</code> or <code>jmp</code> mnemonic.
+Labels in X# are mostly equivalent to labels in other assembly languages. The instruction to jump to a label uses the <code>goto</code> mnemonic, as opposed to the conventional <code>jump</code> or <code>jmp</code> mnemonic.
 
 ```cs
 CodeLabel1:
@@ -32,7 +30,7 @@ CodeLabel1:
 ```
 
 ## Namespaces 
-<ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L36|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>X# program files must begin with a namespace directive. X# lacks a namespace hierarchy, so any directive will change the current namespace until it's changed again or the file ends. Variables or constants in different namespaces may have the same name as the namespace is prefixed to the member's name on assembly output. Namespaces cannot reference each other except through "cheats" using native-assembly-level operations.
+X# program files must begin with a namespace directive. X# lacks a namespace hierarchy, so any directive will change the current namespace until it's changed again or the file ends. Variables or constants in different namespaces may have the same name as the namespace is prefixed to the member's name on assembly output. Namespaces cannot reference each other except through "cheats" using native-assembly-level operations.
 
 ```cs
 namespace FIRST
