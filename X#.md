@@ -16,9 +16,11 @@ const i = 0
 
 Referencing the constant elsewhere requires a ```#``` before the name - ```#i```, for instance.
 
-[*]To define a String constant, single quotes ```''``` are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are null terminated.
-[*] Hexadecimal constants are prefixed with a dollar sign (<code>$</code>), followed by the constant. (<code>$B8000</code>).
-[*] Decimal constants are not decorated but may not start with <code>0</code>.
+
+ 
+* To define a String constant, single quotes ```''``` are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are null terminated.
+* Hexadecimal constants are prefixed with a dollar sign (<code>$</code>), followed by the constant. (<code>$B8000</code>).
+* Decimal constants are not decorated but may not start with <code>0</code>.
 [*] Binary and octal constants aren't supported yet.
 
 ## Labels 
