@@ -3,7 +3,7 @@
 X# is a low-level programming developed for the [rocessor architecture as a part of Cosmos to make operating system development easier. X# is designed to bring some C-like language syntax to assembly. At the beginning, X# was an aid for debugging services of Cosmos. The X# compiler is an open-source command-line interface program with an atypical architecture. It parses lines of code into tokens and compares them with patterns. Finally, matched X# code patterns are translated to Intel x86 assembly, usually for the NASM Netwide compiler. In first versions, X# operation was mostly 1:1 with assembly code, but hasn't been the reason why the X# compiler was written.
 
 # Syntax 
-The syntax of X# is simple. Despite being similar to [(programming language)|C]([C)], X# syntax differs and is stricter.
+The syntax of X# is simple. Despite being similar to C, X# syntax differs and is stricter.
 
 ## Comments 
 X# supports only one kind of comment, the C-style single line comment, started with a double forward slash - ``//``.
@@ -14,9 +14,9 @@ X# supports the definition of named constants which are declared outside of func
 const i = 0
 ``` 
 
-Referencing the constant elsewhere requires a <code>#</code> before the name - <code>"#i"</code>, for instance.
+Referencing the constant elsewhere requires a ```#``` before the name - ```#i```, for instance.
 
-*To define a [[String (computer science)|string]([C++]])] constant, single quotes (<code><nowiki>''</nowiki></code>) are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are [string|null terminated]([Null-terminated)].
+*To define a String constant, single quotes ```''``` are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are [string|null terminated]([Null-terminated)].
 * Hexadecimal constants are prefixed with a dollar sign (<code>$</code>), followed by the constant. (<code>$B8000</code>).
 * Decimal constants are not decorated but may not start with <code>0</code>.
 * Binary and octal constants aren't supported yet.
