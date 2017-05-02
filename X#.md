@@ -47,7 +47,7 @@ namespace FIRST
 ```
 
 ## Functions 
-<ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L126|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>All X# executive code should be placed in functions defined by the 'function' keyword. Unlike C, X# does not support any formal parameter declaration in the header of the functions, so the conventional parentheses after the function name are omitted. Because line-fixed patterns are specified in syntax implemented in code parser, the opening curly bracket can't be placed on the next line, unlike in many other C-style languages.
+All X# executive code should be placed in functions defined by the 'function' keyword. Unlike C, X# does not support any formal parameter declaration in the header of the functions, so the conventional parentheses after the function name are omitted. Because line-fixed patterns are specified in syntax implemented in code parser, the opening curly bracket can't be placed on the next line, unlike in many other C-style languages.
 
 ```c
 function xSharpFunction {
@@ -73,7 +73,7 @@ function anotherFunction {
 The <code>return</code> keyword returns execution to the return EIP address saved in the stack.
 
 ## Arithmetic and bitwise operations
-<ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L224|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref><ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L255|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>X# can work with three low-level data structures: the [registers|registers]([X86)], the [(abstract data type)|stack]([Stack)] and the [memory|memory]([Computer)], on different ports. The registers are the base of all normal operations for X#. A register can be copied to another by writing <code>DST = SRC</code> as opposed to <code>mov</code> or load/store instructions. Registers can be incremented or decremented just as easily. Arithmetic operations (add, subtract, multiply, divide) are written as <code>dest op src</code> where <code>src</code> is a constant, variable, or register, and <code>dest</code> is both an operand and the location where the result is stored.
+X# can work with three low-level data structures: the registers, the stack and the memory, on different ports. The registers are the base of all normal operations for X#. A register can be copied to another by writing <code>DST = SRC</code> as opposed to <code>mov</code> or load/store instructions. Registers can be incremented or decremented just as easily. Arithmetic operations (add, subtract, multiply, divide) are written as <code>dest op src</code> where <code>src</code> is a constant, variable, or register, and <code>dest</code> is both an operand and the location where the result is stored.
 
 Examples of assignment and arithmetic operations are shown below.
 
@@ -106,7 +106,7 @@ DL & $08     // perform bitwise AND on DL with 0x08 and store the result in DL
 CX | 1       // set the lowest bit of CX to 1 (make it odd)
 EAX = ~ECX   // perform bitwise NOT on ECX and store the result in EAX
 EAX ^ EAX    // erase EAX by XORing it with itself
-```cs
+```
 
 ## Stack
 <ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L324|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>Stack manipulation in X# is performed using <code>+</code> and <code>-</code> prefixes, where <code>+</code> pushes a register, value, constant or all registers onto the stack and <code>-</code> pops a value to some register. All constants are pushed on stack as double words, unless stated otherwise (pushing single bytes is not supported).
@@ -119,7 +119,7 @@ EAX ^ EAX    // erase EAX by XORing it with itself
 +$cafe as word         //          \/
 +$babe as word         // push 0xcafebabe
 +#VideoMemory          // push value of constant VideoMemory
-```cs
+```
 
 ## Variables
 <ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L88|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>Variables are defined within namespaces (as there are no stack frames, local variables aren't supported) using the <code>var</code> keyword. Arrays can be defined by adding the array's type and size on the end of the declaration. Variables and arrays are zeroed by default. To reference a variable's value, it must be prefixed with a dot. Prefixing that with an <code>@</code> will reference the variable's address.
@@ -150,9 +150,9 @@ ESI[= $00             // end string
 ```
 
 ## Comparison
-<ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L267|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref><ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L277|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>There are two ways of comparing values: pure comparison and if-comparison.
-*Pure comparison leaves the result in FLAGS so it can be used in native assembly or using the <code>if</code> keyword without specifying comparison members.
-*If comparison compares two members directly after an <code>if</code> keyword.
+There are two ways of comparing values: pure comparison and if-comparison.
+* Pure comparison leaves the result in FLAGS so it can be used in native assembly or using the <code>if</code> keyword without specifying comparison members.
+* If comparison compares two members directly after an <code>if</code> keyword.
 Here are two ways of writing a (slow) X# string length (<code>strlen</code>)function:
 
 ```cs
@@ -168,7 +168,7 @@ Loop:
     goto Loop    // loop...
 }
 
-//Way 2: using if
+// Method 2: using if
 function strlen {
     ESI = ESP[4](ECX]//)    // get pointer to string passed as first argument
     ECX ^ ECX       // clear ECX
@@ -178,6 +178,7 @@ Loop:
     goto Loop       // loop....
 }
 ```
+
 There are six available comparison operators: <code>< > = <= >= !=</code>. These operators can be used in both comparisons and loops. Note that there's also a [[bitwise AND](ECX])] operator which tests bits:
 
 ```cs
