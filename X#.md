@@ -21,7 +21,7 @@ Referencing the constant elsewhere requires a ```#``` before the name - ```#i```
 * To define a String constant, single quotes ```''``` are used. To use a single quote in a string constant, it must be escaped by placing a backslash before it, as <code>'I\'m so happy'</code>. X# strings are null terminated.
 * Hexadecimal constants are prefixed with a dollar sign (<code>$</code>), followed by the constant. (<code>$B8000</code>).
 * Decimal constants are not decorated but may not start with <code>0</code>.
-[*] Binary and octal constants aren't supported yet.
+* Binary and octal constants aren't supported yet.
 
 ## Labels 
 <ref>{{Cite web|url=https://github.com/CosmosOS/Cosmos/blob/master/source/XSharp.Compiler/Docs/XSharp.htm#L109|title=CosmosOS/Cosmos|website=GitHub|language=en|access-date=2017-04-29}}</ref>Labels in X# are mostly equivalent to labels in other assembly languages. The instruction to jump to a label uses the <code>goto</code> mnemonic, as opposed to the conventional <code>jump</code> or <code>jmp</code> mnemonic.
