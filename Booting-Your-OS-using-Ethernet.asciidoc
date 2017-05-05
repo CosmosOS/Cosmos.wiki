@@ -1,6 +1,6 @@
 # Booting Your OS on another PC using Ethernet
 
-### READ THIS FIRST https://github.com/CosmosOS/Cosmos/wiki/Cosmos-Fix-Stuck-on-Creating-ATA-IOGroup/[Fix Stuck On Creating ATA IOGroup]
+### READ THIS FIRST https://github.com/CosmosOS/Cosmos/wiki/Fix-Stuck-on-Creating-ATA-IOGroup/[Fix Stuck On Creating ATA IOGroup]
 
 ### Requirements
 * http://update.youngzsoft.com/ccboot/update/ccbootsetup.exe[CCBoot]
