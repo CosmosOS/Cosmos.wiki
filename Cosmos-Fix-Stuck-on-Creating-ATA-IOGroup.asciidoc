@@ -13,4 +13,4 @@ if you find `SATA Mode    [AHCI]` then change SATA Mode from AHCI to Compatibili
 like i said on the top If we change the SATA mode from [AHCI] to [Compatibility] or [IDE] you won't be able to boot your windows, but wait, it won't effect your windows it'll just prevent you from booting, so just change IDE to AHCI back, it'll gonna boot back, so i recommend you to get an old laptop, and change SATA Mode from AHCI to IDE or Compatibility and Good luck with your Operating System B)
 
 
-3. Save The bios and you're done, now you can boot your os using https://github.com/CosmosOS/Cosmos/wiki/Booting-Your-OS-from-a-USB-Drive[USB Drive] or 
+3. Save The bios and you're done, now you can boot your os using https://github.com/CosmosOS/Cosmos/wiki/Booting-Your-OS-from-a-USB-Drive[USB Drive] or https://github.com/CosmosOS/Cosmos/wiki/Booting-Your-OS-using-Ethernet[Ethernet or LAN Cable]
