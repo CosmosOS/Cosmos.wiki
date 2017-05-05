@@ -12,8 +12,7 @@ select `CCBoot Server installation` and click `Next`, `Next`, `Next` check `Crea
 click `Next`, `Install`, after Installation Click `Close`.
 
 ### LAN Configuration
-* Right click on Network Icon, click on `Open Network and Sharing Center` plug your Ethernet Cable on your laptop, and on the other PC that you want it to boot your OS, wait until you see Ethernet Icon, Click on `Ethernet` and Click on Properties, scroll down until you find `Internet Protocol Version 4(TCP/IPv4)` Select it and Click Properties, and check `Use the following IP Address` ![Img](https://github.com/CosmosOS/Cosmos/wiki/Booting-Your-OS-using-Ethernet)
-Put IP Address to 192.168.0.2 and Mask 255.255.255.0, Click `OK`, `Close`, `Close`.
+* Right click on Network Icon, click on `Open Network and Sharing Center` plug your Ethernet Cable on your laptop, and on the other PC that you want it to boot your OS, wait until you see Ethernet Icon, Click on `Ethernet` and Click on Properties, scroll down until you find `Internet Protocol Version 4(TCP/IPv4)` Select it and Click Properties, and check `Use the following IP Address` Put IP Address to 192.168.0.2 and Mask 255.255.255.0, Click `OK`, `Close`, `Close`.
 
 ### Your OS Configuration
 
