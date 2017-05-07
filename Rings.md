@@ -25,7 +25,7 @@ Now go into the AssemblyInfo.cs of the Hardware project file and add the lines b
 
 ```C#
 using Cosmos.Common;
-[assembly: Ring(Ring.Hardware)]
+[assembly: Ring(Ring.HAL)]
 ```
 
 Well done, you now have a project running in Ring 2.
