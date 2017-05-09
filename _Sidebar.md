@@ -1,5 +1,5 @@
-[[Home]]
-[[How to install Cosmos]]
+* [[Home]]
+* [[How to install Cosmos]]
 
 #### Boot & deployment
 * [[Booting Your OS from a USB Drive]]
