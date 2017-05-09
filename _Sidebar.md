@@ -1,6 +1,9 @@
 Home
-Booting Your OS from a USB Drive
-Booting Your OS using Ethernet
+#### Boot
+* [[Booting Your OS from a USB Drive]]
+* [[Booting Your OS using Ethernet]]
+
+
 Contributing
 Cosmos Graphic Subsystem
 Cosmos Projects
