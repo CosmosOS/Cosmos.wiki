@@ -1,5 +1,9 @@
 * [[Home]]
+* [[Develop Your Own Operating System in C# or VB.NET]]
+
+#### Installation 
 * [[How to install Cosmos]]
+* [[DevKit]]
 
 #### Boot & deployment
 * [[Booting Your OS from a USB Drive]]
@@ -19,13 +23,12 @@
 * [[Creating a GUI Adding the menubar]]
 * [[Creating a GUI Adding the mouse]]
 
+#### System
+* [[FAT FileSystem]]
 
 Creating Test kernels
 
-Develop Your Own Operating System in C# or VB.NET
-DevKit
 
-FAT FileSystem
 Features
 Fix Stuck on Creating ATA IOGroup
 
