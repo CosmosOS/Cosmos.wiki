@@ -6,9 +6,10 @@
 * [[DevKit]]
 
 #### Boot & deployment
+* [[Deployment]]
 * [[Booting Your OS from a USB Drive]]
 * [[Booting Your OS using Ethernet]]
-* [[Deployment]]
+* [[Fix Stuck on Creating ATA IOGroup]]
 
 #### Community & Help
 * [[Contributing]]
@@ -24,13 +25,11 @@
 * [[Creating a GUI Adding the mouse]]
 
 #### System
+* [[Features]]
 * [[FAT FileSystem]]
 
+##### Plugs
 Creating Test kernels
-
-
-Features
-Fix Stuck on Creating ATA IOGroup
 
 Intro to Plugs
 Older releases
