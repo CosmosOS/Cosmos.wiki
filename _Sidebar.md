@@ -27,17 +27,17 @@
 #### System
 * [[Features]]
 * [[FAT FileSystem]]
+* [[Rings]]
+* [[Intro to Plugs]]
+* [[Plugs]]
 
-##### Plugs
-Creating Test kernels
+##### x86
+* [[Visual Studio X86 Assembly Debugger]]
+* [[x86 calling convention]]
 
-Intro to Plugs
-Older releases
-Plugs
-Quick look under the hood
-
-Rings
-TestRunner
-Visual Studio X86 Assembly Debugger
-X#
-x86 calling convention
+##### Other
+* [[Quick look under the hood]]
+* [[Older releases]]
+* [[Creating Test kernels]]
+* [[TestRunner]]
+* [[X#]]
