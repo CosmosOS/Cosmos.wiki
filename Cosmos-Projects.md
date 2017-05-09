@@ -4,7 +4,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 ### Operating Systems
 
 * Memphis2 - [https://github.com/MichaelTheShifter/memphis2](https://github.com/MichaelTheShifter/memphis2)
-* Ode OS(french) -[https://github.com/valentinbreiz/Ode-OS](https://github.com/valentinbreiz/Ode-OS)
+* Ode OS (french) - [https://github.com/valentinbreiz/Ode-OS](https://github.com/valentinbreiz/Ode-OS)
 * Kozit - [https://github.com/zarlo/kozit](https://github.com/zarlo/kozit)
 * BasicOS(Is A Good OS Base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
 * PashOS - [https://github.com/Myvar/PashOS](https://github.com/Myvar/PashOS)
@@ -16,7 +16,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * FlowDOS - [http://flowdos.codeplex.com](http://flowdos.codeplex.com)
 * ExcLavOS (previously TrasonOS) - [http://exclavos.codeplex.com/](http://exclavos.codeplex.com/)
 * StringOS - [http://string.codeplex.com](http://string.codeplex.com)
-* GLo, [http://glo.codeplex.com](http://glo.codeplex.com)
+* GLo - [http://glo.codeplex.com](http://glo.codeplex.com)
 * Medli - [http://github.com/CaveSponge/Medli](http://github.com/CaveSponge/Medli)
 * CAOS - [https://github.com/CasteSoftworks/CAOS](https://github.com/CasteSoftworks/CAOS)
 
