@@ -29,7 +29,7 @@ You can look in the Demos folder for some kernels that show off some of Cosmos' 
 
 ### Framework
 
-* Cosmos.ToolKit [https://github.com/zarlo/Cosmos.ToolKit](https://github.com/zarlo/Cosmos.ToolKit)
+* Cosmos.ToolKit - [https://github.com/zarlo/Cosmos.ToolKit](https://github.com/zarlo/Cosmos.ToolKit)
 * dewitcher - [http://dewitcher.codeplex.com](http://dewitcher.codeplex.com)
-* CosmosGuiFramework [https://github.com/Myvar/CosmosGuiFramework](https://github.com/Myvar/CosmosGuiFramework)
-* il2asm [https://github.com/Myvar/il2asm](https://github.com/Myvar/il2asm)
+* CosmosGuiFramework - [https://github.com/Myvar/CosmosGuiFramework](https://github.com/Myvar/CosmosGuiFramework)
+* il2asm - [https://github.com/Myvar/il2asm](https://github.com/Myvar/il2asm)
