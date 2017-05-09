@@ -30,6 +30,8 @@
 * [[Rings]]
 * [[Intro to Plugs]]
 * [[Plugs]]
+* [[Creating Test kernels]]
+* [[TestRunner]]
 
 ##### x86
 * [[Visual Studio X86 Assembly Debugger]]
@@ -38,6 +40,4 @@
 ##### Other
 * [[Quick look under the hood]]
 * [[Older releases]]
-* [[Creating Test kernels]]
-* [[TestRunner]]
 * [[X#]]
