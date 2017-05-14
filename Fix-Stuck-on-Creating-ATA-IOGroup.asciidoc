@@ -14,3 +14,5 @@ like i said on the top If we change the SATA mode from [AHCI] to [Compatibility]
 
 
 3. Save The bios and you're done, now you can boot your os using https://github.com/CosmosOS/Cosmos/wiki/Booting-Your-OS-from-a-USB-Drive[USB Drive] or https://github.com/CosmosOS/Cosmos/wiki/Booting-Your-OS-using-Ethernet[Ethernet or LAN Cable]
+
+`Note: Go to your bios again and select reset bios settings to use Windows or other OS again`
