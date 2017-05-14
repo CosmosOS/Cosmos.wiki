@@ -22,6 +22,6 @@ Step 8. Restart your machine and go to your boot menu when it starts (for me F12
 
 Step 9. Select your USB drive you plugged in.
 
-Well done! Cosmos can boots ! If Cosmos does not boot see (https://github.com/CosmosOS/Cosmos/wiki/Fix-Stuck-on-Creating-ATA-IOGroup)[fix stuck on creating ATA-IOGroup]
+Well done! Cosmos can boots ! If Cosmos does not boot see [https://github.com/CosmosOS/Cosmos/wiki/Fix-Stuck-on-Creating-ATA-IOGroup](fix stuck on creating ATA-IOGroup)
 
 Note: When you finish, go to the same location as Step 3 and change it back from ISO Image to VMWare. To enable virtual machine again.
