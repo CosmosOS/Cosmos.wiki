@@ -20,7 +20,7 @@ From now on, not all computers can continue these steps.
 
 **Step 8.** Shutdown your machine and start it again and go to your boot menu (for me when F12 pressed but you can see on Internet what's the key for boot menu on your desktop).
 
-Step 9. Select your USB drive you plugged in and installed your Cosmos project.
+**Step 9.** Select your USB drive you plugged in and installed your Cosmos project.
 
 Well done! Cosmos can boots ! If Cosmos does not boot see [Fix Stuck On Creating ATA IOGroup](https://github.com/CosmosOS/Cosmos/wiki/Fix-Stuck-on-Creating-ATA-IOGroup/).
 
