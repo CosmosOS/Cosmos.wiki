@@ -14,4 +14,14 @@ Step 6. Run Rufus Portable, and it will display a WinForms-looking app. Select y
 
 Step 7. Click start. (Warning, this WILL format the drive!)
 
-When you finish, to go to the same location as Step 3 and change it back from ISO Image to VMWare.
+Now, your USB is ready to boot Cosmos !
+
+From now on, not all computers can continue these steps.
+
+Step 8. Restart your machine and go to your boot menu when it starts (for me F12 but you can see on Internet what's the key for boot menu on your desktop).
+
+Step 9. Select your USB drive you plugged in.
+
+Well done! Cosmos can boots ! If Cosmos does not boot see https://github.com/CosmosOS/Cosmos/wiki/Fix-Stuck-on-Creating-ATA-IOGroup[fix stuck on creating ATA-IOGroup]
+
+Note: When you finish, go to the same location as Step 3 and change it back from ISO Image to VMWare. To enable virtual machine again.
