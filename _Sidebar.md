@@ -21,7 +21,6 @@
 #### Graphics
 * [[Cosmos Graphic Subsystem]]
 * [[GUI]]
-* [[Creating a GUI The basics]]
 * [[Creating a GUI Adding the menubar]]
 * [[Creating a GUI Adding the mouse]]
 
