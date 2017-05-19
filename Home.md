@@ -58,6 +58,7 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 * [[Develop Your Own Operating System in C# or VB.NET]]
 * [[X86 Assembly Debugger Preview|Visual Studio X86 Assembly Debugger]]
 * [Making a Remote PC Slave for Debugging or Fun](http://www.codeproject.com/Articles/413942/Making-a-Remote-PC-Slave-for-Debugging-or-Fun) (old article, code deprecated)
+* [Tutorials for Cosmos (in French)](http://www.customprotocol.com/tags/cosmos/)
 * [Cosmos quick overview (in French)](http://www.monwindows.com/blog/cosmos-un-outil-pour-creer-son-systeme-dexploitation-simplement--t111832.html)
 
 
