@@ -21,7 +21,7 @@ To really draw into the screen we need to use the Canvas class. Let's give a loo
 
 1. `Mode`: get / set the mode of the video card to _mode_. It throws if the selected _mode_ is not supported by the video card
 2. `DefaultGraphicMode`: default graphic mode this will change based on the underlying hardware
-3. `AviableModes`: list of the aviable modes supported this will change based on the underlying hardware
+3. `AvailableModes`: list of the available modes supported this will change based on the underlying hardware
 
 ### List of Methods of the Canvas class
 
