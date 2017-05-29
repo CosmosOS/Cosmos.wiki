@@ -1,6 +1,6 @@
 [X Sharp documentation](../blob/master/source/XSharp.Compiler/Docs/XSharp.htm)
 
-X# is a low-level programming developed for the [rocessor architecture as a part of Cosmos to make operating system development easier. X# is designed to bring some C-like language syntax to assembly. At the beginning, X# was an aid for debugging services of Cosmos. The X# compiler is an open-source command-line interface program with an atypical architecture. It parses lines of code into tokens and compares them with patterns. Finally, matched X# code patterns are translated to Intel x86 assembly, usually for the NASM Netwide compiler. In first versions, X# operation was mostly 1:1 with assembly code, but hasn't been the reason why the X# compiler was written.
+X# is a low-level programming developed for the processor architecture as a part of Cosmos to make operating system development easier. X# is designed to bring some C-like language syntax to assembly. At the beginning, X# was an aid for debugging services of Cosmos. The X# compiler is an open-source command-line interface program with an atypical architecture. It parses lines of code into tokens and compares them with patterns. Finally, matched X# code patterns are translated to Intel x86 assembly, usually for the NASM Netwide compiler. In first versions, X# operation was mostly 1:1 with assembly code, but hasn't been the reason why the X# compiler was written.
 
 # Syntax 
 The syntax of X# is simple. Despite being similar to C, X# syntax differs and is stricter.
