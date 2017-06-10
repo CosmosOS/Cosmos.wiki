@@ -53,7 +53,7 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 
 #### Articles
 * [Advance Cursor and GUI in cosmos tutorial](http://www.codeproject.com/Articles/842576/Cosmos-Large-Cursor-GUI-tutorial)
-* [Quick look under the hood](Quick look under the hood)
+* [Quick look under the hood](Quick-look-under-the-hood)
 * [Intro to plugs](Intro to plugs)
 * [[Develop Your Own Operating System in C# or VB.NET]]
 * [[X86 Assembly Debugger Preview|Visual Studio X86 Assembly Debugger]]
