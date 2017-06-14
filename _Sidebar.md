@@ -23,6 +23,7 @@
 * [[GUI]]
 * [[Creating a GUI Adding the menubar]]
 * [[Creating a GUI Adding the mouse]]
+* [[Creating a GUI using CGS: Starting our GUI]]
 
 #### System
 * [[Features]]
