@@ -2,10 +2,7 @@
 
 ## HELP im getting Error while invoking IL2CPU 
 
-This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2015 recognizes Int16 as found, but the assembler cannot due to a missing plug
-
-If you use the devkit (as of 14/03/16 (dd/mm/yy)) you need to update from .NET 4.5 to 4.5.2.
-
+This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2017 recognizes Int16 as found, but the assembler cannot due to a missing [Plug](Plugs)
 
 ## What does Cosmos stand for?
 
@@ -17,7 +14,7 @@ And besides, VBOSMOS sounds stupid.
 
 ## Can I code in something besides C#?
 
-Yes. Despite C# being in the Cosmos name, any .NET language can be used including Visual Basic.NET, F#, Delphi, Chrome and more. In fact, Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
+Yes. Despite C# being in the Cosmos name, any .NET Core language can be used including Visual Basic.NET, F#, Delphi, Chrome and more. In fact, Cosmos will work with any .NET language that compiles to pure IL without P/Invokes.
 The C# refers to what we use to build Cosmos itself and is simply our personal preference of language.
 
 ## Can I use Visual Studio Community?
