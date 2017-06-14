@@ -4,8 +4,8 @@
 
 Cosmos (C# Open Source Managed Operating System) is an operating system
 development kit which uses Visual Studio as its development environment.
-Despite C# in the name any .NET based language can be used including VB.NET,
-Fortran, Delphi Prism, IronPython, F# and more. Cosmos itself and the kernel
+Despite C# in the name any .NET Core based language can be used including VB.NET,
+F# and more. Cosmos itself and the kernel
 routines are primarily written in C#, and thus the Cosmos name. Besides that,
 NOSMOS (.NET Open Source Managed Operating System) sounds stupid.
 
@@ -13,7 +13,7 @@ Cosmos is not an operating system in the traditional sense, but instead it is
 an "Operating System Kit", or as I like to say "Operating System Legos".
 Cosmos lets you create operating systems just as Visual Studio and C# normally
 let you create applications. Most users can write and boot their own operating
-system in just a few minutes, all using Visual Studio. Since milestone 5, Cosmos includes an integrated project type in Visual Studio, and an
+system in just a few minutes, all using Visual Studio. Since milestone 5, Cosmos includes an integrated project type in Visual Studio and an
 integrated debugger. You can debug your operating system directly from Visual
 Studio using breakpoints.
 
