@@ -1,5 +1,5 @@
 ## Important Notes
-- If you have previously installed a user kit, please uninstall it first. See [Older releases](https://github.com/CosmosOS/Cosmos/wiki/Older releases/)
+- If you have previously installed a user kit, please uninstall it first. See [Older releases](https://github.com/CosmosOS/Cosmos/wiki/Older-releases/).
 - Visual Studio 2015 and older are no longer supported.
 - Because of the system requirements of Visual Studio 2017, Vista and older are not supported.
 
@@ -9,30 +9,29 @@
 
 ## Introduction
 
-#### What is the Userkit?
+#### What is the UserKit?
 
-The Userkit is what you want to download if you begin with Cosmos and don't want to make changes to Cosmos core. It contains all the required project files for creating an OS and is regularly updated. Latest version is [20150918](https://github.com/CosmosOS/Cosmos/releases). It's in fact the installer version of one devkit version.
+The UserKit is what you want to download if you begin with Cosmos and don't want to make changes to Cosmos core. It contains all the required project files for creating an OS and is regularly updated. Latest version is [20150918](https://github.com/CosmosOS/Cosmos/releases). It's in fact the installer version of one devkit version.
 
-#### What is the Devkit?
+#### What is the DevKit?
 
-The Devkit (for Development kit) is the thing to use if you want/need to make changes to Cosmos internals. It's in fact the source code of Cosmos. It contains the Userkit installer.
+The DevKit (for Development Kit) is the thing to use if you want/need to make changes to Cosmos internals. It's in fact the source code of Cosmos. It contains the Userkit installer.
 
 ## Pre-requisite Software
 
-**Userkit and Devkit**
+**UserKit and DevKit**
 - Visual Studio 2017 (Community edition is supported) [Download](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
-- .NET Core Framework included in Visual Studio 2017
+- Visual Studio 2017 Workload: .NET Core Tools
+- .NET Framework 4.6.2
 - VMWare Player (Free) [Download](https://www.vmware.com/go/downloadplayer) or Workstation [Download](https://www.vmware.com/go/downloadworkstation).
 
-**Devkit only**
-- VS 2017 SDK
-
+**DevKit only**
+- Visual Studio 2017 Workload: Visual Studio Extension Development
 - Inno Quick Start Pack (with preprocessor) [Download](http://www.jrsoftware.org/download.php/ispack.exe)
-- VMware VIX API 1.11 [Download](http://www.vmware.com/download/download.do?downloadGroup=VIX-API-1110)
 
 ## Installing Cosmos
 
-### Userkit
+### UserKit
 
 1. Download [the latest release of Cosmos](https://github.com/CosmosOS/Cosmos/releases) (download the **exe** file)
 2. Wait for the download to complete then run the installer. Allow it to run as admin.
@@ -45,9 +44,9 @@ The Devkit (for Development kit) is the thing to use if you want/need to make ch
 5. When finished it will very obviously say it has finished and have a "Finish" button - click the "Finish" button.
 6. Cosmos should now be installed. Follow other tutorials to find out how to create your first OS.
 
-## Devkit
+### DevKit
 
-### 1. Getting the source
+#### 1. Getting the source
 [![Downloads](https://img.shields.io/github/downloads/CosmosOS/Cosmos/Userkit_20150918/total.svg)](https://github.com/CosmosOS/Cosmos/releases/tag/Userkit_20150918)
 
 Once you have all the prerequisites, you may download the source using one of the following methods:
@@ -59,10 +58,10 @@ Once you have all the prerequisites, you may download the source using one of th
 | git clone | Clone (see for Dev) and then<br>```git reset --hard 76602bf``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
 | Github for Windows | N/A | [Open in app](github-windows://openRepo/https://github.com/CosmosOS/Cosmos) |
 
-### 2. Building and installing
+#### 2. Building and installing
 (if you have already installed) If you edited the Cosmos DevKit source using *Cosmos.sln*, be sure to set solution config to **Debug x86**.
 
 1. Make sure Visual Studio is **NOT running**.
-2. In the root directory of the DevKit files, you downloaded earlier, run ```install-VS2015.bat```.
+2. In the root directory of the DevKit files, you downloaded earlier, run ```install-VS2017.bat```.
 3. Wait for the install to progress. (**Tip:** At the end the installer may look like it is stalling, it is still doing something, just in the background)
 4. VS will open with Cosmos loaded. You can now make changes to core assemblies of Cosmos. If you don't want to, you can close this VS window and create a new Cosmos project as with the user kit.
