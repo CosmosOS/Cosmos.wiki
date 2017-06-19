@@ -179,7 +179,7 @@ Loop:
 }
 ```
 
-There are six available comparison operators: <code>< > = <= >= !=</code>. These operators can be used in both comparisons and loops. Note that there's also a [[bitwise AND](ECX])] operator which tests bits:
+There are six available comparison operators: <code>< > = <= >= !=</code>. These operators can be used in both comparisons and loops. Note that there's also a bitwise AND operator which tests bits:
 
 ```cs
 AL ?& $80      // test AL MSB
