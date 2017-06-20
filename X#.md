@@ -144,8 +144,8 @@ var someString = 'Hello XSharp!' //variable will be assigned to 'Hello XSharp!\0
 ...
 ESI = @.someString       // load address of someString to ESI
 CL = 'B'                 // set CL to 'B' (rewrite 'H' on the start)
-CH = ESI[1](1024])              // move second character ('E') from string to CH
-ESI[= $00             // end string
+CH = ESI[1](1024)              // move second character ('E') from string to CH
+ESI = $00             // end string
 //Value of someString will be 'Bell' (or 'Bell\0 XSharp!\0')
 ```
 
@@ -173,7 +173,7 @@ function strlen {
     ESI = ESP[4]    // get pointer to string passed as first argument
     ECX ^ ECX       // clear ECX
 Loop:
-    AL = ESI[    if AL = 0 return// AL = 0? return
+    AL = ESI    if AL = 0 return// AL = 0? return
     ECX++
     goto Loop       // loop....
 }
