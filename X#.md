@@ -158,7 +158,7 @@ Here are two ways of writing a (slow) X# string length (<code>strlen</code>)func
 ```cs
 // Method 1: using pure comparison
 function strlen {
-    ESI = ESP[4](4]) // get pointer to string passed as first argument
+    ESI = ESP[4] // get pointer to string passed as first argument
     ECX ^ ECX    // clear ECX
 Loop:
     AL = ESI[get next character
