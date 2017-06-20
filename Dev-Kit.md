@@ -1,6 +1,6 @@
-The DevKit is a UserKit compiled from the latest code in the master branch. It has the most recent features, and it allows you to make changes to the Cosmos source code.
+The Dev Kit is a User Kit compiled from the latest code in the master branch. It has the most recent features, and it allows you to make changes to the Cosmos source code.
 
-## How to install the DevKit
+## How to install the Dev Kit
 Clone the repo (or download it as zip) and then run install-VS2017.bat. In order to build it you need to have the following prerequisites installed:
 - Visual Studio 2017
 - Visual Studio 2017 Workloads: .NET Core Tools and Visual Studio Extension Development
