@@ -170,7 +170,7 @@ Loop:
 
 // Method 2: using if
 function strlen {
-    ESI = ESP\[4\]    // get pointer to string passed as first argument
+    ESI = ESP[4]    // get pointer to string passed as first argument
     ECX ^ ECX       // clear ECX
 Loop:
     AL = ESI[    if AL = 0 return// AL = 0? return
