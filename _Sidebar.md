@@ -4,7 +4,7 @@
 
 #### Installation 
 * [[How to install Cosmos]]
-* [[DevKit]]
+* [[Dev Kit]]
 
 #### Boot & deployment
 * [[Deployment]]
