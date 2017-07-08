@@ -1,4 +1,4 @@
-**Please read [This](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI---The-basics), before you read this.**
+**Please read [This](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-The-basics), before you read this.**
 
 Assuming you have a display driver and the rings system under the belt, adding a mouse is quite easy.
 
