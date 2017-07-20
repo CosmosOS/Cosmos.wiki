@@ -24,7 +24,7 @@ The next job is to allow this project to talk to the screen. To do this right cl
 Now go into the AssemblyInfo.cs of the Hardware project file and add the lines bellow:
 
 ```C#
-using Cosmos.Common;
+using Cosmos.IL2CPU.API;
 [assembly: Ring(Ring.HAL)]
 ```
 
