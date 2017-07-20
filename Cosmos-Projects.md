@@ -19,6 +19,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * GLo - [http://glo.codeplex.com](http://glo.codeplex.com)
 * Medli - [http://github.com/Arawn-Davies/Medli](http://github.com/CaveSponge/Medli)
 * CAOS - [https://github.com/CasteSoftworks/CAOS](https://github.com/CasteSoftworks/CAOS)
+* Alve (Following Ode and PulseOS) - [https://github.com/Alve-OS/Alve-Operating-System](https://github.com/Alve-OS/Alve-Operating-System)
 
 ### Demos
 
