@@ -16,7 +16,7 @@ User <-> System <-> Hardware <-> Core
 ## Using rings
 It is not possible to run Hardware code in the kernel because it is in ring USER. This means that you can't access the display code in your kernel. To get around this one must create some code in ring 2 (SYSTEM) which allows you to interface between the two. To do this follow this guide:
 
-##Guide: 
+## Guide: 
 To do this right click on your solution on the right hand side and click Add->New Project. Then add a new COSMOS C# OS, call it Hardware. Now you need to both delete the NEW Cosmos boot project (called HardwareBoot) and the Kernel.cs file found within the main Hardware project.
 
 The next job is to allow this project to talk to the screen. To do this right click on the references section of the Hardware project->add references. Now search for cosmos and add all the references (by selecting them with shift-click then pressing ENTER)
