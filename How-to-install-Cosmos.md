@@ -55,7 +55,7 @@ Once you have all the prerequisites, you may download the source using one of th
 |---|---|---|
 | .zip | [v2015-09-18](https://github.com/CosmosOS/Cosmos/archive/Userkit_20150918.zip) | [Latest-zip](https://github.com/CosmosOS/Cosmos/archive/master.zip) |
 | .tar.gz | [v2015-09-18](https://github.com/CosmosOS/Cosmos/archive/Userkit_20150918.tar.gz) | [Latest-tar](https://github.com/CosmosOS/Cosmos/archive/master.tar.gz) |
-| git clone | Clone (see for Dev) and then<br>```git reset --hard 76602bf``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
+| git clone | Clone (see for Dev) and then<br>```git reset --hard d382572``` | ```git clone https://github.com/CosmosOS/Cosmos.git``` |
 | Github for Windows | N/A | [Open in app](github-windows://openRepo/https://github.com/CosmosOS/Cosmos) |
 
 #### 2. Building and installing
