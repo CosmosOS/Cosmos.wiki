@@ -4,8 +4,8 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 ### Operating Systems
 
 * Memphis2 - [https://github.com/MichaelTheShifter/memphis2](https://github.com/MichaelTheShifter/memphis2)
-* Ode (french) - [https://github.com/valentinbreiz/Ode-OS](https://github.com/valentinbreiz/Ode-OS)
 * Alve (the Franco-English Operating System) - [https://github.com/Alve-OS/Alve-Operating-System](https://github.com/Alve-OS/Alve-Operating-System)
+* Ode (french No longer supported!) - [https://github.com/valentinbreiz/Ode-OS](https://github.com/valentinbreiz/Ode-OS)
 * Kozit - [https://github.com/kozit/kozit](https://github.com/kozit/kozit)
 * BasicOS (Is A Good OS Base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
 * PashOS - [https://github.com/Myvar/PashOS](https://github.com/Myvar/PashOS)
