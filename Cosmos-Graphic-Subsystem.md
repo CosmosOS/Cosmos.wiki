@@ -112,7 +112,7 @@ namespace GraphicTest
  2. void DrawImage(Image image, int x, int y) Canvas has already defined this method but it is not yet implemented
  3. void DrawString(String string, Font font, Brush brush, int x, int y) Canvas has already defined this method but it is not yet implemented
  4. .Net System.Drawing has overload of these methods taking a float to evaluate if they are really needed for CGS, they are defined but for now no implementation is provided
-4. A double buffering strategy could be implemented to make it more faster
+4. A double buffering strategy could be implemented to make it faster
 5. This is more a limitation of the Bochs driver when the Graphic Mode is set there is no more a way to return to text mode
 6. CGS / Graphic Mode interacts badly with the Kernel.Stop method: Bochs does not exit cleanly. Probably this will be solved when ACPI is used instead of the crude "hack" we are using now.
 
