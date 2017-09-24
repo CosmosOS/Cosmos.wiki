@@ -12,14 +12,14 @@ public static Mouse m = new Mouse();
 Next you want to initialize the mouse with your screen size
 All that remains is to draw it, (note you want to redraw every frame)
 ```csharp
-display.SetPixel(m.X,m.Y,40);
-display.SetPixel(m.X+ 1,m.Y,40);
-display.SetPixel(m.X + 2, m.Y, 40);
-display.SetPixel(m.X, m.Y + 1, 40);
-display.SetPixel(m.X, m.Y + 2, 40);
-display.SetPixel(m.X+ 1, m.Y + 1, 40);
-display.SetPixel(m.X + 2, m.Y + 2, 40);
-display.SetPixel(m.X +3 , m.Y +3, 40);
+
+Pen pen = new Pen(Color.Red);
+canvas.DrawLine(pen, m.X, m.y, m.X + 5, m.y);
+canvas.DrawLine(pen, m.X, m.y, m.X, m.y - 5);
+canvas.DrawLine(pen, m.X, m.y, m.X + 5, m.y - 5);
+
 ```
 
+
+(PRE CGS)
 More Details [Here](http://www.codeproject.com/Articles/842576/Cosmos-Large-Cursor-GUI-tutorial)
