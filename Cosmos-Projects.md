@@ -3,7 +3,6 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### Operating Systems
 
-* Memphis2 - [https://github.com/MichaelTheShifter/memphis2](https://github.com/MichaelTheShifter/memphis2)
 * Aura (the Franco-English Operating System) - [github.com/aura-systems/Aura-Operating-System](https://github.com/aura-systems/Aura-Operating-System)
 * Kozit - [https://github.com/kozit/kozit](https://github.com/kozit/kozit)
 * BasicOS (Is A Good OS Base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
