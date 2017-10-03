@@ -5,7 +5,7 @@
 
 Note: Graphical User Interface Will Slow your OS down A lot<br>
 1. Babysteps<br>
-**_1.1_** [Basics of the GUI - First steps](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI---The-basics)<br>
+**_1.1_** [Basics of the GUI - First steps](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-The-basics)<br>
 2. Creating a simple GUI<br>
 _**1.2**_ [Adding a mouse](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-Adding-the-mouse)<br>
 _**1.3**_ [Adding the menubar](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-Adding-the-menubar)<br>
