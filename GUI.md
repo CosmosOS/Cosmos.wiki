@@ -1,7 +1,9 @@
 **ATTENTION ALL OF THIS HAS BEEN MADE OBSOLETE BY CGS!**<br/>
-**PLEASE REWRITE / MODIFY THIS WIKI USING CGS.**
+**PLEASE REWRITE / MODIFY THIS WIKI USING CGS.**<br/>
 
 **Graphical User Interface Parent Page.**<br>
+
+**Use [this link](https://github.com/CosmosOS/Cosmos/wiki/Cosmos-Graphic-Subsystem) if you have the DevKit (It uses CGS)**
 
 Note: Graphical User Interface Will Slow your OS down A lot<br>
 1. Babysteps<br>
