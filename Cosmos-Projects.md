@@ -1,6 +1,12 @@
 ## Projects that use Cosmos
 Here, you may find a list of active projects that are either involved in Cosmos or use it or IL2CPU in their own projects. If your project is not listed here, and you would like it to be, please post in the discussion boards saying so.
 
+### New Open Cosmos Alliance
+
+* New Open Cosmos Alliance - [cosmosalliance.tk](http://cosmosalliance.tk)
+
+The New Open Cosmos Alliance is an alliance between major Cosmos operating systems to make common ground and co-operate.
+
 ### Operating Systems
 
 * Aura (the Franco-English Operating System) - [github.com/aura-systems/Aura-Operating-System](https://github.com/aura-systems/Aura-Operating-System)
