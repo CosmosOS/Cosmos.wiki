@@ -1,4 +1,5 @@
-Right now, I'm working on a Driver for AHCI and the meaning of Stuck on Creating ATA IOGroup is AHCI is not supported + AHCI Doesn't have any IOPort,
+Right now, I'm working on a Driver for AHCI and the meaning of Stuck on Creating ATA IOGroup is because on Global class, IDE get initialized without checks if ATA is present or not.
+
 --KingLuigi4932
 
 ## How To Fix Stuck on 'Creating ATA IOGroup' Problem
