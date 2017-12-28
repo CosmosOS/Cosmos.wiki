@@ -36,7 +36,7 @@ console application.
 
 ![](http://i.imgur.com/zUJoj5Y.png)
 
-Program.cs contains the boot and execution code. Instead of seeing a Windows
+Kernel.cs contains the boot and execution code. Instead of seeing a Windows
 console window, you will see the following:
 
 ![](http://i.imgur.com/D3F9c4t.png)
@@ -46,6 +46,7 @@ also be booted in VMWare Workstation, Hyper-V, Virtual PC, or on real
 hardware. But by default Cosmos uses VMWare Player because it is both free,
 and reliable. Cosmos can even debug in Visual Studio, even when running on
 another machine.
+Note: VMWare Player must be installed separately and can be downloaded [here](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0)
 
 ###  Integrated Debugging
 
