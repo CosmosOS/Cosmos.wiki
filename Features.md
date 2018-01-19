@@ -10,7 +10,7 @@ If it compiles into IL code, it should work.
 
 ### Graphics
 
-- VGA
+- VGA (not working)
 - BGA VBE
 
 ### Filesystem
