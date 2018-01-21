@@ -4,7 +4,7 @@
 If it compiles into IL code, it should work.
 - C# (Tested)
 - VB.Net (Tested)
-- IronPython
+- IronPython (Shouldn't work)
 - Managed C/C++
 - F# 
 
