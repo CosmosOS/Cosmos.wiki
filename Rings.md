@@ -1,3 +1,6 @@
+this is out of date 
+
+
 # Rings
 Rings are Cosmos's basic "security" feature. They restrict the actions of code so that less can go wrong. A code in a specific ring can only reference and thus use code in the adjacent rings. For example, the Kernel of your operating system (in ring 3) can only talk to the system ring. In cosmos there are 4 rings:
 
