@@ -14,9 +14,9 @@ All that remains is to draw it, (note you want to redraw every frame)
 ```csharp
 
 Pen pen = new Pen(Color.Red);
-canvas.DrawLine(pen, m.X, m.y, m.X + 5, m.y);
-canvas.DrawLine(pen, m.X, m.y, m.X, m.y - 5);
-canvas.DrawLine(pen, m.X, m.y, m.X + 5, m.y - 5);
+canvas.DrawLine(pen, m.X, m.Y, m.X + 5, m.Y);
+canvas.DrawLine(pen, m.X, m.Y, m.X, m.Y - 5);
+canvas.DrawLine(pen, m.X, m.Y, m.X + 5, m.Y - 5);
 
 ```
 
