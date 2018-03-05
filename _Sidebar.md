@@ -13,8 +13,6 @@
 
 #### Community & Help
 * [[Contributing]]
-* [[Cosmos Projects]]
-* [[FAQ]]
 * [[Resources]]
 
 #### Graphics
