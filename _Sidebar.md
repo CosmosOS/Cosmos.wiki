@@ -4,7 +4,6 @@
 
 #### Installation 
 * [[How to install Cosmos]]
-* [[Dev Kit]]
 
 #### Boot & deployment
 * [[Deployment]]
@@ -20,7 +19,6 @@
 
 #### Graphics
 * [[Cosmos Graphic Subsystem]]
-* [[GUI]]
 * [[Creating a GUI Adding the menubar]]
 * [[Creating a GUI Adding the mouse]]
 * [[Creating a GUI using CGS: Starting our GUI]]
