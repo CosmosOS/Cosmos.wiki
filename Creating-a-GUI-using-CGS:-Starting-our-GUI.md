@@ -1,7 +1,5 @@
 # Welcome!
 Do you want to create a GUI for COSMOS? Well, this tutorial will tell you how to create one! And yes, this does use CGS.
-# NOTE
-You will need the DevKit, as the UserKit will not work. This is also a tutorial for a C# kernel, so be aware of that.
 # Steps
 1. First, put `Canvas canvas;` in `public class Kernel : Sys.Kernel`.
 2. In a public void, type in `canvas = FullScreenCanvas.GetFullScreenCanvas();`
