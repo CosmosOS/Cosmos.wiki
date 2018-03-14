@@ -1,7 +1,7 @@
 # Cosmos Documentation
 ## Up-to-date documentation!
-Please note that we are currently in the process of moving documents from here over to the website,
-and this wiki is considered deprecated because some of the content is quite old.  
+We are currently in the process of moving documents from here over to the website,
+and this wiki is considered deprecated because some of the content and information stated is quite old.  
 Be sure to check out the new documentation on the website at [Cosmos](https://www.gocosmos.org/docs/).
 
 
@@ -10,7 +10,6 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 ### If you need help, please look at the [[FAQ]] or join the chat on [Gitter](https://gitter.im/CosmosOS/Cosmos) before you create an issue.
 
 #### Getting Started
-* [[Cosmos Projects]]
 * [[GUI]]
 * [[Rings]]
 * [[Features]]
