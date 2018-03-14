@@ -1,12 +1,16 @@
 # Cosmos Documentation
+## Up-to-date documentation!
+Please note that we are currently in the process of moving documents from here over to the website,
+and this wiki is considered deprecated because some of the content is quite old.  
+Be sure to check out the new documentation on the website at [Cosmos](https://www.gocosmos.org/docs/).
+
+
 _Please, note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported._
 
 ### If you need help, please look at the [[FAQ]] or join the chat on [Gitter](https://gitter.im/CosmosOS/Cosmos) before you create an issue.
 
 #### Getting Started
-* [[FAQ]]
 * [[Cosmos Projects]]
-* [[Cosmos Graphic Subsystem]]
 * [[GUI]]
 * [[Rings]]
 * [[Features]]
@@ -33,7 +37,7 @@ _Please, note that Cosmos is a fraction of a modern operating system.  As such, 
 
 
 #### Guides
-* [[How to install Cosmos]]
+Please visit the website for updated documentation and help.
 
 
 #### Videos
