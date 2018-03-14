@@ -1,5 +1,5 @@
-The next generation of the Cosmos compiler and architecture will be using a new ring structure, and to facilitate the  
-move, the rings have been disabled. 
+The next generation of the Cosmos compiler and architecture will be using a new ring structure, and to facilitate the
+move, the rings have been disabled.  
 Unless you're using the latest userkit [20170928 as of 14/03/18](https://github.com/CosmosOS/Cosmos/releases/tag/Userkit_20170928),  
 it is required for you to remove any Ring references in AssemblyInfo.cs (if your project uses it.)
 
