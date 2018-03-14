@@ -1,5 +1,9 @@
-this is out of date 
+The next generation of the Cosmos compiler and architecture will be using a new ring structure, and to facilitate the  
+move, the rings have been disabled. 
+Unless you're using the latest userkit (20170928 as of 14/03/18)[https://github.com/CosmosOS/Cosmos/releases/tag/Userkit_20170928],  
+it is required for you to remove any Ring references in AssemblyInfo.cs (if your project uses it.)
 
+This will make it easier for your projects to work with Gen3 for when it is released.
 
 # Rings
 Rings are Cosmos's basic "security" feature. They restrict the actions of code so that less can go wrong. A code in a specific ring can only reference and thus use code in the adjacent rings. For example, the Kernel of your operating system (in ring 3) can only talk to the system ring. In cosmos there are 4 rings:
