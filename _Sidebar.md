@@ -16,7 +16,6 @@
 * [[Resources]]
 
 #### Graphics
-* [[Creating a GUI Adding the menubar]]
 * [[Creating a GUI Adding the mouse]]
 
 #### System
