@@ -77,7 +77,7 @@ The .NET Micro Framework targets tiny devices and is interpreted. Cosmos targets
 Yes. Many of the developers on the team are using 64-bit Windows.
 
 ## What version of Visual Studio can I use to develop Cosmos?
-On the match Master branch, Visual Studio 2019 is what being used for right now. Currently, we only support Visual Studio 2015, 2018 and 2019 Pro/Enterprise/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
+On the Master branch, Visual Studio 2019 is what being used for right now. Currently, we only support Visual Studio 2015, 2018 and 2019 Pro/Enterprise/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
 
 ## What is this .editorconfig file and how do I use it?
 The EditorConfig project defines a simple file format for configuring common text-editor options such as indentation sizes. These configuration files are designed to sit alongside a project's source code, allowing text editors to use the right options on a file-by-file basis. The EditorConfig project provides plugins for many common text editors, making the format fully cross-platform.
