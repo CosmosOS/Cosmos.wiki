@@ -1,6 +1,6 @@
 #### To boot your COSMOS OS on real hardware with a USB drive, follow the steps below:
 
-**Step 1.** In Visual Studios with your project open, on the top bar of the IDE go to "Build -> Configuration Manager..."
+**Step 1.** In Visual Studio with your project open, on the top bar of the IDE go to "Build -> Configuration Manager..."
 
 **Step 2.** Assuming your project is called "CosmosKernel1", in the Solution Explorer, right-click "CosmosKernel1Boot" and select "Properties" and change the Profile from "VMWare" to "ISO Image".
 
