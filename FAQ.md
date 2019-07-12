@@ -77,7 +77,7 @@ The .NET Micro Framework targets tiny devices and is interpreted. Cosmos targets
 Yes. Many of the developers on the team are using 64-bit Windows.
 
 ## What version of Visual Studio can I use to develop Cosmos?
-On the Master branch, Visual Studio 2019 is what being used for right now. Currently, we only support Visual Studio 2015, 2018 and 2019 Pro/Enterprise/Community. Older versions, such as Milestone 4, do support Visual Studio 2008. Visual Studio 2015 Community Edition is free and support is being developed/tested so there is not need to support Visual Studio 2010/2013 further.
+Visual Studio 2019 is the only version supported by the user and devkit. We no longer support older versions such as Visual Studio 2017 due to breaking changes in Visual Studio Project System. The last version which supports Visual Studio 2017 is https://github.com/CosmosOS/Cosmos/releases/tag/Userkit_20181010. 
 
 ## What is this .editorconfig file and how do I use it?
 The EditorConfig project defines a simple file format for configuring common text-editor options such as indentation sizes. These configuration files are designed to sit alongside a project's source code, allowing text editors to use the right options on a file-by-file basis. The EditorConfig project provides plugins for many common text editors, making the format fully cross-platform.
@@ -91,7 +91,7 @@ Console apps mostly for now. When we have more of the foundational pieces we wil
 The Devkit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See Devkit for information on how to install it. Keep in mind the latest Devkit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Devkits listed on the Releases page.
 
 ## Why can't I install the devkit (it reports errors while compiling it)?
-Make sure you have Inno setup, VMware and that you have updated Visual Studio 2019 to Update 1 or later. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects and give you a link which you will click. Then update VS2019 and make sure you check ALL the extensibility tools. If VMware does not work, but it should repair it from the setup. Another thing to make sure is that install-VS2019.bat match up with you're Visual Studio version. VS2019.bat is for Visual Studio 2019, VS2018.bat is for Visual Studio 2018, VS2015.bat is for Visual Studio 2015 and etc...
+Make sure you have Inno setup, VMware and that you have updated Visual Studio 2019 to Update 1 or later. The easiest way to update is to go to the build.sln and it will probably say that the project has multiple projects and give you a link which you will click. Then update VS2019 and make sure you check ALL the extensibility tools. If VMware does not work, but it should repair it from the setup. Another thing to make sure is that install-VS2019.bat match up with you're Visual Studio version.
 
 ## What is X#?
 The goal is that Cosmos developers will never need to write assembly language. However, a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed an HLA (High-level assembler) which uses a language called X#.
