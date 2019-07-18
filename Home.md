@@ -1,11 +1,10 @@
 # Cosmos Documentation
 ## Up-to-date documentation!
-We are currently in the process of moving documents from here over to the website,
-and this wiki is considered deprecated because some of the content and information stated is quite old.  
+We are currently in the process of moving documents from here over to the website, and this wiki is considered deprecated because some of the content and information stated is, in fact, quite old.  
 Be sure to check out the new documentation on the website at [Cosmos](https://www.gocosmos.org/docs/).
 
 
-_Please, note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported._
+_Please, note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported. (Editor note: If you are going to make an operating system using COSMOS, go for a better design.)_
 
 ### If you need help, please look at the [[FAQ]] or join the chat on [Gitter](https://gitter.im/CosmosOS/Cosmos) before you create an issue.
 
