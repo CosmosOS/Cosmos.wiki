@@ -1,25 +1,24 @@
-**Please read [This](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-The-basics), before you read this.**
-
-Assuming you have a display driver and the rings system under the belt, adding a mouse is quite easy.
-
-It is recommended that you use a _**double Buffer**_ for this or the screen will flicker a lot.
-
-
-First we create a mouse
+After you have intialised the screen, adding a mouse is quite simple.
 ```csharp
-public static Mouse m = new Mouse();
+//Initialise the canvas
+var canvas = FullScreenCanvas.GetFullScreenCanvas();
 ```
-Next you want to initialize the mouse with your screen size
+
+To get the state of the mouse, you can use the [MouseManager](https://github.com/CosmosOS/Cosmos/issues/601) class in Cosmos.System.
+
+First initialize the mouse with your screen size.
+```csharp
+Sys.MouseManager.ScreenWidth = (uint)canvas.Mode.Columns;
+Sys.MouseManager.ScreenHeight = (uint)canvas.Mode.Rows;
+```
 All that remains is to draw it, (note you want to redraw every frame)
 ```csharp
 
 Pen pen = new Pen(Color.Red);
-canvas.DrawLine(pen, m.X, m.Y, m.X + 5, m.Y);
-canvas.DrawLine(pen, m.X, m.Y, m.X, m.Y - 5);
-canvas.DrawLine(pen, m.X, m.Y, m.X + 5, m.Y - 5);
+int X = Sys.MouseManager.X;
+int Y = Sys.MouseManager.Y;
+canvas.DrawLine(pen, X, Y, X + 5, Y);
+canvas.DrawLine(pen, X, Y, X, Y - 5);
+canvas.DrawLine(pen, X, Y, X + 5, Y - 5);
 
 ```
-
-
-(PRE CGS)
-More Details [Here](http://www.codeproject.com/Articles/842576/Cosmos-Large-Cursor-GUI-tutorial)
