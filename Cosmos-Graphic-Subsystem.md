@@ -8,23 +8,23 @@ While Canvas could be overwritten (for example to create sub windows) the user o
 Let's give a look to its API methods.
 # FullScreenCanvas
 
-    public static Canvas GetFullScreenCanvas(Mode mode)` gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the specified mode
-    public static Canvas GetFullScreenCanvas()` gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the VGA driver's preferred mode
+    public static Canvas GetFullScreenCanvas(Mode mode) gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the specified mode
+    public static Canvas GetFullScreenCanvas() gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the VGA driver's preferred mode
 
 To really draw into the screen we need to use the Canvas class. Let's give a look to the API:
 # Canvas
 ## List of Properties of the Canvas class
 
-    `Mode`: get / set the mode of the video card to mode. It throws if the selected mode is not supported by the video card
-    `DefaultGraphicMode`: default graphic mode this will change based on the underlying hardware
-    `AvailableModes`: list of the available modes supported this will change based on the underlying hardware
+    Mode: get / set the mode of the video card to mode. It throws if the selected mode is not supported by the video card
+    DefaultGraphicMode: default graphic mode this will change based on the underlying hardware
+    AvailableModes: list of the available modes supported this will change based on the underlying hardware
 
 ## List of Methods of the Canvas class
 
-    `Clear(Color color: black)` clear the entire Canvas using the specified color as background
-    `void DrawPoint(Pen pen, int x, int y)` draws a point at the coordinates specified by x and y with the specified pen
-    `void DrawLine(Pen pen, int x_start, int y_start, int x_end, int y_end)` draws a line at the coordinates specified by x_start, y_start and x_end, y_end with the specified pen
-    `void DrawRectangle(Pen pen, int x_start, int y_start,int width, int height)` draws a rectangle specified by a coordinate pair, a width, and a height with the specified pen
+    Clear(Color color: black) clear the entire Canvas using the specified color as background
+    void DrawPoint(Pen pen, int x, int y) draws a point at the coordinates specified by x and y with the specified pen
+    void DrawLine(Pen pen, int x_start, int y_start, int x_end, int y_end) draws a line at the coordinates specified by x_start, y_start and x_end, y_end with the specified pen
+    void DrawRectangle(Pen pen, int x_start, int y_start,int width, int height) draws a rectangle specified by a coordinate pair, a width, and a height with the specified pen
 
 Really simple right?
 # A working example
