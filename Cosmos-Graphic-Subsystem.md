@@ -8,8 +8,8 @@ While Canvas could be overwritten (for example to create sub windows) the user o
 Let's give a look to its API methods.
 # FullScreenCanvas
 
-    `public static Canvas GetFullScreenCanvas(Mode mode)` gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the specified mode
-    `public static Canvas GetFullScreenCanvas()` gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the VGA driver's preferred mode
+    public static Canvas GetFullScreenCanvas(Mode mode)` gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the specified mode
+    public static Canvas GetFullScreenCanvas()` gets the instance of Canvas representing the complete screen (actually the instance of the running VGA driver) using the VGA driver's preferred mode
 
 To really draw into the screen we need to use the Canvas class. Let's give a look to the API:
 # Canvas
