@@ -16,7 +16,7 @@
 * [[Resources]]
 
 #### Graphics
-* [[Creating a GUI Adding the mouse]]
+* [[Cosmos Graphics Subsystem]]
 
 #### System
 * [[Features]]
