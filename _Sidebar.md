@@ -16,7 +16,7 @@
 * [[Resources]]
 
 #### Graphics
-* [[Cosmos Graphics Subsystem]]
+* [[Cosmos Graphic Subsystem]]
 
 #### System
 * [[Features]]
