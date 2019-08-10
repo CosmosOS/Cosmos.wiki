@@ -24,6 +24,7 @@ The New Open Cosmos Alliance is an alliance between major Cosmos operating syste
 * GLo - [http://glo.codeplex.com](http://glo.codeplex.com)
 * Medli - [http://github.com/Arawn-Davies/Medli](http://github.com/CaveSponge/Medli)
 * CAOS - [https://github.com/CasteSoftworks/CAOS](https://github.com/CasteSoftworks/CAOS)
+* JackalOS - [https://github.com/marwaha-raghav/JackalOS](https://github.com/marwaha-raghav/JackalOS)
 
 ### Demos
 
