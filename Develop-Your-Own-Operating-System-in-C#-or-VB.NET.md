@@ -29,12 +29,12 @@ so overwhelming like the dev kit. This article focuses on the user kit.
 Create a new project as you would any C# project, but select Cosmos as the
 project type.
 
-![](http://i.imgur.com/mb5ZOEk.png)
+![](https://i.imgur.com/J6fdJmA.png)
 
 A starter project will be created. It looks very much like a standard C#
 console application.
 
-![](http://i.imgur.com/zUJoj5Y.png)
+![](https://i.imgur.com/UZwQucA.png)
 
 Kernel.cs contains the boot and execution code. Instead of seeing a Windows
 console window, you will see the following:
@@ -47,6 +47,9 @@ hardware. But by default Cosmos uses VMWare Player because it is both free,
 and reliable. Cosmos can even debug in Visual Studio, even when running on
 another machine.
 Note: VMWare Player must be installed separately and can be downloaded [here](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0)
+
+To change how your operating system is booted, go under the project properties and select from the list how you want to boot.
+![](https://i.imgur.com/NEirlxL.png)
 
 ###  Integrated Debugging
 
