@@ -1,1 +1,0 @@
-Translate node.js to binaries save file as js.0 open with binaries. 
