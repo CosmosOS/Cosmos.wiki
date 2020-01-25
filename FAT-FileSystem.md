@@ -29,21 +29,21 @@ Now you're able to do the following:
 
 ### Read from a file
 ```C#
-public string[] ReadLines(string FileAdr) //Returns the lines of text in string[].
+public string[] ReadLines(string FileAdr) // Returns the lines of text in string[].
 {
      string[] FileRead;
      FileRead = File.ReadAllLines(FileAdr);
      return FileRead;
 }
 
-public string ReadText(string FileAddr) //Returns the file in a single string.
+public string ReadText(string FileAddr) // Returns the file in a single string.
 {
     string f_contents = "";
     f_contents = File.ReadAllText(FileAddr);
     return f_contents;
 }
 
-public byte[] ReadByte(string FileAdr) //Returns the read file in bytes.
+public byte[] ReadByte(string FileAdr) // Returns the read file in bytes.
 {
      byte[] FileRead;
      FileRead = File.ReadAllBytes(FileAdr);
@@ -52,19 +52,25 @@ public byte[] ReadByte(string FileAdr) //Returns the read file in bytes.
 ```
 ### Getting all files and folders from address
 ```C#
-public string[] GetFsFadr(string Adr) // Get Files From Address
+public string[] GetDirectories(string Adr) // Adr means path
 {
-    string[] Files = new string[256];
-    if (Directory.GetFiles(Adr).Length > 0)
-        Files = Directory.GetFiles(Adr);
-    else
-        Files[0] = "No files found.";
+    string[] Files = new string[Directory.GetFiles(Adr).Length];
+        if (Files.Length > 0)
+            Files = Directory.Files(Adr);
+        else
+            Files[0] = "No files found.";
+
     return Files;
- }
-public string[] GetDirFadr(string Adr) // Get Directories From Address
+}
+public string[] GetDirectories(string Adr)
 {
-    var Dirs = Directory.GetDirectories(Adr);
-    return Dirs;
+    string[] Directories = new string[Directory.GetDirectories(Adr).Length];
+        if (Directories.Length > 0)
+            Directories = Directory.GetDirectories(Adr);
+        else
+            Directories[0] = "No files found.";
+
+    return Directories;
 }
 ```
 
