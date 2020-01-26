@@ -52,23 +52,25 @@ public byte[] ReadByte(string FileAdr) // Returns the read file in bytes.
 ```
 ### Getting all files and folders from address
 ```C#
-public string[] GetDirectories(string Adr) // Adr means path
+// All of this could also be replaced with `return Directory.GetFiles(Adr);`
+public string[] GetDirectories(string Adr) // Adr means path.
 {
     string[] Files = new string[Directory.GetFiles(Adr).Length];
-        if (Files.Length > 0)
-            Files = Directory.Files(Adr);
-        else
-            Files[0] = "No files found.";
+    if (Files.Length > 0)
+        Files = Directory.Files(Adr);
+    else
+        Files[0] = "No files found.";
 
     return Files;
 }
+
 public string[] GetDirectories(string Adr)
 {
     string[] Directories = new string[Directory.GetDirectories(Adr).Length];
-        if (Directories.Length > 0)
-            Directories = Directory.GetDirectories(Adr);
-        else
-            Directories[0] = "No files found.";
+    if (Directories.Length > 0)
+        Directories = Directory.GetDirectories(Adr);
+    else
+        Directories[0] = "No directories found.";
 
     return Directories;
 }
