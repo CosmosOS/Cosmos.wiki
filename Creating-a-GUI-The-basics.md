@@ -1,6 +1,7 @@
 # DO NOT USE THIS CODE IT'S OLD AND OUT OF DATE, IT WILL BE UPDATED SOON
 # hasn't been updated :/ - gtamasteryt
 # please update it :( - AnErrupTion
+# PLEASE UPDATE THE CODE :( -RFN174
 
 # Creating a GUI - The basics
 Creating a GUI in Cosmos is hard. The code itself is easy to understand, but most of the tutorials out there are quite outdated and no longer work. Once you have a screen object the rest is quite simple but most COSMOSers get stuck at the first hurdle.
