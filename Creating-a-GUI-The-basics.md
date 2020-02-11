@@ -1,3 +1,4 @@
+# [look at this Cosmos Graphic Subsystem](https://github.com/CosmosOS/Cosmos/wiki/Cosmos-Graphic-Subsystem)
 # DO NOT USE THIS CODE IT'S OLD AND OUT OF DATE, IT WILL BE UPDATED SOON
 # hasn't been updated :/ - gtamasteryt
 # please update it :( - AnErrupTion
