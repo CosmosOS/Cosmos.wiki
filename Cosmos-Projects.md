@@ -10,8 +10,9 @@ The New Open Cosmos Alliance is an alliance between major Cosmos operating syste
 ### Operating Systems
 
 * Aura (the Franco-English Operating System) - [github.com/aura-systems/Aura-Operating-System](https://github.com/aura-systems/Aura-Operating-System)
+* Sartox OS - [https://github.com/AnErrupTion/Sartox-OS](https://github.com/AnErrupTion/Sartox-OS)
 * Kozit - [https://github.com/kozit/kozit](https://github.com/kozit/kozit)
-* BasicOS (Is A Good OS Base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
+* BasicOS (it's a good base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
 * PashOS - [https://github.com/Myvar/PashOS](https://github.com/Myvar/PashOS)
 * Memphis (formerly SharpOS) - [https://github.com/MichaelTheShifter/memphis](https://github.com/MichaelTheShifter/memphis)
 * Quicksilver - [https://github.com/jpal12/quicksilver-os](https://github.com/jpal12/quicksilver-os)
