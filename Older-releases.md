@@ -6,7 +6,7 @@ This page is aimed to help answer your questions about older releases, our stanc
 
 **Why doesn't it work in VS [insert version number]?**
 
-Latest versions only support VS2015. Older versions of Cosmos worked with VS2010 (including Express). Support skipped VS2012 and jumped to VS2013 (not including Express) and then to VS2015 (including Community Edition), after that, VS2017. 
+Simply because they break changes. If we keep using old VS versions, we wouldn't be able to add new features. Currently, only VS 2019 is supported. 
 
 **Why do you not support milestone releases anymore?**
 
