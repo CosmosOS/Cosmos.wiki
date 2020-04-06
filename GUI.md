@@ -6,6 +6,6 @@ Note 2: There is CGS, but you can't do much with it right now. We will use a pro
 1. Babysteps<br>
 **_1.1_** [Creating a GUI - The basics](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-The-basics)<br>
 2. Creating a simple GUI<br>
-_**1.2**_ [Adding a mouse (NEEDS TO BE REVAMPED)](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-Adding-the-mouse)<br>
+_**1.2**_ [Adding a mouse](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-Adding-the-mouse)<br>
 
 _We aren't making you a whole operating system! You can continue! These are only the basics!_
