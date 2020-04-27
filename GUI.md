@@ -12,7 +12,7 @@ _**1.2**_ [Adding a Mouse](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GU
 
 Debugging might slow down your GUI a lot. Just disable it and you’ll be fine.<br>
 
-**Display Driver**<br>
+**VGA Driver**<br>
 
 You can use CGS, but it’s pretty limited at this current time. In these examples, we will use a proper VGA driver instead of CGS. <br>
 
