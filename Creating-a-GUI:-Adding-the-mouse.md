@@ -1,5 +1,5 @@
 Creating a mouse is quite difficult because Cosmos has removed the pre-built mouse device. We have to make our own mouse device, which is hard for newcomers.
-But, to facilitate our work, we'll download a [pre-built Mouse device](https://mega.nz/file/puoTlCaC#p1BPMlQKMhEQDlw5h-3PBDT47cZI2lsbGOv2OmWCO7I). You'll then have to place it in your project, change the namespace, and use it. Let's do that now!
+But, to facilitate our work, we'll download a [pre-built mouse device](https://mega.nz/file/puoTlCaC#p1BPMlQKMhEQDlw5h-3PBDT47cZI2lsbGOv2OmWCO7I). You'll then have to place it in your project, change the namespace, and use it. Let's do that now!
 
 Drawing a mouse is now very simple. Add a reference to the Mouse device, then in our previous `InitGUI()` function, place this code:
 
