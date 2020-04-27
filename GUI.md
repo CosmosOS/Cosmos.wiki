@@ -1,4 +1,4 @@
-**Graphical User Interface Parent Page.**<br>
+**Creating a GUI in Cosmos**<br>
 
 Note: Debugging might slow down your GUI a lot. Just disable it and you will be fine. ;)<br>
 Note 2: You can use CGS, but it’s pretty limited right now. In these examples, we will use a proper VGA driver instead of CGS.
