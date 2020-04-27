@@ -18,4 +18,4 @@ You can use CGS, but it’s pretty limited at this current time. In these exampl
 
 **Please Note**<br>
 
-_These examples won’t show you how to make a full-fledged operating system. Their purpose is to help you get started with making a GUI. Remember, these are only the basics!_<br>
+These examples won’t show you how to make a full-fledged operating system. Their purpose is to help you get started with making a GUI. Remember, these are only the basics!<br>
