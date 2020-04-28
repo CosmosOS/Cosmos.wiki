@@ -8,7 +8,7 @@ These examples will help you get started with creating a GUI in Cosmos.<br>
 _**1.2**_ [Adding a Mouse](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-Adding-the-mouse)<br>
 
 **Improve GUI Speed**<br>
-Debugging might slow down your GUI a lot. Just disable it and you’ll be fine.<br>
+The debugging might slow down your GUI a lot. Just disable it and you’ll be fine.<br>
 
 **VGA Driver**<br>
 You can use CGS, but it’s pretty limited at this current time. In these examples, we will use a proper VGA driver instead of CGS. <br>
