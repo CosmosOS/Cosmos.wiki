@@ -1,3 +1,5 @@
+_(Completely backed by research that was done during the making of the System Shell)_
+
 Calculating the screen size is quite difficult, for there are no `Height` and `Width` properties on the canvas. We'll have to go through the mode instead.
 
 ```c#
@@ -19,6 +21,11 @@ namespace Cosmos.System
             {
                 return Canvas.Mode.Columns;
             }
+        }
+        public CGS.Canvas Canvas
+        {
+            get;
+            set;
         }
     }
 }
