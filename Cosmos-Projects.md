@@ -10,6 +10,7 @@ The New Open Cosmos Alliance is an alliance between major Cosmos operating syste
 ### Operating Systems
 
 * Aura (the Franco-English Operating System) - [github.com/aura-systems/Aura-Operating-System](https://github.com/aura-systems/Aura-Operating-System)
+* Singularity - [http://nebula.play.ai:85/Singularity/Public](http://nebula.play.ai:85/Singularity/Public)
 * Sartox OS - [https://github.com/AnErrupTion/Sartox-OS](https://github.com/AnErrupTion/Sartox-OS)
 * Kozit - [https://github.com/kozit/kozit](https://github.com/kozit/kozit)
 * BasicOS (it's a good base) - [https://github.com/vogon101/BasicOS](https://github.com/vogon101/BasicOS)
