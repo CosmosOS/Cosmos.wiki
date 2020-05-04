@@ -3,7 +3,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 
 ### New Open Cosmos Alliance
 
-* New Open Cosmos Alliance - [cosmosalliance.tk](http://cosmosalliance.tk)
+* New Open Cosmos Alliance - [github.com/Open-Cosmos-Alliance](https://github.com/Open-Cosmos-Alliance)
 
 The New Open Cosmos Alliance is an alliance between major Cosmos operating systems to make common ground and co-operate.
 
