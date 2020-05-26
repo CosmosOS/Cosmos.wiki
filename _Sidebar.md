@@ -10,6 +10,7 @@
 * [[Booting Your OS from a USB Drive]]
 * [[Booting Your OS using Ethernet]]
 * [[Fix Stuck on Creating ATA IOGroup]]
+* [[Deploy (install) Cosmos on physical hardware]]
 
 #### Community & Help
 * [[Contributing]]
