@@ -9,16 +9,16 @@ With the upcoming merge of the CGSE branch we will get some long awaited feature
 Lets start with the obvious: Canvas on Real hardware!
 
 The standard way of adding :
-```    
+``` C#   
 public class Kernel : Sys.Kernel
 {
-
-
         private Canvas canvas;
         protected override void BeforeRun()
         {
             canvas = FullScreenCanvas.GetFullScreenCanvas(new mode(320,200,ColorDepth.ColorDepth8));   
             canvas.Clear(Color.Blue);
+        }
+}
 ```
 
 of course still works and now supports the VGA Driver, but there is another way we can use to check that it really works:
@@ -30,14 +30,16 @@ Now you might have noticed that I use the mode 320x200x8, reason for this is tha
 Now I am going to combine the features 2 and 3 above as they tie together here.
 in our : `protected override void Run()` we can now do the following.
 
-`                if (Console.ReadKey(true).Key == ConsoleKey.H)
-                {
-                  canvas.Disable();
-            PCScreenFont screenFont = new PCScreenFont();
-            VGAScreen.SetFont(screenFont.CreateVGAFont(), screenFont.CharHeight);
-                                  }`
-well hello , we successfully exited canvas and are back in text mode, but wait what is that? the run is not working as expected *gasp*, ok lets fix this!
+``` C#
+if (Console.ReadKey(true).Key == ConsoleKey.H)
+{
+        canvas.Disable();
+        PCScreenFont screenFont = new PCScreenFont();
+        VGAScreen.SetFont(screenFont.CreateVGAFont(), screenFont.CharHeight);
+}
+```
+Well hello , we successfully exited canvas and are back in text mode, but wait what is that? the run is not working as expected *gasp*, ok lets fix this!
 
-before our `protected static void BeforeRun()` we will add an bool like this `protected static bool enabled;`
+Before our `protected static void BeforeRun()` we will add an bool like this `protected static bool enabled;`
 now we can fix this by setting `enabled = true` in our Run() after we initialized the canvas. all we have to do now is use `if(enabled) { }` around the ConsoleReadKey to disable the canvas, then we set the bool to false BEFORE we disable the canvas, now our console will work as expected again.
 
