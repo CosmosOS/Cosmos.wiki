@@ -8,15 +8,17 @@ With the upcomming merge of the CGSE branch to Master the DevKit there are commi
 
 Lets start with the obvious: Canvas on Real hardware!
 the standard way of adding :
-`    public class Kernel : Sys.Kernel
-    {
+```    
+public class Kernel : Sys.Kernel
+{
 
 
         private Canvas canvas;
         protected override void BeforeRun()
         {
             canvas = FullScreenCanvas.GetFullScreenCanvas(new mode(320,200,ColorDepth.ColorDepth8));   
-            canvas.Clear(Color.Blue);`
+            canvas.Clear(Color.Blue);
+```
 
 of course still works and now supports the VGA Driver, but there is another way we can use to check that it really works:
 
