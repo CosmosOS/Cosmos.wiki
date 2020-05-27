@@ -15,7 +15,7 @@ public class Kernel : Sys.Kernel
         private Canvas canvas;
         protected override void BeforeRun()
         {
-            canvas = FullScreenCanvas.GetFullScreenCanvas(new mode(320,200,ColorDepth.ColorDepth8));   
+            canvas = FullScreenCanvas.GetFullScreenCanvas(new Mode(320,200,ColorDepth.ColorDepth8));   
             canvas.Clear(Color.Blue);
         }
 }
