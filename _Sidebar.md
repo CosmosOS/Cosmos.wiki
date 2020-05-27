@@ -18,6 +18,7 @@
 
 #### Graphics
 * [[Cosmos Graphic Subsystem]]
+* [[Somewhat indepth Canvas Changes explained]]
 
 #### System
 * [[Features]]
