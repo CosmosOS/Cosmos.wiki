@@ -29,7 +29,8 @@ Now you might have noticed that I use the mode 320x200x8, reason for this is tha
 
 Now I am going to combine the features 2 and 3 above as they tie together here.
 in our : `protected override void Run()` we can now do the following.
-
+### Warning: 
+keep in mind that changing the screenFont.CharHeight WILL break the display as VGAFonts do not scale, this is meant for future implementations of font loading abilities.
 ``` C#
 if (Console.ReadKey(true).Key == ConsoleKey.H)
 {
