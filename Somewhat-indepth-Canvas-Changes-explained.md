@@ -47,3 +47,7 @@ now we can fix this by setting `enabled = true` in our Run() after we initialize
 # Custom Fonts:
 The Text mode now Supports loading of PSF Font files, a tool to convert those to the string required has been added to the:
 [Resources](https://github.com/CosmosOS/Cosmos/wiki/Resources)
+
+Another useful tool to Edit/Create psf files has been updated by Quajak to Python 3 and is available here:
+[afe](https://github.com/quajak/afe)
+if you already have python installed and get an error about `wx` please run `pip install wxPython`
