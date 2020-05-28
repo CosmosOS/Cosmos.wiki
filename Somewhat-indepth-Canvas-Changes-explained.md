@@ -45,5 +45,5 @@ Before our `protected static void BeforeRun()` we will add an bool like this `pr
 now we can fix this by setting `enabled = true` in our Run() after we initialized the canvas. all we have to do now is use `if(enabled) { }` around the ConsoleReadKey to disable the canvas, then we set the bool to false BEFORE we disable the canvas, now our console will work as expected again.
 
 # Custom Fonts:
-The Text mode now Supports loading of PSF files, a tool to convert those to the string required has been added to the:
+The Text mode now Supports loading of PSF Font files, a tool to convert those to the string required has been added to the:
 [Resources](https://github.com/CosmosOS/Cosmos/wiki/Resources)
