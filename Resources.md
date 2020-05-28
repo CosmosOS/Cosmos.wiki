@@ -9,6 +9,7 @@ Free or open source tools we've found useful.
 
 * [HxD Hex and Disk Editor](http://mh-nexus.de/en/hxd/)
 * [Wireshark Network Monitor](https://www.wireshark.org/)
+* [PSF to Base64 Converter](https://gofile.io/d/zauDTt)
 
 ## Related Projects and Resources
 These projects may be those of Cosmos users and may or may not be officially related with Cosmos.
