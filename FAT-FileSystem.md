@@ -185,6 +185,9 @@ catch(Exception e)
     Console.WriteLine(e.ToString());
 }
 ```
+![Read File](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Read%20File.PNG)
+
+
 
 You must have noticed the try-catch block have been added here, you can find out more about the exception types each function might throw in the api docs.
 Also, you can see I used stream to read from the file.
