@@ -150,7 +150,7 @@ foreach (var directoryEntry in directory_list)
 
 ![Files List](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Files%20List.PNG)
 
-## Read files.
+## Read all the files in a directory.
 
 This one is more tricky,
 We need to get a directoryEntryList, find files in the list and print the content to the screen.
@@ -192,10 +192,86 @@ catch(Exception e)
 ```
 ![Read File](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Read%20File.PNG)
 
+## Read specific file.
 
-You must have noticed the try-catch block have been added here, you can find out more about the exception types each function might throw in the api docs.  
-Also, you can see I used stream to read from the file.  
-More info about streams would be written soon.
+Now we will read specific file from a path.  
+As usual, we do it in a try catch block.
+
+```C#
+try
+{
+    var hello_file = fs.GetFile(@"0:\hello_from_elia.txt");
+    var hello_file_stream = hello_file.GetFileStream();
+
+    if (hello_file_stream.CanRead)
+    {
+        byte[] text_to_read = new byte[24];
+        hello_file_stream.Read(text_to_read, 0, 24);
+        Console.WriteLine(Encoding.Default.GetString(text_to_read));
+    }
+}
+catch (Exception e)
+{
+    Console.WriteLine(e.ToString());
+}
+```
+
+We use the GetFile() method, which returns a file from a path.  
+Next we open a stream to the file and check if we can read it.  
+The last thing we do is reading from the stream, we use Read() method, which write the stream to a byte array.
+
+![Read Specific File](https://raw.githubusercontent.com/EliaSulimanov/Cosmos/4f0ad210fe0651d608b540e07e019d8c6ca1810f/Docs/articles/System/images/File%20System%20Read%20Specified%20File.PNG)
+
+Notice that there is no much difference between this and [read all the files in a directory](https://github.com/CosmosOS/Cosmos/wiki/FAT-FileSystem#read-all-the-files-in-a-directory).  
+Actually the difference is by using GetFile() instead of GetDirectoryListing(), as the first returns single DirectoryEntry, and the second returns DirectoryEntryList.
+
+## Write to a file.
+
+Now we will write to an existing file.  
+Writing to a file is almost the same as reading from a file.  
+Always remember, we should use try catch block.  
+
+```C#
+try
+{
+    var hello_file = fs.GetFile(@"0:\hello_from_elia.txt");
+    var hello_file_stream = hello_file.GetFileStream();
+
+    if (hello_file_stream.CanWrite)
+    {
+        byte[] text_to_write = Encoding.ASCII.GetBytes("Learning how to use VFS!");
+        hello_file_stream.Write(text_to_write, 0, text_to_write.Length);
+    }
+}
+catch (Exception e)
+{
+    Console.WriteLine(e.ToString());
+}
+```
+
+Again we use the GetFile() method, which returns a file from a path.  
+Next we open a stream to the file and check if we can write to it.  
+The last thing we do is writing to the stream, we use Write() method, which write a byte array to the stream.  
+
+## Create new file.
+Reading and writing is working on existing files, but it's much more useful to write to our own files.
+let's jump right into it:
+
+```C#
+try
+{
+    fs.CreateFile(@"0:\hello_from_elia.txt");
+}
+catch (Exception e)
+{
+    Console.WriteLine(e.ToString());
+}
+```
+
+This would create new, empty file (its size is 0 bytes), we can write to it by using [this method](https://github.com/CosmosOS/Cosmos/wiki/FAT-FileSystem/_edit#write-to-a-file).  
+Now we can [check our files list](https://github.com/CosmosOS/Cosmos/wiki/FAT-FileSystem#get-files-list) and see our new file in it:  
+
+![Create File](https://github.com/EliaSulimanov/Cosmos/blob/4f0ad210fe0651d608b540e07e019d8c6ca1810f/Docs/articles/System/images/File%20System%20Create%20File.PNG)
 
 
 ## Warnings!
