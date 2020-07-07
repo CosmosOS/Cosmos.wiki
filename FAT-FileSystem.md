@@ -87,10 +87,15 @@ You can use most System.IO methods (File.WriteAllText(), Directory.CreateDirecto
 First, we should create and initialize an instance of the VFS, this will initialize the partition and files-system lists, as well as register the new VFS.
 This is essential for using the VFS.
 
+We start with creating global CosmosVFS, this line should appear outside of any function, and before the BeforeRun() function.  
+
+```C#
+CosmosVFS fs = new Sys.FileSystem.CosmosVFS();
+```
+
 To initiate the VFS, add this to your kernel's BeforeRun():
 
 ```C#
-var fs = new Sys.FileSystem.CosmosVFS();
 fs.Initialize();
 ```
 
@@ -161,22 +166,22 @@ Now we can go through our list, and and print the txt file content.
 ```C#
 try
 {
-foreach (var directoryEntry in directory_list)
-{
-    var file_stream = directoryEntry.GetFileStream();
-    var entry_type = directoryEntry.mEntryType;
-    if(entry_type == Sys.FileSystem.Listing.DirectoryEntryTypeEnum.File)
+    foreach (var directoryEntry in directory_list)
     {
-        byte[] content = new byte[file_stream.Length];
-        file_stream.Read(content, 0, (int)file_stream.Length);
-        Console.WriteLine("File name: " + directoryEntry.mName);
-        Console.WriteLine("File size: " + directoryEntry.mSize);
-        Console.WriteLine("Content: ");
-        foreach (char ch in content)
+        var file_stream = directoryEntry.GetFileStream();
+        var entry_type = directoryEntry.mEntryType;
+        if(entry_type == Sys.FileSystem.Listing.DirectoryEntryTypeEnum.File)
         {
-            Console.Write(ch.ToString());
-        }
-        Console.WriteLine();
+            byte[] content = new byte[file_stream.Length];
+            file_stream.Read(content, 0, (int)file_stream.Length);
+            Console.WriteLine("File name: " + directoryEntry.mName);
+            Console.WriteLine("File size: " + directoryEntry.mSize);
+            Console.WriteLine("Content: ");
+            foreach (char ch in content)
+            {
+                Console.Write(ch.ToString());
+            }
+            Console.WriteLine();
         }
     }
 }
@@ -188,10 +193,9 @@ catch(Exception e)
 ![Read File](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Read%20File.PNG)
 
 
-
-You must have noticed the try-catch block have been added here, you can find out more about the exception types each function might throw in the api docs.
-Also, you can see I used stream to read from the file.
-More about streams would be soon.
+You must have noticed the try-catch block have been added here, you can find out more about the exception types each function might throw in the api docs.  
+Also, you can see I used stream to read from the file.  
+More info about streams would be written soon.
 
 
 ## Warnings!
