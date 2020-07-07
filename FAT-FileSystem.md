@@ -9,76 +9,9 @@ FAT types are:
 * ExFAT (Not supported by Cosmos)
 
 
-FAT is under construction, and there are definitely issues right now, but here's how to set it up:
-
-Cosmos is currently working on FAT. Almost done.
-## Using FAT
-
-### Initiating the FAT driver
-
-First you want to initiate the FAT driver so that Cosmos can get an idea of the filesystems on the PC. This will also make it so that most things in System.IO will work.
-
-To initiate the driver, add this to your kernel's BeforeRun():
-
-```C#
-var fs = new Sys.FileSystem.CosmosVFS();
-Sys.FileSystem.VFS.VFSManager.RegisterVFS(fs);
-```
-
-Now you're able to do the following:
-
-### Read from a file
-```C#
-public string[] ReadLines(string FileAdr) // Returns the lines of text in string[].
-{
-     string[] FileRead;
-     FileRead = File.ReadAllLines(FileAdr);
-     return FileRead;
-}
-
-public string ReadText(string FileAddr) // Returns the file in a single string.
-{
-    string f_contents = "";
-    f_contents = File.ReadAllText(FileAddr);
-    return f_contents;
-}
-
-public byte[] ReadByte(string FileAdr) // Returns the read file in bytes.
-{
-     byte[] FileRead;
-     FileRead = File.ReadAllBytes(FileAdr);
-     return FileRead;
-}
-```
-### Getting all files and folders from address
-```C#
-// All of this could also be replaced with `return Directory.GetFiles(Adr);`
-public string[] GetDirectories(string Adr) // Adr means path.
-{
-    string[] Files = new string[Directory.GetFiles(Adr).Length];
-    if (Files.Length > 0)
-        Files = Directory.Files(Adr);
-    else
-        Files[0] = "No files found.";
-
-    return Files;
-}
-
-public string[] GetDirectories(string Adr)
-{
-    string[] Directories = new string[Directory.GetDirectories(Adr).Length];
-    if (Directories.Length > 0)
-        Directories = Directory.GetDirectories(Adr);
-    else
-        Directories[0] = "No directories found.";
-
-    return Directories;
-}
-```
-
-### Other System.IO methods
-
-You can use most System.IO methods (File.WriteAllText(), Directory.CreateDirectory(), etc), and it should be straightforward to set up. The above methods prove that it's just as simple in Cosmos to access the filesystem as in normal .NET, besides the fact that you have to initiate the FAT driver first in Cosmos.
+FAT is under construction, and there are definitely issues right now.  
+Cosmos is currently working on FAT.  
+We will use Virtual File System (VFS) to manage the file system.
 
 ## Using Virtual File System (VFS)
 
