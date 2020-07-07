@@ -106,7 +106,7 @@ This message is printed by the initialize method and it provides info about the 
 
 After our VFS has been initialized, we can use more interesting functions, lets go over some of them:
 
-## Get available free space.
+## Get available free space
 
 We use this function to get the size of the available free space in our file system, in bytes.
 
@@ -120,7 +120,7 @@ Console.WriteLine("Available Free Space: " + available_space);
 You have probably noticed the "0:/" argument passed to this function, this is the id of the drive that we want to get available free space of.
 Cosmos using DOS drive naming system and this is why we use "0".
 
-## Get file system type.
+## Get file system type
 
 This will let us know what is the file system type that we are using.
 
@@ -131,7 +131,7 @@ string fs_type = fs.GetFileSystemType("0:/");
 Console.WriteLine("File System Type: " + fs_type);
 ```
 
-## Get files list.
+## Get files list
 
 We start by getting the directory entrys list, using:
 
@@ -150,7 +150,7 @@ foreach (var directoryEntry in directory_list)
 
 ![Files List](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Files%20List.PNG)
 
-## Read all the files in a directory.
+## Read all the files in a directory
 
 This one is more tricky,
 We need to get a directoryEntryList, find files in the list and print the content to the screen.
@@ -192,7 +192,7 @@ catch(Exception e)
 ```
 ![Read File](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Read%20File.PNG)
 
-## Read specific file.
+## Read specific file
 
 Now we will read specific file from a path.  
 As usual, we do it in a try catch block.
@@ -225,7 +225,7 @@ The last thing we do is reading from the stream, we use Read() method, which wri
 Notice that there is no much difference between this and [read all the files in a directory](https://github.com/CosmosOS/Cosmos/wiki/FAT-FileSystem#read-all-the-files-in-a-directory).  
 Actually the difference is by using GetFile() instead of GetDirectoryListing(), as the first returns single DirectoryEntry, and the second returns DirectoryEntryList.
 
-## Write to a file.
+## Write to a file
 
 Now we will write to an existing file.  
 Writing to a file is almost the same as reading from a file.  
@@ -253,7 +253,7 @@ Again we use the GetFile() method, which returns a file from a path.
 Next we open a stream to the file and check if we can write to it.  
 The last thing we do is writing to the stream, we use Write() method, which write a byte array to the stream.  
 
-## Create new file.
+## Create new file
 Reading and writing is working on existing files, but it's much more useful to write to our own files.
 let's jump right into it:
 
