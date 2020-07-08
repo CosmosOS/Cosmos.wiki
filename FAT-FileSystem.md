@@ -26,17 +26,16 @@ We start with creating global CosmosVFS, this line should appear outside of any 
 CosmosVFS fs = new Sys.FileSystem.CosmosVFS();
 ```
 
-To initiate the VFS, add this to your kernel's BeforeRun():
+Next, we register our VFS at the VFS manager, this will initiate the VFS and make it usable, add this to your kernel's BeforeRun():
 
 ```C#
-fs.Initialize();
 Sys.FileSystem.VFS.VFSManager.RegisterVFS(fs);
 ```
 
 After the initialization process is done, a message like this would apper on your screen:
 ![Initialize](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Initialize.PNG)
 
-This message is printed by the initialize method and it provides info about the file system.
+This message is printed by the register method and it provides info about the file system.
 
 After our VFS has been initialized, we can use more interesting functions, lets go over some of them:
 
