@@ -138,8 +138,8 @@ try
 
     if (hello_file_stream.CanRead)
     {
-        byte[] text_to_read = new byte[24];
-        hello_file_stream.Read(text_to_read, 0, 24);
+        byte[] text_to_read = new byte[hello_file_stream.Length];
+        hello_file_stream.Read(text_to_read, 0, (int)hello_file_stream.Length);
         Console.WriteLine(Encoding.Default.GetString(text_to_read));
     }
 }
