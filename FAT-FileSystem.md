@@ -30,6 +30,7 @@ To initiate the VFS, add this to your kernel's BeforeRun():
 
 ```C#
 fs.Initialize();
+Sys.FileSystem.VFS.VFSManager.RegisterVFS(fs);
 ```
 
 After the initialization process is done, a message like this would apper on your screen:
