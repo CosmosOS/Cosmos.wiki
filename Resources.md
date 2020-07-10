@@ -9,7 +9,7 @@ Free or open source tools we've found useful.
 
 * [HxD Hex and Disk Editor](http://mh-nexus.de/en/hxd/)
 * [Wireshark Network Monitor](https://www.wireshark.org/)
-* [PSF to Base64 Converter](https://gofile.io/d/zauDTt)
+* [PSF to Base64 Converter](https://base64.guru/converter/encode/file) - Upload your PSF font file and include the Base64 string in your kernel
 * [AOMEI PXE Boot Tool Free](https://www.aomei.de/pxe/pxe-boot-software.html)
 
 ## Related Projects and Resources
