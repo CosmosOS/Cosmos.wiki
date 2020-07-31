@@ -9,7 +9,7 @@ First, we need a VGA Driver. This is the core of every GUI. Here, we will use VM
 ```c#
 public static void InitGUI()
 {
-   Cosmos.HAL.Drivers.PCI.Video.VMWareSVGAII driver = new Cosmos.HAL.Drivers.PCI.Video.VMwareSVGAII();
+   Cosmos.HAL.Drivers.PCI.Video.VMWareSVGAII driver = new Cosmos.HAL.Drivers.PCI.Video.VMWareSVGAII();
 }
 ```
 
