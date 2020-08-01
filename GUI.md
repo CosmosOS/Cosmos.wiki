@@ -5,7 +5,7 @@ These examples will help you get started with creating a GUI in Cosmos.<br>
 1. Baby Steps<br>
 **_1.1_** [Creating a Simple GUI - The Basics](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-The-basics)<br>
 2. Creating a Simple GUI<br>
-_**1.2**_ [Adding a Mouse](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-Adding-the-mouse)<br>
+_**1.2**_ [Adding a Mouse](https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI:-Adding-the-mouse)<br>
 
 **Improve GUI Speed**<br>
 The debugging might slow down your GUI a lot. Just disable it and you’ll be fine.<br>
