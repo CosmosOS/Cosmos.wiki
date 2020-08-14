@@ -45,7 +45,7 @@ for(uint w = 0; w < 320; w++)
 
     }
 }
-```ss
+```
 
 and there we go, we just made a rectangle at the bottom of the screen.
 
