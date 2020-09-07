@@ -8,13 +8,11 @@ To configure the TestRunner, open `Cosmos.TestRunner.Core.DefaultEngineConfigura
 To set the period before the TestRunner registers an error, change the line: `engine.AllowedSecondsInKernel = 1800;` This means that, in this case, if the Kernel runs for more that 30 minutes then it will register a failure.
 
 ### Adding a Kernel
-To add a kernel to the TestRunner, open the `TestKernelSets` file and add this line in `GetStableKernelTypes()`:
+To add a kernel to the TestRunner, open the `TestKernelSets` file and add a line to `GetStableKernelTypes()` like this line:
 
-`yield return typeof(TestKernel).Assembly.Location;`
+`yield return typeof(Cosmos.Kernel.Tests.Fat.Kernel);`
 
-like this line:
-
-`yield return typeof(Cosmos.Kernel.Tests.Fat.Kernel).Assembly.Location;`
+Note: This can be used to test your own kernel for debug purposes. Simply add a reference to your kernel csproj to Cosmos.TestRunner.Full and add it to TestKernelSets. 
 
 ### Running
 
