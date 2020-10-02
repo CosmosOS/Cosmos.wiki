@@ -60,7 +60,7 @@ Ok. Now we can set pixels, clear the screen, and draw all the pixels! The last t
         drawScreen();
     }
 
-Now we're done! Let me know if there are any issues or need help. I'll put the full code right below this. In the next tutorial, I'll show how to add a mouse to the GUI.
+Now we're done! Let me know if there are any issues or need help. I'll put the full code right below this. In the [next tutorial](https://github.com/CosmosOS/Cosmos/wiki/Adding-a-mouse-to-our-Non-Flickering-Canvas-GUI), I'll show how to add a mouse to the GUI.
 
     int screenX = 800;
     int screenY = 640;
