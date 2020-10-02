@@ -2,9 +2,6 @@
 ## Up-to-date documentation!
 The documentation is currently spread across this wiki, the website at [Cosmos](https://www.gocosmos.org/docs/) and a website for the documentation (https://cosmosos.github.io/articles/GettingStarted.html for API documentation https://cosmosos.github.io/api/Cosmos.System.html).
 
-
-_Please, note that Cosmos is a fraction of a modern operating system.  As such, many features of the .NET framework may be currently unsupported. (Editor note: If you are going to make an operating system using COSMOS, go for a better design.)_
-
 ### If you need help, please look at the [[FAQ]] or join the chat on [Gitter](https://gitter.im/CosmosOS/Cosmos) before you create an issue.
 
 #### Getting Started
