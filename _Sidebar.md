@@ -18,6 +18,7 @@
 
 #### Graphics
 * [[Somewhat indepth Canvas Changes explained]]
+* [[Non-flickering Canvas GUI Tutorial]]
 
 #### System
 * [[Features]]
