@@ -34,7 +34,7 @@ After that, we need to draw the screen. So let's make that method. I randomly pi
         {
             for (int x = 0, w = screenX; x < w; x++)
             {
-                if (!(pixelBuffer[(y * screenX) + x] == pixelBufferOld[(y * screenY) + x]))
+                if (!(pixelBuffer[(y * x) + x] == pixelBufferOld[(y * y) + x]))
                 {
                     pen.Color = pixelBuffer[(y * screenX) + x];
                     canvas.DrawPoint(pen, x, y);
