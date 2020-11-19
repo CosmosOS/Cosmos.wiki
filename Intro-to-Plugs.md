@@ -266,3 +266,6 @@ public static class ConsoleImpl {
         Cosmos.Hardware.Global.TextScreen.SetColors(mForeground, mBackground);
     }
 ```
+## Custom plug library
+If you want to include your own custom plugs, you need to create a seperate standard C# library project, in which you write your plugs. To use the plugs from this library, add the following line to cosmos kernel csproj file.
+`<PlugsReference Include="path to compiled PlugLibrary.dll" />`
