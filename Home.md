@@ -24,7 +24,6 @@ The documentation is currently spread across this wiki, the website at [Cosmos](
 
 #### Joining
 * [Live chat on Gitter.im](https://gitter.im/CosmosOS/Cosmos)
-* [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev)
 * [Facebook](http://www.facebook.com/pages/Cosmos-Operating-System/10235842745)
 * [YouTube Channel](https://www.youtube.com/channel/UCsSKtqjfpSR0B3Ov4cBIarQ/)
 * [[Resources]]
