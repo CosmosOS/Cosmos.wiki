@@ -19,6 +19,7 @@
 #### Graphics
 * [[Somewhat indepth Canvas Changes explained]]
 * [[Non-flickering Canvas GUI Tutorial]]
+* [[Mouse]]
 
 #### System
 * [[Features]]
