@@ -65,7 +65,7 @@ Now run the project again.
 
 ![](http://i.imgur.com/YLPmEUf.png)
 
-Note that the execution stopped at "Two"? That is becuase in Visual Studio our
+Note that the execution stopped at "Two"? That is because in Visual Studio our
 project has stopped on a breakpoint. Simply press F5 to continue just as you
 would in a normal application!
 
