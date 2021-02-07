@@ -1,1 +1,1 @@
-what
+The correct way to access the mouse position in Cosmos is through the MouseManager class. To initialise the mouse, set both the `MouseManager.ScreenWidth` and `MouseManager.ScreenHeight` to the correct values. Then the position of the mouse can be determined by getting the values `MouseManager.X` and `MouseManager.Y`.
