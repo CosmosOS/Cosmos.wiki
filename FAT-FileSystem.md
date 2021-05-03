@@ -15,6 +15,13 @@ We will use Virtual File System (VFS) to manage the file system.
 
 ## Using Virtual File System (VFS)
 
+### Including its namespaces
+Remember, prior to when you can use the Cosmos VFS you need to include the following namespaces:
+``` C# 
+using Cosmos.System.FileSystem.VFS;
+using Cosmos.System.FileSystem;
+```
+
 ### Initiating the VFS
 
 First, we should create and initialize an instance of the VFS, this will initialize the partition and files-system lists, as well as register the new VFS.
