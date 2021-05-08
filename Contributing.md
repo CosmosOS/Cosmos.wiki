@@ -1,6 +1,6 @@
 [![Issues](https://img.shields.io/github/issues/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/issues)
 [![License](https://img.shields.io/github/license/CosmosOS/Cosmos.svg)](https://github.com/CosmosOS/Cosmos/blob/master/LICENSE.txt)
-[![Join the chat at https://gitter.im/CosmosOS/Cosmos](https://img.shields.io/discord/833970409337913344)](https://discord.com/invite/kwtBwv6jhD)
+[![Join the chat at (https://discord.com/invite/kwtBwv6jhD](https://img.shields.io/discord/833970409337913344)](https://discord.com/invite/kwtBwv6jhD)
 
 [![Issue Stats](http://issuestats.com/github/CosmosOS/Cosmos/badge/pr?style=flat)](https://github.com/CosmosOS/Cosmos/pulls)
 [![Issue Stats](http://issuestats.com/github/CosmosOS/Cosmos/badge/issue?style=flat)](https://github.com/CosmosOS/Cosmos/issues)
