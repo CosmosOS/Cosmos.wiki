@@ -15,7 +15,7 @@ namespace Cosmos.System
                 return Canvas.Mode.Rows;
             }
         }
-        public int Height
+        public int Width
         {
             get
             {
