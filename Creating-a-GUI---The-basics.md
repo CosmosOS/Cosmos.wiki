@@ -1,1 +1,0 @@
-https://github.com/CosmosOS/Cosmos/wiki/Creating-a-GUI-The-basics
