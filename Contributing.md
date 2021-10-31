@@ -9,7 +9,7 @@
 Want to help contribute to the Cosmos project? Here's what you need to do:
 
 1. [[Install the DevKit|How to install Cosmos]], so you can make code changes to Cosmos core.
-2. Get to know the team. Join the [Yahoo Group](https://tech.groups.yahoo.com/group/Cosmos-Dev) or the [Discord server](https://discord.com/invite/kwtBwv6jhD) and introduce yourself.
+2. Get to know the team. Join the [Discord server](https://discord.com/invite/kwtBwv6jhD) and introduce yourself.
 3. Once the developers give you the go-ahead to begin your changes, fork the repository to your own GitHub account.
 4. Complete your code changes in a *well-documented manner*. Make sure that your code changes follow with the rest of the code in terms of semantics and commenting styles.
 5. ***TEST*** _(and re-test)_ ***YOUR CODE***
@@ -19,9 +19,7 @@ Want to help contribute to the Cosmos project? Here's what you need to do:
 If you run into trouble, try these steps:
 
 1. Google it. Chances are someone already had your problem and found a solution.
-2. Ask on the Gitter chat room and Yahoo Group page. Be patient as it may take a while before you get a response.
-
-Yahoo Group: <https://tech.groups.yahoo.com/group/Cosmos-Dev>
+2. Ask on Discord.
 
 Be sure to introduce yourself by your GitHub username. Be patient when waiting for a response.
 
