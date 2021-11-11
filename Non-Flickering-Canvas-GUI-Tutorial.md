@@ -17,13 +17,14 @@ private static Color[] pixelBufferOld = new Color[(screenX * screenY) + screenX]
 Let's add a canvas variable.
 
 ```C#
-private static Canvas canvas = FullScreenCanvas.GetFullScreenCanvas();
+private static Canvas canvas;
 ```
 
 We need to make an init method as well to initialize the canvas.
 
 ```C#
 public static void init() {
+    canvas = FullScreenCanvas.GetFullScreenCanvas();
     canvas.Mode = new Mode(screenX, screenY, ColorDepth.ColorDepth32);
 }
 ```
