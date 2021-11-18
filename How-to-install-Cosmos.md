@@ -1,4 +1,4 @@
-This page has moved to our website.
+This page has been moved to our website.
 
 [How to Install Cosmos](http://www.gocosmos.org/docs/install/)
 
