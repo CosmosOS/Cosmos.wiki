@@ -28,3 +28,6 @@ with:
 and toggeling between False/True in this line:
 `<DebugEnabled>False</DebugEnabled>` 
 will disable or enable the internal VS Debugger.
+
+Last but not least:
+**If you happen to have VS 2019 and 2022 installed next to each other the extensions will fail to install, in this case go to `%appdata%\Cosmos User Kit\VSIX` and install the extensions manually by double clicking on them.**
