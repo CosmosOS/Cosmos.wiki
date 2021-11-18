@@ -20,8 +20,8 @@ If you want to use Bochs instead of VMWare replace this in the second PropertyGr
  <Profile>VMware</Profile>
 `
 with:
-`<Launch>Bochs</Launch>
+```<Launch>Bochs</Launch>
  <Profile>Bochs</Profile>
-`
+```
 and toggeling between False/True in this line:
 `<DebugEnabled>False</DebugEnabled>` will disable or enable the internal VS Debugger.
