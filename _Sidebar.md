@@ -4,6 +4,7 @@
 
 #### Installation 
 * [[How to install Cosmos]]
+* [[Cosmos on Visual Studio 2022]]
 
 #### Boot & deployment
 * [[Deployment]]
