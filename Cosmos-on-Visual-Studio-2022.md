@@ -10,7 +10,7 @@ Instead of cloning the master branch you should instead clone like this:
 
 then simply run : install-vs2022.bat and install as normal, if you are missing the .NET 5.0 builder will tell you so and provide a link for the download.
 
-Since Microsoft has not yet integrated the possibility for us to custom property pages you will not have the Settings window you are used to.
+Since Microsoft has not yet integrated the possibility for us to implement custom property pages you will not have the Settings window you are used to.
 
 A workaround will be to open your .csproj file in a editor and replace the first `<PropertyGroup>` block with the one in the link provided here: [Gist Link](https://gist.github.com/KM198912/14b49c60c2bdd7261426a9f199c261e5)
 
