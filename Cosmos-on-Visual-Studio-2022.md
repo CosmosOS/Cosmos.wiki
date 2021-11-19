@@ -8,7 +8,7 @@ Instead of cloning the master branch you should instead clone like this:
 
 `git clone https://github.com/CosmosOS/Cosmos.git --branch VS2022`
 
-then simply run : install-vs2022.bat and install as normal, if you are missing the .NET 5.0 builder will tell you so and provide a link for the download.
+then simply run : install-vs2022.bat and install as normal, if you are missing the .NET 5.0 builder will tell you so and provide a link for the download in the error log.
 
 Since Microsoft has not yet integrated the possibility for us to implement custom property pages you will not have the Settings window you are used to.
 
