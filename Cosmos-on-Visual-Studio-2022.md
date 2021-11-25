@@ -12,20 +12,5 @@ then simply run : install-vs2022.bat and install as normal, if you are missing t
 
 Since Microsoft has not yet fukky integrated the possibility for us to implement custom property pages some Options are still restricted. (for example we currently show all emulators, regardless if you have them installed or not)
 
-If you want to use Bochs instead of VMWare replace this in the second PropertyGroup Block :
-
-```
- <Launch>VMware</Launch>
- <Profile>VMware</Profile>
-```
-with:
-```
- <Launch>Bochs</Launch>
- <Profile>Bochs</Profile>
-```
-and toggeling between False/True in this line:
-`<DebugEnabled>False</DebugEnabled>` 
-will disable or enable the internal VS Debugger.
-
 Last but not least:
 **If you happen to have VS 2019 and 2022 installed next to each other the extensions will fail to install, in this case go to `%appdata%\Cosmos User Kit\VSIX` and install the extensions manually by double clicking on them.**
