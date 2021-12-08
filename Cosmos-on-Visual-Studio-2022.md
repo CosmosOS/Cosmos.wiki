@@ -10,7 +10,7 @@ Instead of cloning the master branch you should instead clone like this:
 
 then simply run : install-vs2022.bat and install as normal, if you are missing the .NET 5.0 builder will tell you so and provide a link for the download in the error log.
 
-Since Microsoft has not yet fukky integrated the possibility for us to implement custom property pages some Options are still restricted. (for example we currently show all emulators, regardless if you have them installed or not)
+Since Microsoft has not yet fully integrated the possibility for us to implement custom property pages some Options are still restricted. (for example we currently show all emulators, regardless if you have them installed or not)
 
 Last but not least:
 **If you happen to have VS 2019 and 2022 installed next to each other the extensions will fail to install, in this case go to `%appdata%\Cosmos User Kit\VSIX` and install the extensions manually by double clicking on them.**
