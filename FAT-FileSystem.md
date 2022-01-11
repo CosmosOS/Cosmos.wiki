@@ -216,7 +216,7 @@ Now we can [check our files list](https://github.com/CosmosOS/Cosmos/wiki/FAT-Fi
 
 ## Warnings!
 
- - **The virtual file system won't work unless you change the .vmdk file of your VM to [this](https://github.com/CosmosOS/Cosmos/raw/master/build/VMWare/Workstation/Filesystem.vmdk) if you are on VMware and [this](https://github.com/CosmosOS/Cosmos/raw/master/build/HyperV/Filesystem.vhdx) if you are on Hyper-V (currently nothing has been done for VirtualBox so far, RIP).**
+ - **The virtual file system won't work unless you change the .vmdk file of your VM to [this](https://github.com/CosmosOS/Cosmos/blob/master/Build/VMWare/Workstation/Filesystem.vmdk?raw=true) if you are on VMware and [this](https://github.com/CosmosOS/Cosmos/blob/master/Build/HyperV/Filesystem.vhdx?raw=true) if you are on Hyper-V (currently nothing has been done for VirtualBox so far, RIP).**
  - *Path styles*: Cosmos uses a DOS-like path style, where each filesystem has it's own drive letter. However, in Cosmos, drive letters are numeric and zero-based, i.e, the first filesystem will be 0:\.
  - *No USB support*: Cosmos does not support USB, so you can't just plug in a flash-drive and have it recognized. This is because there are multiple interfaces and different versions of each to interact with USB and it's a bit complicated.
  - **DON'T USE THIS ON REAL HARDWARE. IT COULD DAMAGE ALL YOUR DATA, FILES AND OTHER. BETTER USE VMWARE OR BOCHS, MOST EFFICENT AND SAFEST WAYS TO DEBUG AND ENJOY YOUR OS.**
