@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 ## HELP im getting Error while invoking IL2CPU
-This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2017 recognizes Int16 as found, but the assembler cannot due to a missing Plug
+This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2019 recognizes Int16 as found, but the assembler cannot due to a missing Plug
 
 ## What does Cosmos stand for?
 Officially is it the C# Open Source Managed Operating System, but we just go by Cosmos.
