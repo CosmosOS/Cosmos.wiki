@@ -41,5 +41,3 @@
 * [[Older releases]]
 * [[X#]]
 
-#### French
-* [[Home-FR]]
