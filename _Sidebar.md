@@ -40,4 +40,6 @@
 * [[Quick look under the hood]]
 * [[Older releases]]
 * [[X#]]
-* [[FR]]
+
+#### French
+* [[Home-FR]]
