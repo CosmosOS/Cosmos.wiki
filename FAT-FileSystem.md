@@ -39,7 +39,7 @@ Next, we register our VFS at the VFS manager, this will initiate the VFS and mak
 Sys.FileSystem.VFS.VFSManager.RegisterVFS(fs);
 ```
 
-After the initialization process is done, a message like this would apper on your screen:
+After the initialization process is done, a message like this would appear on your screen:
 ![Initialize](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Initialize.PNG)
 
 This message is printed by the register method and it provides info about the file system.
@@ -51,13 +51,13 @@ After our VFS has been initialized, we can use more interesting functions, lets 
 We use this function to get the size of the available free space in our file system, in bytes.
 
 ```C#
-long available_space = Sys.FileSystem.VFS.VFSManager.GetAvailableFreeSpace("0:/");
+long available_space = Sys.FileSystem.VFS.VFSManager.GetAvailableFreeSpace("0:\\");
 Console.WriteLine("Available Free Space: " + available_space);
 ```
 
 ![Free Space](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Free%20Space.PNG)
 
-You have probably noticed the "0:/" argument passed to this function, this is the id of the drive that we want to get available free space of.
+You have probably noticed the "0:\\\\" argument passed to this function, this is the id of the drive that we want to get available free space of.
 Cosmos using DOS drive naming system and this is why we use "0".
 
 ## Get file system type
@@ -67,7 +67,7 @@ This will let us know what is the file system type that we are using.
 ![System Type](https://raw.githubusercontent.com/CosmosOS/Cosmos/59b797255514dd1b6360163289a1ee5309522fd6/Docs/articles/System/images/File%20System%20Type.PNG)
 
 ```C#
-string fs_type = Sys.FileSystem.VFS.VFSManager.GetFileSystemType("0:/");
+string fs_type = Sys.FileSystem.VFS.VFSManager.GetFileSystemType("0:\\");
 Console.WriteLine("File System Type: " + fs_type);
 ```
 
@@ -76,7 +76,7 @@ Console.WriteLine("File System Type: " + fs_type);
 We start by getting the directory entrys list, using:
 
 ```C#
-var directory_list = Sys.FileSystem.VFS.VFSManager.GetDirectoryListing("0:/");
+var directory_list = Sys.FileSystem.VFS.VFSManager.GetDirectoryListing("0:\\");
 ```
 
 Once we have it, we can get the names of our files:
@@ -95,10 +95,10 @@ foreach (var directoryEntry in directory_list)
 This one is more tricky,
 We need to get a directoryEntryList, find files in the list and print the content to the screen.
 
-of course, we start with geting the directory listing;
+of course, we start with getting the directory listing;
 
 ```C#
-var directory_list = Sys.FileSystem.VFS.VFSManager.GetDirectoryListing("0:/");
+var directory_list = Sys.FileSystem.VFS.VFSManager.GetDirectoryListing("0:\\");
 ```
 
 Now we can go through our list, and and print the txt file content.
