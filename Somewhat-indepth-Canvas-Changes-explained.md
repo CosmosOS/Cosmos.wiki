@@ -6,9 +6,9 @@
 ## More Explanation
 With the upcoming merge of the CGSE branch we will get some long awaited features!
 
-Lets start with the obvious: Canvas on Real hardware!
+Lets start with the obvious: canvas on real hardware!
 
-The standard way of adding :
+The standard way of adding:
 ``` C#   
 public class Kernel : Sys.Kernel
 {
@@ -21,14 +21,13 @@ public class Kernel : Sys.Kernel
 }
 ```
 
-of course still works and now supports the VGA Driver, but there is another way we can use to check that it really works:
+Of course this still works and now supports the VGA Driver, but there is another way we can use to check that it really works:
 
 `canvas = new VGACanvas(new mode(320,200,ColorDepth.ColorDepth8));`
-this will specifically load the VGACanvas skipping the auto detection, if you plan on debugging on VMWare/bochs and Real hardware i recommend not using this.
-Now you might have noticed that I use the mode 320x200x8, reason for this is that there are more modes available which are sadly somewhat slow at the current implementation point.
-
-Now I am going to combine the features 2 and 3 above as they tie together here.
-in our : `protected override void Run()` we can now do the following.
+This will specifically load the VGACanvas skipping the auto detection, however if you plan on debugging on VMWare/bochs and real hardware, it is recommended to not use this.
+Now you might have noticed that mode 320x200x8 is used, this is because other modes are rather slow at the current point in time.
+Now I am going to combine the features 2 and 3 (above) as they tie together here.
+in our `protected override void Run()` we can now do the following.
 ### Warning: 
 keep in mind that when using the default font i.e: screenFont.CreateVGAFont() changing the screenFont.CharHeight WILL break the display as VGAFonts do not scale, this is meant for future implementations of font loading abilities.
 ``` C#
@@ -39,10 +38,10 @@ if (Console.ReadKey(true).Key == ConsoleKey.H)
         VGAScreen.SetFont(screenFont.CreateVGAFont(), screenFont.CharHeight);
 }
 ```
-Well hello , we successfully exited canvas and are back in text mode, but wait what is that? the run is not working as expected *gasp*, ok lets fix this!
+While the canvas has been successfully exited, the Run won't work as intended. Here is how to fix this:
 
 Before our `protected static void BeforeRun()` we will add an bool like this `protected static bool enabled;`
-now we can fix this by setting `enabled = true` in our Run() after we initialized the canvas. all we have to do now is use `if(enabled) { }` around the ConsoleReadKey to disable the canvas, then we set the bool to false BEFORE we disable the canvas, now our console will work as expected again.
+Now we can fix this by setting `enabled = true` in our Run() after we initialized the canvas. All we have to do now is use `if(enabled) { }` around the ConsoleReadKey to disable the canvas, then we set the bool to false BEFORE we disable the canvas, now our console will work as expected again.
 
 # Custom Fonts:
 The Text mode now Supports loading of PSF Font files, a tool to convert those to the string required has been added to the:
@@ -50,4 +49,4 @@ The Text mode now Supports loading of PSF Font files, a tool to convert those to
 
 Another useful tool to Edit/Create psf files has been updated by Quajak to Python 3 and is available here:
 [afe](https://github.com/quajak/afe)
-if you already have python installed and get an error about `wx` please run `pip install wxPython`
+If you already have python installed and get an error about `wx` please run `pip install wxPython`
