@@ -24,7 +24,7 @@
 
 #### System
 * [[Features]]
-* [[FAT FileSystem]]
+* [[FAT File System]]
 * [[ISO9960 File system]]
 * [[Rings]]
 * [[Intro to Plugs]]
