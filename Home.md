@@ -1,6 +1,6 @@
 # Cosmos Documentation
 ## Up-to-date documentation!
-The documentation is currently spread across this wiki, the website at [Cosmos](https://www.gocosmos.org/docs/) and a website for the documentation (https://cosmosos.github.io/articles/GettingStarted.html for API documentation https://cosmosos.github.io/api/Cosmos.System.html).
+The documentation was moved to https://cosmosos.github.io/articles/GettingStarted.html
 
 The wiki is in the process of being deprecated, if you want to improve the documentation please write/edit the articles in https://github.com/CosmosOS/Cosmos/tree/master/Docs/articles and open a PR!
 
