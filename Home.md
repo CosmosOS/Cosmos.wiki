@@ -1,8 +1,6 @@
 # Cosmos Documentation
 ## Up-to-date documentation!
-The documentation was moved to https://cosmosos.github.io/articles/GettingStarted.html
-
-The wiki is in the process of being deprecated, if you want to improve the documentation please write/edit the articles in https://github.com/CosmosOS/Cosmos/tree/master/Docs/articles and open a PR!
+The documentation has been relocated to https://cosmosos.github.io/articles/GettingStarted.html. As the wiki is being phased out, if you want to contribute to the documentation change https://github.com/CosmosOS/Cosmos/tree/master/Docs/articles and submit pull request.
 
 ### If you need help, please look at the [[FAQ]] or join the chat on [Discord](https://discord.com/invite/kwtBwv6jhD) before you create an issue.
 
