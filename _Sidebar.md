@@ -1,12 +1,12 @@
-# Pages
+# rverse
 * [[Home]]
 * [[Develop Your Own Operating System in C# or VB.NET]]
 
-#### Installation 
+#### rverse 
 * [[How to install Cosmos]]
 * [[Cosmos on Visual Studio 2022]]
 
-#### Boot & deployment
+#### rverse
 * [[Deployment]]
 * [[Booting Your OS from a USB Drive]]
 * [[Booting Your OS using Ethernet]]
