@@ -1,12 +1,12 @@
-# rverse
+# Main
 * [[Home]]
 * [[Develop Your Own Operating System in C# or VB.NET]]
 
-#### rverse 
+#### help
 * [[How to install Cosmos]]
 * [[Cosmos on Visual Studio 2022]]
 
-#### rverse
+#### other
 * [[Deployment]]
 * [[Booting Your OS from a USB Drive]]
 * [[Booting Your OS using Ethernet]]
@@ -41,3 +41,6 @@
 * [[Older releases]]
 * [[X#]]
 
+
+
+# sorry for adding "rverse" on the page titles - kamil202x123 discord
