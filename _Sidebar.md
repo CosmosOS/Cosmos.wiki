@@ -21,6 +21,7 @@
 * [[Somewhat indepth Canvas Changes explained]]
 * [[Non-flickering Canvas GUI Tutorial]]
 * [[Mouse]]
+* [[other pages.]]
 
 #### System
 * [[Features]]
@@ -43,4 +44,4 @@
 
 
 
-# sorry for adding "rverse" on the page titles - kamil202x123 discord
+# sorry for adding "rverse" on the page titles, also i attempted to fix it - kamil202x123 discord
