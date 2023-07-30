@@ -21,6 +21,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * Medli - [http://github.com/Arawn-Davies/Medli](http://github.com/CaveSponge/Medli)
 * CAOS - [https://github.com/CasteSoftworks/CAOS](https://github.com/CasteSoftworks/CAOS)
 * JackalOS - [https://github.com/marwaha-raghav/JackalOS](https://github.com/marwaha-raghav/JackalOS)
+* FalconOS - [https://github.com/CodeDevel0per/FalconOS](https://github.com/CodeDevel0per/FalconOS)
 
 ### New Open Cosmos Alliance
 
