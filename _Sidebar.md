@@ -2,11 +2,11 @@
 * [[Home]]
 * [[Develop Your Own Operating System in C# or VB.NET]]
 
-#### help
+#### Help
 * [[How to install Cosmos]]
 * [[Cosmos on Visual Studio 2022]]
 
-#### other
+#### Other
 * [[Deployment]]
 * [[Booting Your OS from a USB Drive]]
 * [[Booting Your OS using Ethernet]]
@@ -21,10 +21,10 @@
 * [[Somewhat indepth Canvas Changes explained]]
 * [[Non-flickering Canvas GUI Tutorial]]
 * [[Mouse]]
-* [[other pages.]]
 
 #### System
 * [[Features]]
+* [[Audio]]
 * [[FAT File System]]
 * [[ISO9960 File system]]
 * [[Rings]]
