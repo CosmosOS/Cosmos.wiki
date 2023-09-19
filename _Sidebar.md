@@ -41,7 +41,3 @@
 * [[Quick look under the hood]]
 * [[Older releases]]
 * [[X#]]
-
-
-
-# sorry for adding "rverse" on the page titles, also i attempted to fix it - kamil202x123 discord
