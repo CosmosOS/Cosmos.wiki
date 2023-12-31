@@ -22,6 +22,7 @@ Here, you may find a list of active projects that are either involved in Cosmos 
 * CAOS - [https://github.com/CasteSoftworks/CAOS](https://github.com/CasteSoftworks/CAOS)
 * JackalOS - [https://github.com/marwaha-raghav/JackalOS](https://github.com/marwaha-raghav/JackalOS)
 * FalconOS - [https://github.com/CodeDevel0per/FalconOS](https://github.com/CodeDevel0per/FalconOS)
+* MickemOS - [https://github.com/Meomeowbowow/MickemOS](https://github.com/Meomeowbowow/MickemOS)
 
 ### New Open Cosmos Alliance
 
