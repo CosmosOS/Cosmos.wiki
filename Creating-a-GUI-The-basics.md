@@ -6,6 +6,7 @@ See https://cosmosos.github.io/articles/Kernel/CGS.html on how to get started wi
 # DO NOT USE THIS CODE IT'S OLD AND OUT OF DATE, IT WILL BE UPDATED SOON
 # hasn't been updated :/ - gtamasteryt
 # please update it :( - AnErrupTion
+# update it :( - thetoasta
 # PLEASE UPDATE THE CODE :( -RFN174
 # pls update :( -nuppington-bit
 **Updated by ShiningLea as of April the 6th of 2020.**
