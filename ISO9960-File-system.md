@@ -1,1 +1,1 @@
-[This page](ISO9660 File system)
+[This page](https://github.com/CosmosOS/Cosmos/wiki/ISO9660-File-system/)
