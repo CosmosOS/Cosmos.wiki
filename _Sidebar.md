@@ -26,7 +26,7 @@
 * [[Features]]
 * [[Audio]]
 * [[FAT File System]]
-* [[ISO9960 File system]]
+* [[ISO9660 File system]]
 * [[Rings]]
 * [[Intro to Plugs]]
 * [[Plugs]]
