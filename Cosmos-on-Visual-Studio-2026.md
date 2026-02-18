@@ -15,7 +15,7 @@ You can get the files 2 ways.
 
 ## Installing
 
-1. Find the plugin files. These are normally found at `C:\Users/usernamegoeshere/AppData/Roaming/Cosmos User Kit/VSIX`.
+1. Find the plugin files. These are normally found at `C:\Users\usernamegoeshere\AppData\Roaming\Cosmos User Kit\VSIX`.
 
 <img width="616" height="75" alt="image" src="https://github.com/user-attachments/assets/5e0196f8-642b-400e-9313-6b13555857c7" />
 
