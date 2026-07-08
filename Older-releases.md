@@ -6,7 +6,7 @@ This page is aimed to help answer your questions about older releases, our stanc
 
 **Why doesn't it work in VS [insert version number]?**
 
-Simply because they break changes. If we keep using old VS versions, we wouldn't be able to add new features. Currently, only VS 2019 or VS 2022 is supported. 
+Simply because they break changes. If we keep using old VS versions, we wouldn't be able to add new features. Currently, only VS 2022 is supported. 
 
 **Why do you not support milestone releases anymore?**
 
