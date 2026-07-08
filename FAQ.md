@@ -1,6 +1,6 @@
 # Frequently Asked Questions
-## HELP im getting Error while invoking IL2CPU
-This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2019 recognizes Int16 as found, but the assembler cannot due to a missing Plug
+## Help, I'm getting an error while invoking IL2CPU!
+This is also a generic error in some cases. It happens everytime the assembler fails to build it, eg, Visual Studio 2019 recognizes Int16 as found, but the assembler cannot due to a missing plug.
 
 ## What does Cosmos stand for?
 Officially is it the C# Open Source Managed Operating System, but we just go by Cosmos.
@@ -29,7 +29,7 @@ Cosmos currently only runs on x86 and x64 processors. It has the capability to r
 ## Does Cosmos support graphics, networking, filesystem, etc.?
 Have a look at Features Users have produced demos that use basic networking and graphics, but the core team is still focused on kernel and debugger. When we have the foundation built to a sufficient level the core team will integrate the work of users into Cosmos itself.
 
-To answer your question, Cosmos currently has a working VMware SVGA driver (up to 1920x1200, but only works on VMware) and a non-working-at-the-moment VGA driver (up to 320x200, wow!). (Edit: CSM is the new way to make a UI. the VGA driver is deprecated.)
+To answer your question, Cosmos currently has working graphics with VGA, SVGA (on virtualizers only), and VBE.
 
 Basic networking is being worked on, and our FAT drive works but has bugs.
 
@@ -50,7 +50,7 @@ Not using the Linux kernel we do not take the dependency from others and are mor
 Cosmos is licensed under the New BSD license. Please see License
 
 ## Who develops Cosmos?
-Some crazy eccentric developers.
+Various developers from various countries, all around the world.
 
 ## Why develop Cosmos?
 Primarily because it's fun. But beyond that, how else can you boot .NET on a floppy or small USB stick? Who else will try to put .NET on the Wii, OLPC, and iPhone?
@@ -68,7 +68,7 @@ The LINUX of tomorrow.
 ## How does Cosmos compare to Singularity?
 Cosmos and Singularity have a lot in common. Singularity however is only a research project to determine the usefulness of pieces that might later be used in .NET and or future versions of Windows. Singularity itself is not intended to ship as a Microsoft supported the operating system. In March 2008 Singularity was released to the public on CodePlex. However the license is for academic use only and thus differs greatly from the goals of Cosmos. Developers of Cosmos should not look at Singularity source to avoid contaminating Cosmos and violating the Singularity license.
 
-If you have looked at Singularity the past, you are welcome to develop on Cosmos however you must be careful not to use your knowledge of Singularity. Unless you were involved deeply into Singularity code this will likely not be a problem. If you are concerned about this, choose purposefully to develop in a different area of functionality in Cosmos.
+If you have looked at Singularity in the past, you are welcome to develop Cosmos however you must be careful not to use your knowledge of Singularity. Unless you were involved deeply into Singularity code this will likely not be a problem. If you are concerned about this, choose purposefully to develop in a different area of functionality in Cosmos.
 
 ## How does Cosmos compare to the .NET Micro Framework?
 The .NET Micro Framework targets tiny devices and is interpreted. Cosmos targets both large and low resource machines and is compiled.
@@ -85,7 +85,7 @@ The EditorConfig project defines a simple file format for configuring common tex
 You can download and install EditorConfig support for Visual Studio here.
 
 ## What works?
-Console apps mostly for now. When we have more of the foundational pieces we will move to graphics.
+Console apps, and we're currently working on graphics too.
 
 ## What is the Devkit?
 The Devkit is the source code for Cosmos. You can download it from the Source Code tab to take a look or even install it. See Devkit for information on how to install it. Keep in mind the latest Devkit contains the latest code, which may be unstable or untested. If you don't like hunting for bugs, take a look at the Devkits listed on the Releases page.
@@ -96,5 +96,5 @@ Make sure you have Inno setup, VMware and that you have updated Visual Studio 20
 ## What is X#?
 The goal is that Cosmos developers will never need to write assembly language. However, a few of us working in the compiler and debugger areas must work with assembly language. To ease our task we have developed an HLA (High-level assembler) which uses a language called X#.
 
-## I get an error about HAL and rings and stuff.
-This is usually caused by using HAL code (ring 1) in Ring 3, your kernel. You must make a pass over layer from Ring 3 to Ring 2 to Ring 1 to access HAL functions.1 to access HAL functions.
+## Does Cosmos support Windows Forms?
+No, you have to implement a GUI yourself.
